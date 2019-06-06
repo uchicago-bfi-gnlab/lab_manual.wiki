@@ -2,9 +2,8 @@
 * We care first and foremost about figuring out which policies help people in financial distress and sharing what we learn with the world.
 * We think that economics is a lot more fun when you spend time talking through ideas at the whiteboard rather than working on them alone.
 * We are deeply committed to your professional development, regardless of whether you want to do a PhD in economics, work in the public sector or work in the private sector.
-* We think that the best answers in research emerge from honest and constructive criticism of one another’s work.
+* Obligation to dissent: the best answers in research emerge from honest and constructive criticism of one another’s work.
 * We expect everyone to be an [[analyst, not a coder]]
-* Our attitude can be summarized by a line from Hamilton: “young, scrappy and hungry”
 
 # The Job
 * If there’s something you don’t understand, please tell us. We’d much rather teach you about the concept than end up with you unsure if you did the right thing and us unsure if your code is right!
@@ -18,9 +17,16 @@
 
 # Rhythms
 * In general, we expect you to be in the office Monday through Friday, starting at 8 or 9AM, for 9 hours per day (including a lunch break). Usually we do a daily stand-up at 11:40AM where everyone says what they are working on
-    * There is some flexibility in work hours. Please let us know in advance if you need to adjust your schedule.
-    * Occasionally, we will ask you to work longer than normal hours (evenings and weekends). We won't expect you to be on-site outside of normal business hours. 
-* We have a lab rule around meetings: No meeting can start until everybody present (RAs and PIs) has a pen and paper to record the discussion and, in particular, their own next steps. We place a high value on organization and follow-through. 
+  * There is some flexibility in work hours. Please let us know in advance if you need to adjust your schedule.
+  * Occasionally, we will ask you to work longer than normal hours (evenings and weekends). We won't expect you to be on-site outside of normal business hours. 
+* No meeting can start until everybody present (RAs and PIs) has a pen and paper. 
+* Some projects have a weekly meeting
+  * By 9PM before the meeting
+    * add agenda to google doc and post link in slack. Include links to github issues that you want to discuss.
+    * Update the wiki 
+  * After meeting
+    * Add a summary of outcomes and decisions to google doc.
+    * Add new issues to github as needed
 * When we are working at Booth, if you are working on a task where you are likely to have a lot of questions or we have asked for a short turnaround time, you are welcome to work at the table in Pascal’s office.
 * You are welcome to attend a seminar once or twice a week or audit a class, and usually can take a class for credit as well. If you find yourself going to more than two seminars a week, you are probably going to too many seminars.
 * We expect you to take at least one weekend day completely off per week.
