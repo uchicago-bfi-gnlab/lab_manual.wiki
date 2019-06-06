@@ -159,7 +159,7 @@ When you are working on an issue and it is now time for someone else to work on 
 
 Rule of thumb: Material being actively being edited lives on github. Read-only material lives in archive folder in a location TBD.
 
-[PN in progress: where does incoming correspondence like editor and referee letters go?]
+Incoming correspondence like editor and referee letters go in google drive folder for the project
 
 ## Paper
 
