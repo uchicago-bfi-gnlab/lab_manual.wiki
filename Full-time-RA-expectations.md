@@ -41,6 +41,12 @@
     * When working remotely, assume all communication is electronic. Please send a summary of progress and questions for us inside relevant issue tickets at the end of each work day. We will sometimes organize calls, but the electronic communication should be self-contained. 
 * Positions in gnlab usually start on June 15 and end on July 1, so as to allow for handoffs between different cohorts.
 
+
+# Security and Backups
+* We expect you to two-factor every product that has it available.
+* Store your work on github, not locally. 
+* Tell us if your laptop is hacked or stolen.
+
 # Professional Development
 * Before you start, we will recommend a few books on writing good code and staying organized as well as a few academic papers related to the topic that you will be working on.
 * We are committed to two-way feedback (i.e. we tell you how you can improve and you tell us how we can improve). We do two-way feedback once a month when you first start the job and at least once a quarter during your time with us.
