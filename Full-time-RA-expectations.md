@@ -14,6 +14,7 @@
 * A big challenge for empirical economics is that sometimes statistical results are fragile. If this is the case for a result in a project we are working on, we want to know! To that end, we encourage you to think of robustness checks that we have not thought of, implement them, and tell us what you find.
 * We want to benefit from your creativity as well as your time. We will do our best to communicate both the goal of a task as well as the proposed tactics. If you can think of a more thoughtful way to achieve the goal we are interested in, we are eager to hear your suggestions.
 * Not all of the work you do will make it into the papers that we write. Neither does all of the work that we do. This is not a reflection of the quality of your work. This is a normal part of research and also happens in government and the private sector. 
+* If you have an issue with the behavior of a PI or an RA, please bring it to the attention of either a PI or the appropriate person in HR. Details [here](https://docs.google.com/document/d/1wJkKSdUJzZrWjvUj5iD2c9CMZG3BA1jHA5qdywbimFg/edit)
 
 # Rhythms
 * In general, we expect you to be in the office Monday through Friday, starting at 8 or 9AM, for 9 hours per day (including a lunch break). Usually we do a daily stand-up at 11:40AM where everyone says what they are working on
@@ -55,5 +56,4 @@
 * We will try to explain our reasoning for tasks we assign.
 * We will ask for your input on the substance of the project in addition to the coding task at hand.
 * We will share with you confidential information that we think will help your professional development such as referee reports that we write and comments that we receive on our papers. The economics community is very small. Outside of the lab, you may not share any of the content of these referee reports or even the fact that one of us was a referee on a given paper.
-* If you have an issue with the behavior of another lab member, please bring it to the attention of either a PI or the appropriate person in HR.
 * Both of us worked as full-time RAs before starting our PhDs in economics. Pascal was a resident tutor for five years in Adams House at Harvard mentoring undergraduate students interested in public service and economics. Peter took a year off in graduate to school to work for the City of Boston. We are interested in helping your professional growth whether that is a PhD in economics, another advanced degree, or public service.
