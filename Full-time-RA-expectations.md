@@ -45,7 +45,7 @@
 
 # Security and Backups
 * We expect you to two-factor every product that has it available.
-* Store your work on github, not locally. 
+* Commit to github at least once per day. Work cannot live on your local machine alone.
 * Tell us if your laptop is hacked or stolen.
 
 # Professional Development
