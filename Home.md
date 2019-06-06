@@ -1,6 +1,9 @@
 Welcome to the gnlab wiki
 
-We used to keep all our lab knowledge in this folder on google drive. XXXX waiting XXX 
+We used to keep all our lab knowledge in the `lab_docs` folder on google drive. We are now gradually migrating to the wiki. 
+* No new documents should be created in `lab_docs`
+* Existing material which will be used and updated frequently has been migrated
+* Infrequently-used existing material continues to live in google docs
 
 [pre-start reading list](https://docs.google.com/document/d/1QybPK6wCTHHAM3l1qVt9RVhULFXCYAaqiAffWEJLhcY/edit)
 
