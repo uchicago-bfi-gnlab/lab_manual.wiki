@@ -1,0 +1,31 @@
+# Cross language
+
+[CodeAndData.pdf](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf) from gslab is a good starting place 
+
+## Parsimony and clarity
+* Your first priority should be for your code to be clearly written. 
+* Good names are an essential part of clear code
+  * Name functions, files and folders by what they do, not who wrote the code. 
+  * Use `under_scores` and not `camelCase` nor `hyp-hens`
+  * Only use comments when you cannot convey the information through well-named objects. See Chapter 7 of CodeAndData. 
+* Conditional on being clear, parsimony is better. If you have copy-pasted twice, it is time to rewrite your code.
+  * The [functions](https://r4ds.had.co.nz/functions.html) and [iteration](https://r4ds.had.co.nz/iteration.html) chapters of the R4DS textbook are helpful for learning how to write concise code.
+
+## Parameters and unit tests
+* Write unit tests of functions before you start writing code on a problem. See Chapter 8 of CodeAndData.
+* Setting parameters
+  * It is OK to temporarily hard code a parameter. Ultimately, all parameters should be sourced from a CSV
+  * Include a unit test for every crucial output number. By crucial, we mean a parameter that has a big impact on our estimates. You decide what is crucial (it is somewhat subjective).
+
+
+# Language-specific
+### R
+
+Follow the [tidyverse](http://style.tidyverse.org) style guide
+
+The R4DS textbook is very [helpful](http://r4ds.had.co.nz) for learning to write good code.
+
+### Python 
+Follow the [google](https://github.com/google/styleguide/blob/gh-pages/pyguide.md) style guide. 
+* You might also find this [Hitchhiker's](http://docs.python-guide.org/en/latest/writing/style/) guide helpful.
+* HARK is written for Python 2.7. However, they anticipate migrating to Python 3 in the future and so where possible please try to write your code to be Python 3 compatible. This cheatsheet compares Python 2 and Python 3.
