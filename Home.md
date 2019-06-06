@@ -1,1 +1,3 @@
 Welcome to the gnlab wiki
+
+(gnlab IT setup guide)[https://docs.google.com/document/d/14BW2HJwsC2LyEPcey9EOA9-3A7ynhXif_piSNqmbyFA/edit]
