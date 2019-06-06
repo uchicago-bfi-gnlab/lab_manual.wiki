@@ -2,7 +2,7 @@
 
 [CodeAndData.pdf](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf) from gslab is a good starting place 
 
-## Parsimony and clarity
+## Clarity and parsimony
 * Your first priority should be for your code to be clearly written. 
 * Good names are an essential part of clear code
   * Name functions, files and folders by what they do, not who wrote the code. 
