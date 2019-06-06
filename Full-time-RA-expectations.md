@@ -14,6 +14,7 @@
 * We will try give you estimates of how long a task should take. If our estimates are way off (too long or too short), let us know. Maybe we estimated task length wrong or maybe we did not describe the task adequately.
 * A big challenge for empirical economics is that sometimes statistical results are fragile. If this is the case for a result in a project we are working on, we want to know! To that end, we encourage you to think of robustness checks that we have not thought of, implement them, and tell us what you find.
 * We want to benefit from your creativity as well as your time. We will do our best to communicate both the goal of a task as well as the proposed tactics. If you can think of a more thoughtful way to achieve the goal we are interested in, we are eager to hear your suggestions.
+* Not all of the work you do will make it into the papers that we write. Neither does all of the work that we do. This is not a reflection of the quality of your work. This is a normal part of research and also happens in government and the private sector. 
 
 # Rhythms
 * In general, we expect you to be in the office Monday through Friday, starting at 8 or 9AM, for 9 hours per day (including a lunch break). Usually we do a daily stand-up at 11:40AM where everyone says what they are working on
