@@ -3,6 +3,7 @@
 * We think that economics is a lot more fun when you spend time talking through ideas at the whiteboard rather than working on them alone.
 * We are deeply committed to your professional development, regardless of whether you want to do a PhD in economics, work in the public sector or work in the private sector.
 * We think that the best answers in research emerge from honest and constructive criticism of one another’s work.
+* We expect everyone to be an [[analyst, not a coder]]
 * Our attitude can be summarized by a line from Hamilton: “young, scrappy and hungry”
 
 # The Job
