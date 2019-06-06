@@ -11,11 +11,13 @@
 * Conditional on being clear, parsimony is better. If you have copy-pasted twice, it is time to rewrite your code.
   * The [functions](https://r4ds.had.co.nz/functions.html) and [iteration](https://r4ds.had.co.nz/iteration.html) chapters of the R4DS textbook are helpful for learning how to write concise code.
 
-## Parameters and unit tests
+## Unit tests, parameters, clean execution
 * Write unit tests of functions before you start writing code on a problem. See Chapter 8 of CodeAndData.
 * Setting parameters
   * It is OK to temporarily hard code a parameter. Ultimately, all parameters should be sourced from a CSV
   * Include a unit test for every crucial output number. By crucial, we mean a parameter that has a big impact on our estimates. You decide what is crucial (it is somewhat subjective).
+* Complete code shouldn’t throw warnings. If code does throw warning, have a comment explaining why.
+* Review output carefully. View the data frame at every stage. 
 
 
 # Language-specific
@@ -23,7 +25,9 @@
 
 Follow the [tidyverse](http://style.tidyverse.org) style guide
 
-The R4DS textbook is very [helpful](http://r4ds.had.co.nz) for learning to write good code.
+Helpful resources
+* R4DS [textbook](http://r4ds.had.co.nz)
+* [`ViewPipeSteps()`](https://github.com/daranzolin/ViewPipeSteps) for double-checking intermediate output.
 
 ### Python 
 Follow the [google](https://github.com/google/styleguide/blob/gh-pages/pyguide.md) style guide. 
