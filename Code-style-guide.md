@@ -24,7 +24,7 @@
 ### R
 
 Follow the [tidyverse](http://style.tidyverse.org) style guide
-* [lintr](https://github.com/jimhester/lintr#project-configuration) checks for adherence to the style guide. More info on [automating lintr](https://github.com/ganong-noel/lab_code/wiki/Automating-lintr-with-git-hooks).
+* [lintr](https://github.com/jimhester/lintr#project-configuration) checks for adherence to the style guide. More info on [automating lintr](https://github.com/ganong-noel/ra_manual/wiki/Automating-lintr-with-git-hooks)
 
 Helpful resources
 * R4DS [textbook](http://r4ds.had.co.nz)
