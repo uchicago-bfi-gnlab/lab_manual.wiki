@@ -1,0 +1,51 @@
+A solution to automate `lintr` on commit using [git hooks](https://githooks.com/).
+
+**Requires**: [`lintr`](https://github.com/jimhester/lintr)  (install as you would normally install an R package)
+
+# How to set up locally
+
+If someone has already add `.githooks/pre-commit` to the repo, all you have to do is tell git where to look:
+
+## Tell git to look for hooks in `.githooks` ` 
+
+```
+git config core.hooksPath .githooks
+```
+
+## Add exceptions and change defaults in `.lintr`
+
+Some style issues are impossible to fix (e.g. `library(RColorBrewer)` fails the default `camel_case_linter` test). We can address this with a `.lintr` file. 
+
+1. In the base directory of your repo add a file named `.lintr`
+1. [Add exceptions](https://github.com/jimhester/lintr#project-configuration) as needed
+
+## Automating style code in RStudio
+In RStudio you can highlight your code and press `ctrl + shift + A` to format your code. 
+
+If this is insufficient, consider using `styler` is a package that will automatically format your code. 
+1. Install `styler` in R.
+1. In RStudio automatically style your file by: `Tools > Addins > Browse Addins`, then type in styler and select "Style active package". (If you figure out a non-GUI way to do this, feel free to update the wiki!)
+
+# How to set-up from scratch
+
+## Set-up step 1: Move `.git/hooks/` to git trackable location
+
+```
+# From the root of the repo
+mkdir .githooks
+cp .git/hooks/* .githooks
+```
+
+## Set-up step 2: Tell git to look for hooks in `.githooks` 
+```
+git config core.hooksPath .githooks
+```
+
+
+## Set-up step 3: Add `pre-commit` to `.githooks`
+1. Create a file called `pre-commit` in `.githooks`
+1. Copy code from [here](https://gist.github.com/mattpolicastro/49104afc931d7c281eae) into the file. This is a bash file that calls `lintr` on staged R files. 
+1. Make the file executable. `chmod u+x pre-commit`
+
+Double check this works by  `git add`ing an R file with some style issues. When you `git commit`, you will be told where the style issues are and that in order to commit you must fix them.
+
