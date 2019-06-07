@@ -7,9 +7,9 @@ Job description
 
 Guides
 
+* [[IT platform guide]]
 * [[Github guide]]
 * [[Code style guide]]
 * [[Writing style guide]]
 * [[Replication kit guide]]
-* [[IT platform guide]]
 * [[Paper production guide]]
