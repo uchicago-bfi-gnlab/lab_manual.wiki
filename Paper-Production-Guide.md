@@ -1,0 +1,345 @@
+Note: this guide is slightly adapted from the gslab guide [here](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production).
+
+# Overview
+
+Whenever we get ready to circulate or submit a draft of a paper, the following tasks need to be done. These will usually be allocated among the RAs with one person in charge of supervising a given task and pulling together the results in a single deliverable. Each task has a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, PN/PG should be consulted.
+
+## Important notes for production supervisor
+
+- One or more RAs will be assigned to supervise production. The supervisor is in charge of implementing the process, which includes the following tasks:
+  - Create a main `paper_production` branch. 
+  - Create and assign github issues for each task and assignee for each paper production task. Assigned tasks should be allocated on project board. Note that a task should be a unit of work *and* a person. For example, when we split FACT to be done across two RAs, we should split the issue ticket in two.
+  - Keep track of each task and its completion status. It may be useful to have a “master” paper production issue with a table that tracks each task, issue number, task name, task lead and assignees, status, and priority.
+- Each production tasks should branch off the `paper_production` branch using standard gnlab procedure. Naming follows `issueXXX_taskname` convention
+- After a task is completed, the issue should be moved for PI review, and then the task branch `issueXXX_taskname` should be merged back into `paper_production` branch. PG/PN might do this merge themselves during review.
+- DAILY TASK: Supervisor should send a daily update on Slack about the current status of paper production, and dependencies across tickets
+
+## Additional notes (for everyone working on paper production)
+
+- Most of the tasks are written around identifying problems. However, when you do identify a problem, please also propose a solution if possible. 
+- References below to “the paper” apply also to the online appendix and any other document that we are planning to circulate externally, unless otherwise noted.
+- Attach deliverables (comments or PDFs) to the relevant GitHub task and notify PG/PN with an @ reference. If working on a tight deadline, please notify through slack or e-mail. Changes that PN/PG do not need to review should be linked to via a GitHub commit link.
+- When deliverables may require PN/PG to make edits, please indicate in the GitHub issue comment the name of the branch in which these edits should be made.
+- For any task with multiple RAs and a single PDF deliverable, create a separate github issue for each RA. The task lead is responsible for pulling together comments from different RAs into a single document and can exercise discretion combining / editing comments/eliminating duplicates in the process.
+- When working on a task, if you discover issues relevant to a different task, raise and log it in the github issue for that task,
+- For any task where there are clear typos/ errors to be made that you are 100% confident we would want to correct, coordinate and implement these comments without PI review
+- RAs should only spend time making the final deliverable that PN/PG will review clear and concise. Documents circulated only among RAs should not be made "pretty."
+- An entire round of production should take no more than one week of work for 3-4 RAs.
+
+# Tasks 
+
+## Paper_production STABLE - Check code stability
+
+**Work Allocation**
+- 2 hours (1 RA)
+
+**Tasks**
+- [ ] Turn on package management software (`checkpoint` for R, TBD for Python) and ensure that results are unchanged.
+- Do this task before PRELIM and EXT
+
+## Paper_production PRELIM - Double-check code & Analysis
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Tasks**
+- [ ] Make sure STABLE task is done
+- [ ] Bootstraps and simulations run with sufficiently high number of draws
+- [ ] Quadrature accuracy set sufficiently high
+- [ ] Tolerances on solvers satisfactory
+- [ ] Exit flags for solvers indicate convergence
+- [ ] Ensure there are no xxx, ccc, ggg, or nnn’s remaining in the draft, editor letter, or referee response letters
+
+## Paper_production EXT - Audit external Calls
+
+**Work Allocation**
+
+- 8 hours (1 RA)
+
+**Goal**
+- [ ] Confirm that results reported in paper would be unchanged if all externals calls to Google Drive, Dropbox, etc. are pointed to the most recent version 
+- [ ] Check that the figures in `input` have counterparts that match in both name and content in `out` 
+- [ ] All figures and tables are linked to their production versions in `out` rather than their temporary versions in `input` 
+  - Exception: Material produced for referee letters only by screen-capping figures in other people’s papers or figures in our other research projects can stay in input
+
+**Deliverables**
+- [ ] A list of any external calls that are out of date and would impact the results.
+- [ ] A list of any source/targets specified incorrectly and any directories that need to be re-run.
+- [ ] A revised paper.lyx where the figure and table paths are updated
+
+## Paper_production REF - Check/Update References
+
+**Work Allocation**
+
+- 8 hours (1 RA)
+
+**Goals**
+
+- [ ]  All citations in the text match references in the bibliography.
+- [ ]  All references in the bibliography are cited somewhere in the text.
+- [ ] Author names and years in text citations are correct and in-text citations follow the formatting guidance in the [draft style guide](https://docs.google.com/document/d/1ackUlHcaD8e6fc8sBlklo5Icg5VDAlLrY2G2fqdkFYs/edit) including punctuation.
+- [ ] If we are citing working papers, check the publication status. If they have been published update the reference accordingly.
+- [ ] The references list is correct and uses a consistent style. (It is not important which style guide we follow, just that we are consistent.)
+
+**Notes/Standards/Useful Information**
+
+- Working papers should be cited as:
+  - JMP/non-NBER: Authors. (year). Title. _Working Paper_
+  - NBER: Authors. (year). Title. Working Paper 12345, National Bureau of Economic Research
+- The preferred way to manage citations is ‘Cite in lyx’ (preferred by PG/easy to use): use the `lyz` plugin in zotero, open the lyx document and navigate to relevant section, and click ‘cite in lyx’ in zotero.
+  - If you can’t get this to work, as a backup you can export the updated bib file from zotero and repoint the lyx document to the new bib file. Use lyx Insert->Citation… to cite. This method is not preferred because it destroys the change history.
+- For institutional authors (e.g. “Bureau of Labor Statistics”), set the ‘name’ field in Zotero to single name, in order to get citations to show up properly. Check that there are no extraneous curly braces around cites. Might have to re-export from Zotero to fix.
+- Do not create a new .bib file. Instead, make updates.
+
+**Suggested Workflow**
+- Go through the reference list, note down which papers have been updated.
+- Make the necessary changes for the corresponding paper in the Zotero library
+- Re-export the Zotero library as a bib file.
+- Now, when compiling the lyx document there might be a bunch of broken references, because the cite key has changed when going from the old to the new bib file.
+- For each broken cite in the paper, reference a printout of the draft to see what the correct cite should be. Update accordingly, using the correct key in the new bib file.
+
+**Deliverables**
+- [ ] An updated draft.lyx/online.lyx file with corrected in-text citations and references. Use **track changes** in lyx
+- [ ] A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require PI review.
+
+## Paper_production PROOF for ARS - Proofread spelling, grammar, references, clarity
+
+**Work Allocation**
+- Up to 16 hours (1 Academic and Research Specialist)
+
+**Input from gnlab**
+- A single pdf with entire paper including tables, figures, and appendices
+- A lyx document with the input text.
+
+**Goals**
+
+- Follow rules outlined in [draft style guide](https://docs.google.com/document/d/1ackUlHcaD8e6fc8sBlklo5Icg5VDAlLrY2G2fqdkFYs/edit) section of RA manual
+- [ ] Typos, spelling/grammar errors, unclear wording, etc. corrected (don’t forget to include table notes, figure notes, footnotes, axis labels, appendices, etc.)
+- [ ] Check that when a statistic in the text reports a number from a table it matches what is actually in the table
+- [ ] Check that table/figure references refer to the correct table/figure, and that the table/figure presents the promised information (as far as you are able)
+- [ ] Check that figures and tables are referenced in order
+- [ ] Variable names, notation, and other concepts are used consistently; the same notation is never used to refer to two different things (this might be tricky if the notation isn't natural to follow for you, in which case skip this step)
+- [ ] Suggest any other improvements to the writing you might have
+
+**Deliverables**
+
+Note: Use **track changes** in lyx
+	
+- [ ] A single lyx document with tracked changes. Any notes should be in yellow stickies, with your initials to GGG/NNN at the beginning, i.e. “[your initials] to GGG/NNN: I recommend a different word choice here for xx and yy reason”
+- [ ] A single pdf document with any changes/comments that can’t be inputted in lyx clearly marked using Adobe Acrobat’s commenting tools. 
+- [ ] Upload both to github issue by dragging and dropping.
+
+## Paper_production PROOF for RA - Proofread table references, math, spacing
+
+**Work Allocation**
+- Up to 16 hours (1 RA)
+
+**Goals**
+- [ ] Correct spelling, grammar, figure/table refs, etc. Follow the [draft style guide](https://docs.google.com/document/d/1ackUlHcaD8e6fc8sBlklo5Icg5VDAlLrY2G2fqdkFYs/edit) section of RA manual
+- Note: If there is a recurring issue, inform PIs immediately via comment and @ tag below, and provide examples. PI will decide how to handle. Possible solutions: (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. PN/PG will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
+- This task does not extend to (if extant) the cover letter and referee replies.
+
+**Tasks**
+
+Note: Use **track changes** in lyx
+- [ ] Use lyx spellcheck
+- [ ] Check text (including table/figure notes, footnotes, axis labels, appendices, etc.) for typos, spelling/grammar errors, unclear wording, etc.
+- [ ] Check that when a statistic in the text reports a number from a table it matches what is actually in the table
+- [ ] Check that table/figure references refer to the correct table/figure, and that the table/figure presents the promised information 
+- [ ] Check that figures and tables are referenced in order
+- [ ] Titles of sections, tables, figures, etc. are clear, descriptive
+- [ ] Variable names, notation, and other concepts are used consistently; the same notation is never used to refer to two different things 
+- [ ] Check that spacing between headers looks reasonable. If it does not, right-click on each header and change the spacing to 1.5 until the issue is resolved.
+- [ ] Suggest any other improvements to the writing you might have
+
+**Deliverables**
+- [ ] A single lyx document with tracked changes. Any notes should be in yellow stickies, with your initials to GGG/NNN at the beginning, i.e. “[your initials] to GGG/NNN: I recommend a different word choice here for xx and yy reason”
+- [ ] A single pdf document with any changes/comments that can’t be inputted in lyx clearly marked using Adobe Acrobat’s commenting tools.
+
+## Paper_production FACT - Check all factual claims made in paper
+
+**Work Allocation**
+
+- 6 hours each for initial pass (2 RAs) 
+- 2 hours to address PI feedback after first pass
+- Note: There should be separate (duplicate) tickets for each RA working on this
+
+**Goals**
+
+- [ ] Every quantitative/factual claim is supported be one of (i) Table entry (ii) Figure or (iii) Citation
+- Note: For external citations, please save a copy of the referenced paper as a pdf in `paper_slides/facts/` directory. Use `(authors)_(yyyymmdd)_(Journal abbrev. Or WP)_(paper_title)` format. The sourcing statement/stick/comment in lyx should reference the specific table/figure in the saved document that contains the fact.
+
+**Definition of a fact**
+
+A fact is:
+- A direct quantitative statement. e.g “The parameter x is <number>”
+- A statement of quantitative comparison. e.g “Model x has a better fit than model y”
+- A statement that claims a date. e.g “The program started after September <number>”
+
+Examples of qualitative statements that do not need to be checked
+- “Becker and Friedman (1950) examine the role of markets for organs”
+- “The model fits well”
+
+**Tasks**
+- [ ] Check that all facts are supported
+   - Most facts should already have a comment/sticky in the lyx document with a pointer to a source (i.e., table/figure either internal or external). RA should check that the sourced content actually contains fact. If they cannot add the source, find UNSUPPORTED. If the source conflicts, add MAYBE WRONG to the sticky, followed by an explanation of the problem.
+   - If a fact lacks a comment/sticky, add UNSUPPORTED 
+
+**Notes**
+
+- For ALL changes to lyx text, use **track changes**
+- Please do all work (comments, new stickies, updates to existing stickies) within  draft.lyx. This permits easy back-and-forth until all facts are correctly sourced. 
+- The above note does not preclude making additional comments/raising notifications in the github issue
+- After you submit the deliverable, expect to iterate on the _factcheck_ portion until all the unsupported or maybe wrong claims have been addressed and all track changes have been accepted or rejected
+
+**Deliverables**
+
+NOTE: For ALL changes to lyx text, use **track changes**
+
+- [ ] _factcheck_ Produce a version of `draft.lyx` where every claim is either supported, marked unsupported, or maybe wrong 
+- [ ] _table and figure references for attention_ Version of the preceding file labeled "for attention" that include only flags for items that need review.
+
+## Paper_production DEF - Check sample and variable definitions
+
+**Work Allocation**
+- 8 hours (1 RA)
+
+**Goals**
+- [ ] Main statements made in paper about definitions of samples and variables are consistent with code. 
+- [ ] Checking every variable and sample definition can for some projects take a large amount of time. By default, this task should be limited to a single person-day of work. Unless specifically directed otherwise, you should focus on checking the definition of the main sample(s) in the paper and variables in the core specification(s), and either ignore or just spot-check robustness analyses, supplemental analyses in appendices, etc.
+
+**Deliverables**
+- [ ] A list of any inconsistencies between text and code
+
+## Paper_production SOURCE - Check Data Citations and Clearance to Use
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Goals**
+- [ ] All data sources are cited following AEA (guidelines)[https://www.aeaweb.org/journals/policies/sample-references]
+- [ ] Any JPMCI data sources (should be in `analysis/input`, might be used in say a model) are also included in an appendix table
+
+**Deliverables**
+
+- [ ] Add missing dataset citations using Zotero
+- [ ] A version of `draft.lyx` where these data sources are included in the bibliography. The citations do not need to be added to the text.
+- [ ] A github comment listing the JPMCI data sources which are missing from appendix table
+
+## Paper_production THANK- Check acknowledgement of comments and funding
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Goals**
+- [ ] Funding sources are acknowledged.
+- [ ] Seminar participants and those who provided comments are acknowledged.
+
+**Notes**
+- The “meetings” folder on google drive will list comments from seminars, e-mails and conversations.
+- Getting a list of funding sources is harder but a good place to start is acknowledgments on other recent papers. You can also ask PN/PG if NSF or other ongoing funding sources should be added.
+
+**Deliverables**
+- [ ] A list of unacknowledged sources of funding and comments.
+
+## Paper_production ORDER - Check float (figs/tables) placements
+
+**Work Allocation**
+- 2 hours (1 RA)
+
+**Goals**
+- Floats (figures and tables) are in the correct order
+
+**Tasks**
+ - [ ] Check that all tables/figure are referenced at least once in main text or appendix.
+ - [ ] Check that all content in the appendix is referenced at least once in the paper
+ - [ ] Within each section (tables, figures, discussion) of the online appendix, check that content appears in the order it is referenced in the paper.
+
+**Deliverables**
+ - [ ] Produce a list of plots that are not referenced
+ - [ ] Produce a list of plots that are referenced in the wrong order, and a suggestion of where they should be
+
+## Paper_production PLOT - Check plots look OK (even in Black & White)
+
+**Work Allocation**
+- 8 hours (1 RA)
+
+**Goals**
+- Color plots print well in black and white; markers are sufficiently distinct
+- Plots follow the guidelines in [gslab Data Visualization](https://github.com/gslab-econ/ra-manual/wiki/Data-Visualization) - this in turn links to [Schwabish (2014)](https://www.aeaweb.org/articles?id=10.1257/jep.28.1.209)
+
+**Deliverables**
+- [ ] Produce a list of plots that have issues in B&W, and propose fixes. 
+- [ ] Produce a list of plots that you think have legibility issues, fail to follow good guidelines, or are otherwise not acceptable 
+- [ ] Note: If it is easy to modify the plots, the ideal format for suggestions is graphics files attached to the relevant issue illustrating the proposed alternative coloring
+
+## Paper_production REPLY - Check claims in response to editor/referees (R&R only)
+
+**Work Allocation**
+- 8 hours each (2 RAs)
+- Note: There should be separate (duplicate) tickets for each RA working on this
+
+**Goals**
+- [ ] Every question or comment by an editor or referee is addressed directly in the corresponding response letter.
+- [ ] Every statement made in a cover letter to the editor or a reply to a referee is correct. If the statement refers to a change to the paper, the paper has changed as indicated since the previous submission. If the statement is a table or figure referenced but not shown in the paper, the table or figure presented to the editor/referee matches a supporting document.
+- [ ] Conduct [PROOF](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production#task-proof-proofread-spelling-grammar-table-references-math-etc) on the cover letter and replies, with a focus on clear errors or issues that would cause confusion. Consistency in style is not that key in replies since they will not be published and are intrinsically transient.
+
+**Deliverables**
+- [ ] A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions clearly marked using Adobe Acrobat’s commenting tools.
+- [ ] A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
+
+## Paper_production MATH- Check theoretical claims in paper
+
+**Work Allocation**
+- 8 hours each (2 RAs)
+- Note: There should be separate (duplicate) tickets for each RA working on this
+
+**Goals**
+- All nontrivial mathematical claims in the paper are documented.
+- By default, this does not include checking statements within proofs. However, PN/PG should be consulted at the beginning of this task to confirm the desired scope.
+
+**Deliverables**
+- [ ] A list of all theoretical claims that are made in the text of the paper that are not supported by 
+  - (i) proofs in the main appendix
+  - (ii) discussion/proofs in the online appendix
+  - (iii) discussion/proofs in text.pdf. E.g., we may say It is easy to show that equations A, B, and C together imply equation D. You should not include claims that are completely obvious. We’re looking for things where if somebody came back and said I don’t believe this is true we would need to go back and do at least a couple of lines of algebra to confirm that we’re right
+- [ ] A version of claims.pdf with comments noting, for each claim, either 
+  - (i) a place it is referenced in the paper or online appendix, or 
+  - (ii) that the claim does not appear to be referenced
+
+## Paper_production GALLEY - Check galley proofs
+
+**Work Allocation**
+- Consult PG/PN
+
+**Goals**
+- We have flagged all errors in translating our submitted manuscript into the journal’s typeset format.
+- Note: the goal here is not to proofread the paper (i.e., not to perform the above-listed steps). We presume we will have done that as of the last submission, so the only possible remaining errors are those from typesetting.
+
+**Deliverables**
+- [ ] A single pdf document that lists all discrepancies between our original typeset manuscript as of the last submission to the journal and the galley proofs using Adobe Acrobat’s commenting tools. Pay special attention to the formatting of tables, figures, and equations, as these are where most discrepancies tend to arise. The pdf comments should be formatted in a manner suitable for direct transmission to the publisher.
+- [ ] In the same pdf document, also comment on anything else that looks like a typo or error that you happen to come across. Note that you should be looking only for discrepancies with respect to the last submission, not doing any other form of proofreading. But if you do notice a probable error along the way it is best to flag it as it may still be possible to correct it.
+
+## Paper_production SLIDES - Update slides to match the most recent version of the paper
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Goals**
+- All figures and tables in the slide deck are up to date
+
+**Deliverables**
+- [ ] A revised slide deck with figures and tables as they appear in the paper
+- [ ] A list of places where the interpretation of a figure or table appears to have changed (e.g. such that the sentence we would say in the voiceover is different)
+
+## Paper_production QUOTES- Update quotes in editor and referee letters match the most recent version of the paper
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Goals**
+- All quotes from the paper text in editor and referee letters reflect the most recent version of the paper as it appears _after_ all proofreading has been completed
+
+**Deliverables**
+- [ ] A tracked changes version of editor, R1, R2, R3, and R4 letters (if they exist)
+
