@@ -31,7 +31,7 @@ Most of the time, we will ask for additional iterations of output. This is chall
     * Did the numbers change a little bit, but the interpretation is the same?
     * Did the numbers change a lot? If so, why?
 
-## Writing and proofreading
+## Clarity and proofreading
 
 Here are some rules that apply equally to writing in a paper and writing in github comments and markdown memos that you send us.
 
@@ -56,7 +56,7 @@ __Clarity__
   * A skeptic would also really want to know about q to find this answer credible
 
 __Proofreading__
-We recommend finding a quiet physical and mental space where you can proofread your work before submitting it.
+
 * Print a hard copy
 * Block external noise. Pascal has special headphones for this.
 * Go to a place where no one will bug you. Peter likes to go to the fourth floor of Harris.
