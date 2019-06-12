@@ -51,6 +51,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
   * Try to avoid editing prior comments where possible. Instead, you can mark an old comment as “outdated” if needed.
   * If you edit a comment on github there’s no notification generated so you need to manually notify others working on the project with you.
 * If you have something you want another lab member to see immediately (i.e. within the work-day, when we may have our email closed), in addition to tagging in a Github comment please also send a notification in Slack, ideally with a link to the relevant Github issue.
+* Here are examples of past issues and comment threads: [here](https://github.com/ganong-noel/hamp-emp/issues/380), [here](https://github.com/ganong-noel/hamp-emp/issues/348), [here](https://github.com/ganong-noel/hamp-emp/issues/447), [here](https://github.com/ganong-noel/race_hhf/issues/57), and [here](https://github.com/ganong-noel/strategic/issues/157)
 
 ### Checkboxes
 
