@@ -6,6 +6,7 @@ Your job in gnlab is to analyze and answer questions about the world. Writing co
 * One of the hardest parts of being an RA is that it is often difficult to understand the bigger picture: Why am I doing this task? How does it fit into the broader project? It is essential that you know the answers to these questions before you start working on the task.
 * We try to communicate context four ways
   * Latest draft of slides or paper
+  * Practice runthroughs
   * Objective at the top of github ticket
   * Project wiki
   * Live discussion at checkin
