@@ -2,8 +2,7 @@
 * We care first and foremost about figuring out which policies help people in financial distress and sharing what we learn with the world.
 * We think that economics is a lot more fun when you spend time talking through ideas at the whiteboard rather than working on them alone.
 * We are deeply committed to your professional development, regardless of whether you want to do a PhD in economics, work in the public sector or work in the private sector.
-* Obligation to dissent: the best answers in research emerge from honest and constructive criticism of one another’s work.
-* We expect everyone to be an [[analyst, not a coder]]
+* We expect everyone to be an [[analyst, not a coder]]. This includes an "obligation to dissent".
 
 # The Job
 * If there’s something you don’t understand, please tell us. We’d much rather teach you about the concept than end up with you unsure if you did the right thing and us unsure if your code is right!
