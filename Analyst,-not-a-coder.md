@@ -12,23 +12,30 @@ Your job in gnlab is to analyze and answer questions about the world. Writing co
   * Live discussion at checkin
 * If we haven't succeeded in explaining the context, please ask! A pet peeve of Peter’s from when he was an RA was being assigned work and not understanding how it fit in to the broader picture.
 
+# Getting stuck
+
+Often when you are working on a problem you will encounter two options where you aren't sure what's the right choice. You are always welcome to ask a question and wait for feedback. Another option is to make a note in the github comment: "I had a choice between (a) and (b) and it wasn't obvious what to do. I provisionally made choice (a) for the following reasons, but glad to revisit." This allows you to surface parts of your work that you are uncertain about while still pushing forward with the analysis
+
 # Written output
 
 ## Your first comment
 
-An effective first ticket comment usually includes
+An effective ticket comment usually includes
+1. Choices you made (see "getting stuck" above)
 1. statistical output (tables or figures) 
 1. written interpretation of the output
     * does this answer the assigned question?
     * does it make sense given what you know about the project more broadly?
     * does it make sense given what you know about the world?
-1. proposed next steps, if ticket is not ready to close.
+1. (if ticket is not ready to close) next steps
+    * if left to my own devices, this is what I would do next
+    * here are some other options that I considered
 
-## Iterating in comments
+## Subsequent comments
 
 Most of the time, we will ask for additional iterations of output. This is challenging because it bc it adds an additional variable: your answers might change. Here, a good response includes the three items above, together with: 
 
-4. Did the answers change at all?
+5. Did the answers change at all?
     * Did the numbers change a little bit, but the interpretation is the same?
     * Did the numbers change a lot? If so, why?
 
