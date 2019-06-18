@@ -75,7 +75,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 ### Creating a pull request
 
 * Submit a pull request to merge the issue-specific branch into the master branch.
-  * Pull requests should be titled as follows: "PR: #[ORIGINAL ISSUE NO]: [ORIGINAL ISSUE TITLE]"
+  * Pull requests should be titled as follows: "PR #[ORIGINAL ISSUE NO]: [ORIGINAL ISSUE TITLE]"
   * Initial pull request comment should 
     * link to the issue
     * link to the proposed output
