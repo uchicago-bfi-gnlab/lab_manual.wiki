@@ -9,7 +9,7 @@
 * If there’s something you don’t understand, please tell us. We’d much rather teach you about the concept than end up with you unsure if you did the right thing and us unsure if your code is right!
 * We place a high value on transparency. Everyone makes mistakes in their code. When you find a mistake in yours (or ours), please let us know right away.
 * Measure twice, cut once. We would rather have a small amount of output you are sure is correct rather than a lot of output that you are unsure about.
-* We place a high value on clear writing. Provide context such that the reader (us or a future RA) who knows nothing about the topic can understand what you did.
+* We place a high value on clear writing. Provide context such that other readers (us, your future self, another gnlab RA) who knows less about the topic can understand what you did.
 * We will try give you estimates of how long a task should take. If our estimates are way off (too long or too short), let us know. Maybe we estimated task length wrong or maybe we did not describe the task adequately.
 * A big challenge for empirical economics is that sometimes statistical results are fragile. If this is the case for a result in a project we are working on, we want to know! To that end, we encourage you to think of robustness checks that we have not thought of, implement them, and tell us what you find.
 * We want to benefit from your creativity as well as your time. We will do our best to communicate both the goal of a task as well as the proposed tactics. If you can think of a more thoughtful way to achieve the goal we are interested in, we are eager to hear your suggestions.
