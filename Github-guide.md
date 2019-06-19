@@ -111,8 +111,8 @@ Assignee should:
 * Use a squash merge to merge the issue-specific branch into the master branch.
 * Leave a comment in the task's original GitHub issue with 
   * a link to the pull request 
-  * a summary of the task or a commit-stable link to the `/issues/###_brief_description/*` output file (or subdirectory) as the final comment.
-* Delete the `issue_###_brief_description` branch. The commit-stable link will still work.
+  * a summary of the task or a [permalink](https://help.github.com/en/articles/getting-permanent-links-to-files) to the `/issues/###_brief_description/*` output file (or subdirectory) as the final comment.
+* Delete the `issue_###_brief_description` branch. The permalink will still work.
 
 ### PI review
 
