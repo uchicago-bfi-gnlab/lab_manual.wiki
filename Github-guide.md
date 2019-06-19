@@ -33,8 +33,8 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * Every task for an RA should have a specific assignee. So if you create a task for yourself, you should assign yourself. 
 * Every task should have an objective at the top which states the overall goal of the ticket
 * If the task is not clear to the assignee, they should always ask for clarification from one of the PIs. This is a good use of daily check-in or of just dropping by the PI office. 
-* The assignee should create a separate git branch for each task that involves code or output stored in the repository. The new branch should be called `issue###_brief_description`, where ### corresponds with the issue number. Make sure you do not push your changes to `master` before the task is completed.
-  * Additional branches can be made off of the main `issue###_brief_descriptionbranch` (note underscores, not hyphens). These sub-issue branches should be merged into the main `issue###_brief_description` branch, not into the master branch.
+* The assignee should create a separate git branch for each task that involves code or output stored in the repository. The new branch should be called `issue_###_brief_description`, where ### corresponds with the issue number. Make sure you do not push your changes to `master` before the task is completed.
+  * Additional branches can be made off of the main `issue_###_brief_descriptionbranch` (note underscores, not hyphens). These sub-issue branches should be merged into the main `issue_###_brief_description` branch, not into the master branch.
   * Sometimes, work in a branch needs to be merged to master even when an issue is not complete. In this case, the branch should undergo peer review before being merged to master. However, no PI review is needed for a merge to master.
 * Changes to the basic goals of a task should be reflected in the task description. Such changes should be rare. If a task has changed completely, it should be closed and replaced with a new task.
 * In cases where multiple repos are relevant to a project, tasks should be opened in the repo they correspond to rather than in the general project repo (if the latter exists).
@@ -102,7 +102,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * When requesting peer review the assignee can request feedback in addition to the above: e.g., particular code or results that need a careful check.
 * Assignees should add a reviewer and add the pull request on the project board to the reviewer. Once the review is complete, the reviewer should move the pull request on the project board to the assignee. The assignee then merge the pull request and move the pull request to the “Done” column.
 * All peer review comments should be made on the pull request itself, not on the original issue.
-  * Revision to the files shall be made in the same branch (eg., `issue###_brief_description`). The pull request will automatically track changes made in the branch.
+  * Revision to the files shall be made in the same branch (eg., `issue_###_brief_description`). The pull request will automatically track changes made in the branch.
 
 ### After peer reviewer certifies output
 
@@ -112,7 +112,7 @@ Assignee should:
 * Leave a comment in the task's original GitHub issue with 
   * a link to the pull request 
   * a summary of the task or a commit-stable link to the `/issues/###_brief_description/*` output file (or subdirectory) as the final comment.
-* Delete the `issue###_brief_description` branch. The commit-stable link will still work.
+* Delete the `issue_###_brief_description` branch. The commit-stable link will still work.
 
 ### PI review
 
@@ -181,4 +181,3 @@ Incoming correspondence like editor and referee letters go in google drive folde
   * go to list of branches (linked above) and restore that branch
   * make a new branch off the restored branch
   * merge in changes from master
-
