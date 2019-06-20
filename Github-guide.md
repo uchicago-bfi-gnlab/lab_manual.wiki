@@ -154,6 +154,7 @@ When you are working on an issue and it is now time for someone else to work on 
 
 ### Useful resources
 
+* Intro to git: [here](https://philchodrow.github.io/cos_2017/1_terminal_and_git/Introduction%20to%20git.pdf)
 * Using git from the command line: [here](https://www.codecademy.com/articles/git-setup) and [here](https://www.codecademy.com/articles/command-line-setup). 
 * [How to](https://medium.com/@kcmueller/delete-local-git-branches-that-were-deleted-on-remote-repository-b596b71b530c) delete branches on local which have been deleted from remote.
 * Hand-holding git basics tutorials: [here](https://classes.cs.uchicago.edu/archive/2017/fall/12100-1/labs/lab1_git/) and [here](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/) 
