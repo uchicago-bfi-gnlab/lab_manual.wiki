@@ -152,6 +152,11 @@ When you are working on an issue and it is now time for someone else to work on 
 * We name files as “file_description” with no date in the name. 
   * Git/Github capture the revision history quite nicely so it’s fine to overwrite your old output when you update a document.
 
+###Project organization
+
+*In general we use the GSLab template for organization of repos. Documentation for this can be found [here](https://github.com/gslab-econ/template)
+  *Note: in some cases the "release" directory will be named "build" in our project repos
+
 ### Useful resources
 
 * Intro to git: [here](https://philchodrow.github.io/cos_2017/1_terminal_and_git/Introduction%20to%20git.pdf)
