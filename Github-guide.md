@@ -30,7 +30,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * Anyone can create a task.
 * If PG or PN assigns you to do something by e-mail or in a face-to-face meeting, you are responsible for recording this in a GitHub issue. This should be your first step after the meeting so we don't lose track of tasks.
   * If you create the issue, tag PG or PN to let them know this has been created. Keep the ticket in your column. They will edit the ticket if necessary. 
-* Every task for an RA should have a specific assignee. So if you create a task for yourself, you should assign yourself. 
+* Every task for an RA should have a specific assignee, though sometimes the assignment is implicit rather than explicit. If you create a task for yourself (or a PI creates one for you) and the task enters directly into your column, the "projects" heading in the ticket will reflect the assignment and so the "assignee" heading can be left blank.
 * Every task should have an objective at the top which states the overall goal of the ticket
 * If the task is not clear to the assignee, they should always ask for clarification from one of the PIs. This is a good use of daily check-in or of just dropping by the PI office. 
 * The assignee should create a separate git branch for each task that involves code or output stored in the repository. The new branch should be called `issue_###_brief_description`, where ### corresponds with the issue number. Make sure you do not push your changes to `master` before the task is completed.
