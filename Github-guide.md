@@ -125,6 +125,10 @@ Assignee should:
   * When the assignee has completed the additional request, they should again tag the PI and move the ticket to the PI’s column.
 * The PI may require changes in the /issues/###_brief_description/* output files. To change the files, pull the issue from the last commit before deleting the issues branch and make a new stable link with the updated files.
 
+## Directory structure
+* We try to follow the directory structure used by `gslab`. They published a template [here](https://github.com/gslab-econ/template).
+  * One potentially confusing thing is that in the strategic [repo](https://github.com/ganong-noel/strategic), the directory which should be named `analysis/release/` was accidentally named `analysis/build`. It is too costly to change the name at this time so for now we are stuck with the wrong name.
+
 ## Other Github notes
 
 ### Prioritizing work:
