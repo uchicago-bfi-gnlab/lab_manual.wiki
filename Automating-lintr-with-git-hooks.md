@@ -8,9 +8,14 @@ If someone has already add `.githooks/pre-commit` to the repo, all you have to d
 
 ## Tell git to look for hooks in `.githooks` ` 
 
+By default, git looks for hooks in the director `.git/hooks/` which cannot be tracked by git. Our solution is to make a new folder `.githooks` in the root directory of the repo that contains hooks and can be tracked. We need to tell git to look there by updating the config file, which can be handled through the command line like so:
+
 ```
 git config core.hooksPath .githooks
 ```
+
+To revert to the defaults, type `git config core.hooksPath .git/hooks/`
+
 
 ## Add exceptions and change defaults in `.lintr`
 
