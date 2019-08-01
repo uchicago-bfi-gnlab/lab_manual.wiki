@@ -16,6 +16,19 @@ git config core.hooksPath .githooks
 
 To revert to the defaults, type `git config core.hooksPath .git/hooks/`
 
+## Find the appropriate location and add it to your PATH environment variable
+
+In R Studio console run `R.home()` to return the R home directory and `Sys.getenv("R_LIBS_UDER")` to return the libraries for user. 
+
+Once you locate these paths:
+
+In GitBash you will run the following (replace `/c/Users/User02/Documents/R/win-library/3.5` and `/c/Program Files/R/R-3.5.2/bin/x64` with paths attained above). 
+```
+echo 'export PATH="${PATH:+${PATH}:}/c/Program Files/R/R-3.5.2/bin/x64"' >> ~/.profile
+```
+```
+echo 'export R_LIBS_USER=/c/Users/User02/Documents/R/win-library/3.5' >> ~/.profile
+```
 
 ## Add exceptions and change defaults in `.lintr`
 
