@@ -13,3 +13,7 @@ Guides
 * [[Writing style guide]]
 * [[Replication kit guide]]
 * [[Paper production guide]]
+
+Resources
+
+* [[Dynamic stochastic optimization]]
