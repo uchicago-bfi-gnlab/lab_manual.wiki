@@ -1,0 +1,8 @@
+Here are a few related resouces. I'm not sure which will turn out to be most relevant or useful, so I'm giving several:
+* [solvingmicrodsops.pdf](https://github.com/ganong-noel/strategic/files/2813113/solvingmicrodsops.pdf). This is Chris Carroll's explanation of the general problem. He invented a method to speed up solving these models accurately which is called the method of endogenous grid points. (Prior to this, researchers would use the same grid in every time period, which is less efficient).
+* [problemSet3_2013.pdf](https://github.com/ganong-noel/strategic/files/2813117/problemSet3_2013.pdf), 
+[PS3_Noel_FINAL.PDF](https://github.com/ganong-noel/strategic/files/2813119/PS3_Noel_FINAL.PDF). See question 2 in this problem set and my writeup. This was from Alp Simsek's macro field course at MIT. I am going to save what I _think_ is the matlab code with the solution, which might be helpful in `strategic_drive/lit/numerical methods/`.
+* Alp (and Laibson, see below) cites Stokey and Lucas. Alp specifically cites Chapter 4. I saved a pdf of that textbook to `strategic_drive/lit/numerical methods/`, and you might also find it at the library.
+* David Laibson notes from first-year PhD macro. If you look at slide 13 of lecture 1, he cites three methods for solving these dynamic programing problems. I think what they are doing is related to option (3), i.e. iterating numerically, which is discussed a bit more in Lecture 2.
+[2010c Lecture 01 Fall 2015.pdf](https://github.com/ganong-noel/strategic/files/2813135/2010c.Lecture.01.Fall.2015.pdf)
+[2010c Lecture 02 Fall 2015.pdf](https://github.com/ganong-noel/strategic/files/2813136/2010c.Lecture.02.Fall.2015.pdf)
