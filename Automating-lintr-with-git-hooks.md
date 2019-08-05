@@ -18,7 +18,7 @@ To revert to the defaults, type `git config core.hooksPath .git/hooks/`
 
 ## Find the appropriate location and add it to your PATH environment variable
 
-In R Studio console run `R.home()` to return the R home directory and `Sys.getenv("R_LIBS_UDER")` to return the libraries for user. 
+In R Studio console run `R.home()` to return the R home directory and `Sys.getenv("R_LIBS_USER")` to return the libraries for user. 
 
 Once you locate these paths:
 
