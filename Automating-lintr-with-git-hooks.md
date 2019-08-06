@@ -39,6 +39,8 @@ Some style issues are impossible to fix (e.g. `library(RColorBrewer)` fails the 
 1. In the base directory of your repo add a file named `.lintr`
 1. [Add exceptions](https://github.com/jimhester/lintr#project-configuration) as needed
 
+Alternatively - in script before committing put `RColorBrewer` in quotes: `library("RColorBrewer")` or include `# nolint`: `library(RColorBrewer) # nolint` to pass `object_name_lintr`. 
+
 ## Automating style code in RStudio
 In RStudio you can highlight your code and press `ctrl + shift + A` to format your code. 
 
