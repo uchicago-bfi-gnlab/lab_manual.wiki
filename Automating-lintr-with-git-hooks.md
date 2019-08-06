@@ -16,19 +16,21 @@ git config core.hooksPath .githooks
 
 To revert to the defaults, type `git config core.hooksPath .git/hooks/`
 
-## Find the appropriate location and add it to your PATH environment variable
+## For Windows: Writing a .profile file to set up environmental variables 
 
 In R Studio console run `R.home()` to return the R home directory and `Sys.getenv("R_LIBS_USER")` to return the libraries for user. 
 
 Once you locate these paths:
 
-In GitBash you will run the following (replace `/c/Users/User02/Documents/R/win-library/3.5` and `/c/Program Files/R/R-3.5.2/bin/x64` with paths attained above). 
+In GitBash you will run the following (remember to replace `/c/Users/User02/Documents/R/win-library/3.5` and `/c/Program Files/R/R-3.5.2/bin/x64` with your specific paths attained above): 
 ```
 echo 'export PATH="${PATH:+${PATH}:}/c/Program Files/R/R-3.5.2/bin/x64"' >> ~/.profile
 ```
 ```
 echo 'export R_LIBS_USER=/c/Users/User02/Documents/R/win-library/3.5' >> ~/.profile
 ```
+Use `cat ~/.profile` in git bash to see the contents of this .profile file. 
+After editing the .profile file, exit the git bash window and restart so the new environment variables are set properly. 
 
 ## Add exceptions and change defaults in `.lintr`
 
