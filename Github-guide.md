@@ -110,7 +110,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 
 Assignee should:
 
-* Use a squash merge to merge the issue-specific branch into the master branch.
+* Use a squash merge to merge the issue-specific branch into the master branch. If the work is diagnostic in nature and performed entirely within an issues subdirectory, the branch should not be merged.  
 * Leave a comment in the task's original GitHub issue with 
   * a link to the pull request 
   * a summary of the task or a [permalink](https://help.github.com/en/articles/getting-permanent-links-to-files) to the `/issues/###_brief_description/*` output file (or subdirectory) as the final comment.
