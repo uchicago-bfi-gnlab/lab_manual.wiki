@@ -17,4 +17,4 @@ Guides
 
 Resources
 
-* [[Dynamic stochastic optimization]]
+* [[Simulation techniques]]
