@@ -14,7 +14,7 @@ Here are a few related resources. I'm not sure which will turn out to be most re
 Original (tweet)[https://twitter.com/p_ganong/status/1160547244984217602]
 
 Answers:
-* The biggest thing is making sure they understand GMM first. For that, I recommend staring at a bunch of (examples)[https://www.nuffield.ox.ac.uk/users/hall/gmmnotes.pdf] showing OLS and IV as special cases. SMM comes from wanting to do GMM but not being able to explicitly write the model moments. The general rule for doing econometrics when you can't/aren't smart enough to do the analytic derivation is simulation! A good single resource is 
-@QuantEcon's SMM (notes)[https://notes.quantecon.org/submission/5b3db2ceb9eab00015b89f93]. It includes Python code, and the best way to learn econometrics is doing it.
+* The biggest thing is making sure they understand GMM first. For that, I recommend staring at a bunch of [examples](https://www.nuffield.ox.ac.uk/users/hall/gmmnotes.pdf) showing OLS and IV as special cases. SMM comes from wanting to do GMM but not being able to explicitly write the model moments. The general rule for doing econometrics when you can't/aren't smart enough to do the analytic derivation is simulation! A good single resource is 
+@QuantEcon's SMM [notes](https://notes.quantecon.org/submission/5b3db2ceb9eab00015b89f93). It includes Python code, and the best way to learn econometrics is doing it.
 * I encoutered the same Q during my MPhil at Oxford. I learned SMM techniques by reading papers and reviewing their code. I recommend structural lifecycle papers by Attanasio, Blundell, Low, Pistaferri et al.
-* Chapter 10 of Ken Train's (book)[https://eml.berkeley.edu/books/choice2nd/Ch10_p237-258.pdf]
+* Chapter 10 of Ken Train's [book](https://eml.berkeley.edu/books/choice2nd/Ch10_p237-258.pdf)
