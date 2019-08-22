@@ -15,7 +15,10 @@ This document describes default settings. We deviate from these defaults in spec
     * for two colors or with an idea that we are moving around a single variable, we use `Blues`
     * for qualitaitve differences, we use `Set2`. if possible, add other info (e.g. `shape` aesthetic) so lines are distinguishable in black-and-white printing.  
 * Scales: use `scale_y_continuous(labels = scales::percent)` for variables measured in percent and `scale_y_continuous(labels = scales::dollars)` for variables measured in dollars
-* Animations: save intermediate plots in a list and then use `save_animation()` to automatically save the graphs following the naming conventions. See MWE [here](https://github.com/ganong-noel/lab_code/tree/master/examples/save_animation_example.R), which includes tips on getting the legend not to move. 
+* Animations: save intermediate plots in a list and then use `save_animation()` to automatically save the graphs following the naming conventions. See MWE [here](https://github.com/ganong-noel/lab_code/tree/master/examples/save_animation_example.R), which includes tips on getting the legend not to move.
+  * The argument `show.legend` can be added to a geom to ensure that it does not appear in the legend. This may be useful for adding text or shading without altering the legend from earlier plots.
+  * The argument `drop` can be set to `FALSE` in `scale_colour_manual()` (and similar functions) to include an item on the scale for levels of a factor which are not currently on the plot. This is useful if for example different colors are being revealed at different times. Make sure that the variable being mapped to color (or similar) is explicitly a factor (not, for example, a logical) to get this to work. 
+  * Labels can be added to faceted plots using `geom_text()` rather than annotate which will apply the label all facets. The `geom_text()` should take a separate data frame which includes your label, the location you want it and the facet it should appear in. More detail in this [stack exchange post](https://stackoverflow.com/questions/11889625/annotating-text-on-individual-facet-in-ggplot2). 
 * Histograms with two series
   * use bars side-by-side to emphasize similarity (e.g. Figure 1 in our strategic default paper)
   * solid vs hollow bars to emphasize difference (e.g. online appendix figure 19 in our UI paper)
