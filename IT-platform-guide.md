@@ -14,8 +14,9 @@
   * Code
   * Statistical output
   * Data
-    * For files above 200mb but below 2GB, use git lfs and add a note in the readme listing the large files
+    * For files above 200mb but below 2GB, use git lfs and add a note in the readme listing the large files.
     * For files above 2GB or which have security requirements, we will use alternative university-maintained storage. Git lfs [quick start](https://git-lfs.github.com/), [comprehensive tutorial](https://github.com/git-lfs/git-lfs/wiki/Tutorial), and [github recs on collaboration with git lfs](https://help.github.com/articles/collaboration-with-git-large-file-storage/)
+    * In your script, use a name like `outside_data_path` to describe the file path for the data in order to clarify that you are using data not included in the repo.
 * Google Drive
   * Google docs (e.g. notes and meetings) 
   * Prior literature
