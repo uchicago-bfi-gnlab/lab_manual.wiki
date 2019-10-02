@@ -40,6 +40,7 @@
     * We generally do not allow remote work on travel days
     * When working remotely, assume all communication is electronic. Please send a summary of progress and questions for us inside relevant issue tickets at the end of each work day. We will sometimes organize calls, but the electronic communication should be self-contained. 
 * Positions in gnlab usually start on June 15 and end on July 1, so as to allow for handoffs between different cohorts.
+* If your parents are in town, feel free to show them around the office and bring them to standup.
 
 
 # Security and Backups
