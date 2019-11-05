@@ -184,6 +184,7 @@ Examples of qualitative statements that do not need to be checked
 - [ ] Check that all facts are supported
    - Most facts should already have a comment/sticky in the lyx document with a pointer to a source (i.e., table/figure either internal or external). RA should check that the sourced content actually contains fact. If they cannot add the source, find UNSUPPORTED. If the source conflicts, add MAYBE WRONG to the sticky, followed by an explanation of the problem.
    - If a fact lacks a comment/sticky, add UNSUPPORTED 
+   - Process note for facts documented with "test_that" statements in code: The comment/sticky should refer to the name of the code file and include a snippet of the test_that statement so PIs and RAs can easily check the latest version of the file to confirm that the statement is correct. Example: "SOURCE test_that statement in representativeness_v2.R reading "xxx xxx""
 
 **Notes**
 
