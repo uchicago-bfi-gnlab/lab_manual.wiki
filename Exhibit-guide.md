@@ -35,3 +35,6 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
     vert_line = p9.geom_vline(xintercept = 1.5, linetype = '--')
     plot = plot + p9.geom_line(alpha=0.5) + shapes + vert_line
     ```
+
+## Make tex tables
+* be sure to not wrap tables in a float. for example, using the `stargazer` package in R, set `float = FALSE`
