@@ -13,7 +13,7 @@ Guides
 * [[Writing style guide]]
 * [[Replication kit guide]]
 * [[Paper production guide]]
-* [[Plot guide]]
+* [[Exhibit guide]]
 
 Resources
 
