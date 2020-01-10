@@ -18,3 +18,7 @@ Answers:
 @QuantEcon's SMM [notes](https://notes.quantecon.org/submission/5b3db2ceb9eab00015b89f93). It includes Python code, and the best way to learn econometrics is doing it.
 * I encoutered the same Q during my MPhil at Oxford. I learned SMM techniques by reading papers and reviewing their code. I recommend structural lifecycle papers by Attanasio, Blundell, Low, Pistaferri et al.
 * Chapter 10 of Ken Train's [book](https://eml.berkeley.edu/books/choice2nd/Ch10_p237-258.pdf)
+
+## High-dimensional fixed effects
+* Former JPMCI fellow Robert McDowall's [notes](https://github.com/ganong-noel/ra_manual/files/4045402/methodology_large_panel_data_mcdowall.pdf)
+ 
