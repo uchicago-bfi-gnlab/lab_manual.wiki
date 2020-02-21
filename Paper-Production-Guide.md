@@ -57,6 +57,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 - 8 hours (1 RA)
 
 **Goal**
+- [ ] update all the paths in Lyx from `input/needs_path` to correct path. compare old compiled PDF and new compiled PDF side-by-side to be sure that plots didn't change.
 - [ ] Confirm that results reported in paper would be unchanged if all externals calls to Google Drive, Dropbox, etc. are pointed to the most recent version 
 - [ ] Check that the figures in `input` have counterparts that match in both name and content in `out` 
 - [ ] All figures and tables are linked to their production versions in `out` rather than their temporary versions in `input` 
