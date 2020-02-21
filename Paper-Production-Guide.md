@@ -200,13 +200,13 @@ NOTE: For ALL changes to lyx text, use **track changes**
 - [ ] _factcheck_ Produce a version of `draft.lyx` where every claim is either supported, marked unsupported, or maybe wrong 
 - [ ] _table and figure references for attention_ Version of the preceding file labeled "for attention" that include only flags for items that need review.
 
-## Paper_production DEF - Check sample and variable definitions
+## Paper_production DEF - Check sample definitions, variable definitions, empirical specification, model specification
 
 **Work Allocation**
 - 8 hours (1 RA)
 
 **Goals**
-- [ ] Main statements made in paper about definitions of samples and variables are consistent with code. 
+- [ ] Main statements made in paper are consistent with code. This applies to sample definitions, variable definitions, empirical specification, and model specification (depending on which section of the paper you are working on).
 - [ ] Checking every variable and sample definition can for some projects take a large amount of time. By default, this task should be limited to a single person-day of work. Unless specifically directed otherwise, you should focus on checking the definition of the main sample(s) in the paper and variables in the core specification(s), and either ignore or just spot-check robustness analyses, supplemental analyses in appendices, etc.
 
 **Deliverables**
