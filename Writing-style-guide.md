@@ -12,8 +12,10 @@ For style questions not explicitly addressed here, we will follow whatever the A
   * Exception: If an acronym is not well-known to readers and hasn’t been used in several sections it is OK to re-spell it out.
 * Minimize the use of footnotes in an appendix
 * All Lyx comments (“yellow stickies”) should begin with “SOURCE” or “BACKGROUND”
-* Use “et al.” for references to papers with four or more authors: “Gentzkow et al. 2004” not “Gentzkow, Glaeser, and Goldin 2004.”
-* Separate multiple references in parenthetical references with semicolons not commas: “(Gentzkow and Shapiro 2006; Shapiro 2012)” not “(Gentzkow and Shapiro 2006, Shapiro 2012)”. However, a list of references outside of parentheses should be separated by commas.
+* Citation guidance
+  * Use “et al.” for references to papers with four or more authors: “Gentzkow et al. 2004” not “Gentzkow, Glaeser, Goldfish, and Goldin 2004.”
+  * Separate multiple references in parenthetical references with semicolons not commas: “(Gentzkow and Shapiro 2006; Shapiro 2012)” not “(Gentzkow and Shapiro 2006, Shapiro 2012)”. However, a list of references outside of parentheses should be separated by commas.
+  * When there is a list of citations, the papers should be ordered alphabetically by the last name of the first author
 
 ## From [Gentzkow Shapiro Lab](https://github.com/gslab-econ/ra-manual/wiki/Paper-Drafts)
 
