@@ -38,3 +38,4 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
 
 ## Make tex tables
 * be sure to not wrap tables in a float. for example, using the `stargazer` package in R, set `float = FALSE`
+* tables should have a double horizontal line at the top and a single horizontal line at the bottom.
