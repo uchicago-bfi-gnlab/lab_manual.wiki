@@ -5,7 +5,7 @@ For style questions not explicitly addressed here, we will follow whatever the A
 * Capitalize “Section”
 * “U.S.” has two periods
 * Refer to Appendix sections as “Appendix <letter.number>”, not “Appendix Section <letter.number>”. In main text, refer to the "online Appendix <letter.number>". Inside appendix, refer to "Appendix <letter.number>".
-* A paper is singular (e.g. “Ganong and Noel find”). Strive to describe a paper, its data and its research design, rather than the author(s).
+* A paper is singular (e.g. “Ganong and Noel finds”). Strive to describe a paper, its data and its research design, rather than the author(s).
 * Wrap equation numbers in parentheses: “Equation (1), not equation 1.”
 * In general, we want to reference online appendices by their order in the appendix. Sometimes, however, we deviate because we need to maintain the overall structure of the appendices.
 * AER guide: “On first references, use the full name followed by the abbreviation in parentheses. Subsequent references should use abbreviation only; for example: Social Science Research Council (SSRC) [first reference], SSRC [subsequently].”
