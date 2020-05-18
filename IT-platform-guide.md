@@ -9,6 +9,10 @@
 # lyx
 * We write papers in Lyx
 
+# disclosures from Chase
+* Files go in `analysis/input/disclose/<date>/` in `master` branch
+  * for `tex` tables and individual `pdf` plots, make a second copy of these files in the the `analysis/input/disclose/latest/` folder. (do not put Excel workbooks, PDF chartbooks and HTML renderings of tables into this folder.)
+
 # lab storage
 * Github
   * Code
