@@ -1,6 +1,10 @@
 
 This document describes default settings. We deviate from these defaults in specific cases when a plot is unclear or ugly.
 
+## Capitalization (from gslab)
+* Titles of tables and figures, are written in “title caps” (e.g., "Main Results" not "Main results").
+* Axis labels, row and column headers in tables, etc. should only have the first word capitalized (e.g., “Log population” not “Log Population”)
+
 ## Make plots in R
 * Legend positioning
     * Default is bottom-right `c(0,1)` inside the plotting area
