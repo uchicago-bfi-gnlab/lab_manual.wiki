@@ -18,7 +18,10 @@
   * Include a unit test for every crucial output number. By crucial, we mean a parameter that has a big impact on our estimates. You decide what is crucial (it is somewhat subjective).
 * Complete code shouldn’t throw warnings. If code does throw warning, have a comment explaining why.
 * Review output carefully. View the data frame at every stage. 
+* Joins should explicitly specify what variables you are joining on.
 
+## When does my code need to meet these standards?
+* Code which is merged to `master` needs to meet these standards. It is OK to be sloppier for exploratory work.
 
 # Language-specific
 ### R
