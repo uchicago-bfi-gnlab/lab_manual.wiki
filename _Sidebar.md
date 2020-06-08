@@ -14,6 +14,7 @@ Guides
 * [[Replication kit guide]]
 * [[Paper production guide]]
 * [[Exhibit guide]]
+* [[AEA Submission guide]]
 
 Resources
 
