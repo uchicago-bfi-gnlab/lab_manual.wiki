@@ -100,7 +100,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 - For each broken cite in the paper, reference a printout of the draft to see what the correct cite should be. Update accordingly, using the correct key in the new bib file.
 
 **Deliverables**
-- [ ] An updated draft.lyx/online.lyx file with corrected in-text citations and references. Use **track changes** in lyx
+- [ ] An updated paper.lyx file with corrected in-text citations and references. Use **track changes** in lyx
 - [ ] A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require PI review.
 
 ## Paper_production PROOF for ARS - Proofread spelling, grammar, references, clarity
@@ -190,7 +190,7 @@ Examples of qualitative statements that do not need to be checked
 **Notes**
 
 - For ALL changes to lyx text, use **track changes**
-- Please do all work (comments, new stickies, updates to existing stickies) within  draft.lyx. This permits easy back-and-forth until all facts are correctly sourced. 
+- Please do all work (comments, new stickies, updates to existing stickies) within paper.lyx. This permits easy back-and-forth until all facts are correctly sourced. 
 - The above note does not preclude making additional comments/raising notifications in the github issue
 - After you submit the deliverable, expect to iterate on the _factcheck_ portion until all the unsupported or maybe wrong claims have been addressed and all track changes have been accepted or rejected
 
@@ -198,7 +198,7 @@ Examples of qualitative statements that do not need to be checked
 
 NOTE: For ALL changes to lyx text, use **track changes**
 
-- [ ] _factcheck_ Produce a version of `draft.lyx` where every claim is either supported, marked unsupported, or maybe wrong 
+- [ ] _factcheck_ Produce a version of `paper.lyx` where every claim is either supported, marked unsupported, or maybe wrong 
 - [ ] _table and figure references for attention_ Version of the preceding file labeled "for attention" that include only flags for items that need review.
 
 ## Paper_production DEF - Check sample definitions, variable definitions, empirical specification, model specification
@@ -225,7 +225,7 @@ NOTE: For ALL changes to lyx text, use **track changes**
 **Deliverables**
 
 - [ ] Add missing dataset citations using Zotero
-- [ ] A version of `draft.lyx` where these data sources are included in the bibliography. The citations do not need to be added to the text.
+- [ ] A version of `paper.lyx` where these data sources are included in the bibliography. The citations do not need to be added to the text.
 - [ ] A github comment listing the JPMCI data sources which are missing from appendix table
 
 ## Paper_production THANK- Check acknowledgement of comments and funding
