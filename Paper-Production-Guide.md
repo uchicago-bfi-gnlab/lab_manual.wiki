@@ -130,6 +130,10 @@ Note: Use **track changes** in lyx
 - [ ] A single pdf document with any changes/comments that can’t be inputted in lyx clearly marked using Adobe Acrobat’s commenting tools. 
 - [ ] Upload both to github issue by dragging and dropping.
 
+_remarks_
+* If you make the same edit in several places (e.g. U.S., semicolons, etc), it is fine to just have a sticky explaining this the first time. This should helpfully save you time.
+* First review the PDF, then review the Lyx. However, please enter edits/comments preferentially in the Lyx document since it is a bit easier for us to address issues efficiently from the Lyx doc
+
 ## Paper_production PROOF for RA - Proofread table references, math, spacing
 
 **Work Allocation**
