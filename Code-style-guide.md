@@ -10,6 +10,7 @@
   * Only use comments when you cannot convey the information through well-named objects. See Chapter 7 of CodeAndData. 
 * Conditional on being clear, parsimony is better. If you have copy-pasted twice, it is time to rewrite your code.
   * The [functions](https://r4ds.had.co.nz/functions.html) and [iteration](https://r4ds.had.co.nz/iteration.html) chapters of the R4DS textbook are helpful for learning how to write concise code.
+* When filtering a data frame, use a new line for each filter condition (e.g. `filter(x, \n y)` and not `filter(x, y)`)
 
 ## Unit tests, parameters, clean execution
 * Write unit tests of functions before you start writing code on a problem. See Chapter 8 of CodeAndData.
