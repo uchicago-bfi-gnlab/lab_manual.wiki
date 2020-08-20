@@ -217,6 +217,20 @@ NOTE: For ALL changes to lyx text, use **track changes**
 **Deliverables**
 - [ ] A list of any inconsistencies between text and code
 
+
+## Paper_production SOCIAL - Make annotated plots for social media
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Goals**
+* formatting for social media of the paper's key plots following guidelines [here](https://github.com/ganong-noel/ra_manual/wiki/Exhibit-guide)
+
+**Deliverables**
+
+- [ ] `png` files
+
+
 ## Paper_production SOURCE - Check Data Citations and Clearance to Use
 
 **Work Allocation**
