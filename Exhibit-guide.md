@@ -27,6 +27,12 @@ This document describes default settings. We deviate from these defaults in spec
 * Histograms with two series
   * use bars side-by-side to emphasize similarity (e.g. Figure 1 in our strategic default paper)
   * solid vs hollow bars to emphasize difference (e.g. online appendix figure 19 in our UI paper)
+* For social media
+  * Extra wide: use 8 x 4 aspect ratio
+  * Include a plot title with the lesson (e.g. "Two-thirds of unemployment recipients have benefits greater than earnings" not "Distribution of UI replacement rates")
+  * Plots should be self-explanatory without reference to figure notes. This usually requires adding explicit annotations, like [this](https://github.com/ganong-noel/ra_manual/blob/master/sample_annotated_plot.jpeg).
+  * For line plots, place labels for each series next to the series itself, like [this](https://bfi.uchicago.edu/key-economic-facts-about-covid-19/#expanded-benefits)
+  
 
 ## Make plots in Python
 Refer the the plot guide for R above for style. We use the package `plotnine` to make plots in python that look similar to `ggplot2` plots in R. Note the following useful tips:   
