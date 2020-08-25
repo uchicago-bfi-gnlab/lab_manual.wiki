@@ -19,7 +19,9 @@
 # lab storage
 * Github
   * Project repo -- code, statistical output, paper, slides. To keep the repo lightweight, large files (> 100MB) are stored in a separate repo named `data_<type_of_data>`. When accessing these data, use a name like `outside_data_path` to describe the file path for the data in order to clarify that you are using data not included in the repo.
-  * Data repo -- upload files using git lfs. [quick start](https://git-lfs.github.com/), [comprehensive tutorial](https://github.com/git-lfs/git-lfs/wiki/Tutorial), and [github recs on collaboration with git lfs](https://help.github.com/articles/collaboration-with-git-large-file-storage/)
+  * Data repo 
+    * upload files using git lfs. [quick start](https://git-lfs.github.com/), [comprehensive tutorial](https://github.com/git-lfs/git-lfs/wiki/Tutorial), and [github recs on collaboration with git lfs](https://help.github.com/articles/collaboration-with-git-large-file-storage/)
+    * upload a 100 row CSV preview of the file separately. this is useful because git lfs files are not previewable on github.
 * Google Drive
   * Google docs (e.g. notes and meetings) 
   * Prior literature
