@@ -2,16 +2,19 @@
 * We care first and foremost about figuring out which policies help people in financial distress and sharing what we learn with the world.
 * We think that economics is a lot more fun when you spend time talking through ideas at the whiteboard rather than working on them alone.
 * We are deeply committed to your professional development, regardless of whether you want to do a PhD in economics, work in the public sector or work in the private sector.
-* We expect everyone to be an [[analyst, not a coder]]. This includes an "obligation to dissent".
+* We expect everyone to be an [[analyst, not a coder]]. 
+* We value candor
+  * "never be the senior person with a secret" This is a saying the US Navy which we learned from a coworker at JPMorganChase Institute who is in the naval reserves. Everyone makes mistakes in their code. When you find a mistake in yours or a colleague's, please let us know.
+  * "where the bodies are buried" A big challenge for empirical economics is that sometimes statistical results are fragile. If this is the case for a result in a project we are working on, we want to know! To that end, we encourage you to think of robustness checks that we have not thought of, implement them, and tell us what you find.
+  * "obligation to dissent" If you can think of a more thoughtful way to achieve the objective we are interested in, we are eager to hear your suggestions.
+
 
 # The Job
-* If there’s something you don’t understand, please tell us. We’d much rather teach you about the concept than end up with you unsure if you did the right thing and us unsure if your code is right!
-* We place a high value on transparency. Everyone makes mistakes in their code. When you find a mistake in yours (or ours), please let us know right away.
+* If there’s something you don’t understand, please tell us. We’d much rather teach you about the concept than end up with you unsure if you did the right thing and us unsure if your code is right! 
 * Measure twice, cut once. We would rather have a small amount of output you are sure is correct rather than a lot of output that you are unsure about.
 * We place a high value on clear writing. Provide context such that other readers (us, your future self, another gnlab RA) who knows less about the topic can understand what you did.
 * We will try give you estimates of how long a task should take. If our estimates are way off (too long or too short), let us know. Maybe we estimated task length wrong or maybe we did not describe the task adequately.
-* A big challenge for empirical economics is that sometimes statistical results are fragile. If this is the case for a result in a project we are working on, we want to know! To that end, we encourage you to think of robustness checks that we have not thought of, implement them, and tell us what you find.
-* We want to benefit from your creativity as well as your time. We will do our best to communicate both the objective of a task as well as the proposed tactics. If you can think of a more thoughtful way to achieve the objective we are interested in, we are eager to hear your suggestions.
+* We want to benefit from your creativity as well as your time. We will do our best to communicate both the objective of a task as well as the proposed tactics. 
 * Not all of the work you do will make it into the papers that we write. Neither does all of the work that we do. This is not a reflection of the quality of your work. This is a normal part of research and also happens in government and the private sector. 
 * If you have an issue with the behavior of a PI or an RA, please bring it to the attention of either a PI or the appropriate person in HR. Details [here](https://docs.google.com/document/d/1wJkKSdUJzZrWjvUj5iD2c9CMZG3BA1jHA5qdywbimFg/edit)
 
@@ -51,6 +54,7 @@
 # Professional Development
 * Before you start, we will recommend a few books on writing good code and staying organized as well as a few academic papers related to the topic that you will be working on.
 * We are committed to two-way feedback (i.e. we tell you how you can improve and you tell us how we can improve). We do two-way feedback once a month when you first start the job and at least once a quarter during your time with us.
+* By 5pm the night before a two-way feedback session, we ask that you write a brief note describing what you think is going well, how you think you can improve, and any questions you have. After the session, you will write up some brief notes summarizing the conversation.
 * We are committed to giving you regular feedback on how to improve your code.
 * We are committed to ensuring that you learn new skills.
 * We will try to explain our reasoning for tasks we assign.
