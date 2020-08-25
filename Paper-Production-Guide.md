@@ -327,6 +327,13 @@ NOTE: For ALL changes to lyx text, use **track changes**
   - (i) a place it is referenced in the paper or online appendix, or 
   - (ii) that the claim does not appear to be referenced
 
+
+## Paper_production CIRCULATE 
+_task for a PI_
+
+- [ ] upload as NBER working paper
+- [ ] send to BFI as working paper
+
 ## Paper_production GALLEY - Check galley proofs
 
 **Work Allocation**
