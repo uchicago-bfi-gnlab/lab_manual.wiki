@@ -40,3 +40,8 @@ Not hard and fast rules, but excessive violations should be flagged
   * “Typically, most RAP-relevant paragraphs have about 5 or 6 sentences. If there are many more, there is either more than one point tried in the paragraph or a point that is not clear enough to distill the details. If there are fewer than six sentences, the idea may need further development to stand on its own”
 * Words per sentence
   * “20 to 25 tops” 
+
+## slides
+* No acronyms
+* Author names: write out <= 2 names. For > 2, use et al.
+* Have a button at the end of each section to allow you to jump to the conclusion slide
