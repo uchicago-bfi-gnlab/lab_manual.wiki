@@ -22,7 +22,7 @@ We used to keep all our lab knowledge in the `lab_docs` folder on google drive. 
 * CCC is a citation
 * NNN means the author wants Pascal __Noel__ to read this. 
   * After Pascal reads it, he will change to the author’s initials 
-* GGG for Peter G, JJJ for Guillermo Carranza Jordan, RRR for Peter R, BBB for Tessa B
+* GGG for Peter G, WWW for Wuthenow, RRR for Peter R, BBB for Tessa B, ZZZ for Zhang
 
 ## Todo lifecycle
 1. Candidate_TODO means the author wants the other PI to read this
