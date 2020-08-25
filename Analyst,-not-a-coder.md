@@ -41,7 +41,7 @@ Most of the time, we will ask for additional iterations of output. This is chall
 
 ## Clarity and proofreading
 
-Here are some rules that apply equally to writing in a paper and writing in github comments and markdown memos that you send us.
+Here are some "rules" we think are helpful for all types of writing: academic papers, markdown memos, and github comments.
 
 > __Clarity__: Rule #4: No great paper—no matter how well constructed, brilliant, and well written—first emerged from the author’s printer in that form. It was rewritten at least 10 times. Rewriting is the true art of writing.
 
@@ -63,11 +63,14 @@ __Clarity__
   * The work assigned doesn't provide a compelling answer to the objective in the ticket because of z
   * A skeptic would also really want to know about q to find this answer credible
 
-__Proofreading__
+__Tips on Proofreading__
 
 * Print a hard copy
 * Block external noise. Pascal has special headphones for this.
 * Go to a place where no one will bug you. Peter likes to go to the fourth floor of Harris.
+
+__How much should I proofread?__
+* Your level of effort should be highest for longer products (e.g. a memo, whether written in markdown or google docs) and work products where the subject matter is complex.
 
 # "Live" summaries
 * Sometimes during a weekly meeting, we will ask you to give an update to the rest of the lab (not just the PI who has been supervising your ticket) of what you are working on and what you have learned. When we do this, we recommend that you practice in advance at least once. Before we give a presentation, we usually practice it five times. When we were starting out in our careers, we practiced even more often than this. 
