@@ -156,6 +156,8 @@ When you are working on an issue and it is now time for someone else to work on 
 * We name files as “file_description” with no date in the name. 
   * Git/Github capture the revision history quite nicely so it’s fine to overwrite your old output when you update a document.
 
+### email notifications
+* Always review github comments in the web browser, not via the automatically-generated emails. The reason for this is that when a github comment is updated, it does not trigger a new email notification.
 
 ### Useful resources
 
