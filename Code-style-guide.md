@@ -22,7 +22,7 @@
 * Joins should explicitly specify what variables you are joining on.
 
 ## When does my code need to meet these standards?
-* Code which is merged to `master` needs to meet these standards. It is OK to be sloppier for exploratory work.
+* Code which is merged to `master` needs to meet these standards. It is OK to be sloppier for exploratory work. However, it is useful to think about sloppy code in terms of creating [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
 
 # Language-specific
 ### R
