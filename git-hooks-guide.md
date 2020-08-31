@@ -18,7 +18,9 @@ By default, git looks for hooks in the director `.git/hooks/` which cannot be tr
 git config core.hooksPath .githooks
 ```
 
-To revert to the defaults, type `git config core.hooksPath .git/hooks/`
+To revert to the defaults, type `git config core.hooksPath .git/hooks/`. 
+
+You will need to do this step each time you clone a repo.
 
 ## For Windows: Writing a .profile file to set up environmental variables 
 
