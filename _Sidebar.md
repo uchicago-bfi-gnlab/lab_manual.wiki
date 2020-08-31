@@ -16,6 +16,7 @@ Guides
 * [[Exhibit guide]]
 * [[AEA Submission guide]]
 * [[Backgrounders guide]]
+* [[Computing cluster guides]]
 
 Resources
 
