@@ -77,7 +77,7 @@ git config core.hooksPath .githooks
 
 Double check this works by  `git add`ing an R file with some style issues. When you `git commit`, you will be told where the style issues are and that in order to commit you must fix them.
 
-## Set-up step 4: Add `commit-msg` to .githooks`
+## Set-up step 4: Add `commit-msg` to `.githooks`
 1. Create a file called `commit-msg` in `.githooks`
 1. Copy the code from below
 1. Make the file executable. `chmod u+x pre-commit`
