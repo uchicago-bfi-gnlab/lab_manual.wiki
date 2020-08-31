@@ -34,4 +34,4 @@ Note: We’d like a detailed answer to the first question. For the other five qu
 
 ## Example reports
 
-
+Three example backgrounders can be found in this repo ([here](https://github.com/ganong-noel/lab_manual/tree/master/backgrounders))
