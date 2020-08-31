@@ -15,6 +15,7 @@ Guides
 * [[Paper production guide]]
 * [[Exhibit guide]]
 * [[AEA Submission guide]]
+* [[Backgrounders guide]]
 
 Resources
 
