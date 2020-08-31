@@ -1,10 +1,14 @@
-A solution to automate `lintr` on commit using [git hooks](https://githooks.com/).
+We use [git hooks](https://githooks.com/) for two purposes:
+1. To check that commits are appropriately linking issues numbers
+2. To automate checking that code conforms to the style guide
+
+
 
 **Requires**: [`lintr`](https://github.com/jimhester/lintr)  (install as you would normally install an R package)
 
 # How to set up locally
 
-If someone has already add `.githooks/pre-commit` to the repo, all you have to do is tell git where to look:
+If someone has already added `.githooks/pre-commit` and `.githooks/commit-msg` to the repo, all you have to do is tell git where to look:
 
 ## Tell git to look for hooks in `.githooks` ` 
 
@@ -70,4 +74,21 @@ git config core.hooksPath .githooks
 1. Make the file executable. `chmod u+x pre-commit`
 
 Double check this works by  `git add`ing an R file with some style issues. When you `git commit`, you will be told where the style issues are and that in order to commit you must fix them.
+
+## Set-up step 4: Add `commit-msg` to .githooks`
+1. Create a file called `commit-msg` in `.githooks`
+1. Copy the code from below
+1. Make the file executable. `chmod u+x pre-commit`
+``` 
+#!/bin/sh
+
+commit_regex='(#[0-9]+|Merg)'
+error_msg="\n\e[0;31mAborting commit. Your commit message is missing an issue number.\n\e[0m"
+
+echo $fil 
+if ! grep -iE $commit_regex $1; then
+    printf "$error_msg" >&2
+    exit 1
+fi
+```
 
