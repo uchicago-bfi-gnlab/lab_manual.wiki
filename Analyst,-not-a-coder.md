@@ -8,7 +8,6 @@ Your job in gnlab is to analyze and answer questions about the world. Writing co
   * Latest draft of slides or paper
   * Practice runthroughs
   * Objective at the top of github ticket
-  * Project wiki
   * Live discussion at checkin
 * If we haven't succeeded in explaining the context, please ask! A pet peeve of Peter’s from when he was an RA was being assigned work and not understanding how it fit in to the broader picture.
 
