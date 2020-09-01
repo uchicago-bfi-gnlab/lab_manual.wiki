@@ -46,7 +46,8 @@
 * If your parents are in town, feel free to show them around the office and bring them to standup.
 
 
-# Security and Backups
+# Confidentiality, Security and Backups
+* Keep all backgrounders and referee reports strictly confidential. In general, it is fine to talk about the research you are working on for the lab. However, if there is a gray area (e.g. you know that someone else's lab is doing closely related work) we would prefer that you check with us before talking about your work.
 * We expect you to two-factor every product that has it available.
 * Commit to github at least once per day. Work cannot live on your local machine alone.
 * Tell us if your laptop is hacked or stolen.
