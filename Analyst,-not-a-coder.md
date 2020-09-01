@@ -35,9 +35,10 @@ An effective ticket comment usually includes
 
 Most of the time, we will ask for additional iterations of output. This is challenging because it bc it adds an additional variable: your answers might change. Here, a good response includes the three items above, together with: 
 
-5. Did the answers change at all?
-    * Did the numbers change a little bit, but the interpretation is the same?
-    * Did the numbers change a lot? If so, why?
+5. Does the answer exactly replicate? 
+    * Did the numbers change a little bit, but the interpretation is the same? (we call this "numbers changing")
+    * Did the numbers change a lot? (we call this "sentences changing" or "substantively changing")
+    * If it isn't obvious already, why did the numbers change?
 
 ## Clarity and proofreading
 
