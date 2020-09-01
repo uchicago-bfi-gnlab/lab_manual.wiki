@@ -14,7 +14,12 @@ Your job in gnlab is to analyze and answer questions about the world. Writing co
 
 # Getting stuck
 
-Often when you are working on a problem you will encounter two options where you aren't sure what's the right choice. You are always welcome to ask a question and wait for feedback. Another option is to make a note in the github comment: "I had a choice between (a) and (b) and it wasn't obvious what to do. I provisionally made choice (a) for the following reasons, but glad to revisit." This allows you to surface parts of your work that you are uncertain about while still pushing forward with the analysis
+It is normal to get stuck. At the same time, we put a high premium on working autonomously. When you are unsure between two choices, you can
+1. ask us and wait for feedback
+1. make a choice your self and include a note in the github comment: 
+    > I had a choice between (a) and (b) and it wasn't obvious what to do. I provisionally made choice (a) for the following reasons, but glad to revisit. 
+
+When possible, we prefer path (2) because this allows you to surface parts of your work that you are uncertain about while still pushing forward with the analysis
 
 # Written output
 
