@@ -75,8 +75,10 @@ __Tips on Proofreading__
 * Block external noise. Pascal has special headphones for this.
 * Go to a place where no one will bug you. Peter likes to go to the fourth floor of Harris.
 
-__How much should I proofread?__
-* Your level of effort should be highest for longer products (e.g. a memo, whether written in markdown or google docs) and work products where the subject matter is complex.
+# Level of polish
+A constant tradeoff in writing code and prose is that having good style is time consuming. How much time to invest in style and polish?
+* For github comments and memos: more time for longer work products, more time where the subject matter is complex. Always proofread memos and material written for appendices of papers.
+* For code: writing sloppy code is called going into ["technical debt"](https://en.wikipedia.org/wiki/Technical_debt). Code that is merged to `master` must follow the style guide (and therefore not be sloppy). Debt has pros and cons. Be thoughtful about whether to go into debt. 
 
 # "Live" summaries
 * Sometimes during a weekly meeting, we will ask you to give an update to the rest of the lab (not just the PI who has been supervising your ticket) of what you are working on and what you have learned. When we do this, we recommend that you practice in advance at least once. Before we give a presentation, we usually practice it five times. When we were starting out in our careers, we practiced even more often than this. 
