@@ -80,7 +80,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * Submit a pull request to merge the issue-specific branch into the master branch.
   * Pull requests should be titled as follows: "PR #[ORIGINAL ISSUE NO]: [ORIGINAL ISSUE TITLE]"
   * Initial pull request comment should 
-    * link to the issue
+    * link to the issue using syntax "Closes #[ORIGINAL ISSUE NO]"
     * link to the proposed output
   * Choose a reviewer for the pull request
 * If possible, avoid pull requests that change many files.
