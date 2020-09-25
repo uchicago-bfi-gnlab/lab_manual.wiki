@@ -12,7 +12,7 @@ This document describes default settings. We deviate from these defaults in spec
     * Caveats:
         * move legend so it doesn't block data. [Instructions](https://stackoverflow.com/questions/10747307/legend-placement-ggplot-relative-to-plotting-region/35193668#35193668).
         * if there is no place within the plot region that doesn't block data, put the legend below the plot area using `"bottom"`
-* File format: plots are PNGs 6 inches wide by 4 inches 
+* File format: plots are PNGs 8 inches wide by 4.5 inches tall
     * We prefer PNG to PDF since git can [diff](https://help.github.com/articles/rendering-and-diffing-images/) on PNGs, but not PDFs.
         * Caveat: sometimes if you switch to a new computer there will be subtle plot differences ([example](https://github.com/ganong-noel/strategic/issues/281#issuecomment-519529238)). When you take over someone else's code, you should first run it without making any changes. Ideally, this will lead to a commit with only these plot changes.
     * Use 300 dpi
