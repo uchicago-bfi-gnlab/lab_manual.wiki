@@ -8,7 +8,7 @@ This document describes default settings. We deviate from these defaults in spec
 ## Make plots in R
 * Legend positioning
     * Default is bottom-right `c(0,1)` inside the plotting area
-    * If the legend is within the plot and the plot is animated, set the justification to the top left `c(0, 1)` to avoid the legend moving as more items are added. 
+    * If the legend is within the plot and the plot is animated, set the justification to the top left `c(0, 1)` to avoid the legend moving as more items are added.  An example of this is in the [minimum working example for animation](https://github.com/ganong-noel/lab_code/tree/master/examples/save_animation_example.R) for animation (discussed below)
     * Caveats:
         * move legend so it doesn't block data. [Instructions](https://stackoverflow.com/questions/10747307/legend-placement-ggplot-relative-to-plotting-region/35193668#35193668).
         * if there is no place within the plot region that doesn't block data, put the legend below the plot area using `"bottom"`
