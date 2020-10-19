@@ -31,7 +31,7 @@ For style questions not explicitly addressed here, we will follow whatever the A
 * Axis labels, row and column headers in tables, etc. should only have the first word capitalized (e.g., “Log population” not “Log Population”)
 * The “references” section of the online appendix should include only those references cited in the online appendix but not cited in the body of the paper.
 
-## From Econscribe 
+## From Econscribe (aka Varanya Chaubey)
 
 Not hard and fast rules, but excessive violations should be flagged
 
