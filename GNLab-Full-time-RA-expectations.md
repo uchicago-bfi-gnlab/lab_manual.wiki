@@ -6,7 +6,7 @@
 * We value candor
   * "never be the senior person with a secret" This is a saying the US Navy which we learned from a coworker at JPMorganChase Institute who is in the naval reserves. Everyone makes mistakes in their code. When you find a mistake in yours or a colleague's, please let us know.
   * "where the bodies are buried" A big challenge for empirical economics is that sometimes statistical results are fragile. If this is the case for a result in a project we are working on, we want to know! To that end, we encourage you to think of robustness checks that we have not thought of, implement them, and tell us what you find.
-  * "obligation to dissent" If you can think of a more thoughtful way to achieve the objective we are interested in, we are eager to hear your suggestions.
+  * "obligation to dissent" If you can think of a more thoughtful way to achieve the objective we are interested in, we are eager to hear your suggestions. If you disagree with an analytical choice we have made or a conclusion we have reached, we want to know!
 
 
 # The Job
