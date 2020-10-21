@@ -45,14 +45,6 @@
 * Positions in gnlab usually start on June 15 and end on July 1, so as to allow for handoffs between different cohorts.
 * If your parents are in town, feel free to show them around the office and bring them to standup.
 
-
-# Confidentiality, Security and Backups
-* Class of material that is strictly confidential: backgrounders, referee reports, and research output from JPMorganChase. The former is useful for your professional development. The latter is a necessary part of the job. The economics community is very small. Outside of the lab, you may not share any of the content of these referee reports or even the fact that one of us was a referee on a given paper.
-* For material outside this class, it is fine to talk about the research you are working on for the lab. However, if there is a gray area (e.g. you know that someone else's lab is doing closely related work) we would prefer that you check with us before talking about your work.
-* We expect you to two-factor every product that has it available.
-* Commit to github at least once per day. Work cannot live on your local machine alone.
-* Tell us if your laptop is hacked or stolen.
-
 # Professional Development
 * Before you start, we will recommend a few books on writing good code and staying organized as well as a few academic papers related to the topic that you will be working on.
 * We are committed to two-way feedback (i.e. we tell you how you can improve and you tell us how we can improve). We do two-way feedback once a month when you first start the job and at least once a quarter during your time with us.
@@ -61,4 +53,11 @@
 * We are committed to ensuring that you learn new skills.
 * We will try to explain our reasoning for tasks we assign.
 * We will ask for your input on the substance of the project in addition to the coding task at hand.
-* Both of us worked as full-time RAs before starting our PhDs in economics. Pascal was a resident tutor for five years in Adams House at Harvard mentoring undergraduate students interested in public service and economics. Peter took a year off in graduate to school to work for the City of Boston. We are interested in helping your professional growth whether that is a PhD in economics, another advanced degree, or public service.
+* Both of us worked as full-time RAs before starting our PhDs in economics. Pascal was a resident tutor for five years in Adams House at Harvard mentoring undergraduate students interested in public service and economics. Peter took a year off in graduate to school to work for the City of Boston. We are interested in helping your professional growth whether that is a PhD in economics, another advanced degree, a job in the private sector, or public service.
+
+# Confidentiality, Security and Backups
+* Class of material that is strictly confidential: backgrounders, referee reports, and research output from JPMorganChase. The former is useful for your professional development. The latter is a necessary part of the job. The economics community is very small. Outside of the lab, you may not share any of the content of these referee reports or even the fact that one of us was a referee on a given paper.
+* For material outside this class, it is fine to talk about the research you are working on for the lab. However, if there is a gray area (e.g. you know that someone else's lab is doing closely related work) we would prefer that you check with us before talking about your work.
+* We expect you to two-factor every product that has it available.
+* Commit to github at least once per day. Work cannot live on your local machine alone.
+* Tell us if your laptop is hacked or stolen.
