@@ -21,7 +21,8 @@
 # Rhythms
 * In general, we expect you to be in the office Monday through Friday, starting at 8 or 9AM, for 9 hours per day (including a lunch break). Usually we do a daily stand-up at 11:40AM where everyone says what they are working on
   * There is some flexibility in work hours. Please let us know in advance if you need to adjust your schedule.
-  * Occasionally, we will ask you to work longer than normal hours (evenings and weekends). We won't expect you to be on-site outside of normal business hours. 
+  * Occasionally, we will ask you to work longer than normal hours (evenings and weekends). However, longer hours are the exception rather than the norm in our lab and we will try to communicate clearly ahead of time when extra effort will be useful. We won't expect you to be on-site outside of normal business hours. 
+  * We expect you to take at least one weekend day completely off per week.
 * No meeting can start until everybody present (RAs and PIs) has a pen and paper. 
 * Some projects have a weekly meeting
   * By 9PM before the meeting
@@ -32,7 +33,6 @@
     * Add new issues to github as needed
 * When we are working at Booth, if you are working on a task where you are likely to have a lot of questions or we have asked for a short turnaround time, you are welcome to work at the table in Pascal’s office.
 * You are welcome to attend a seminar once or twice a week or audit a class, and usually can take a class for credit as well. If you find yourself going to more than two seminars a week, you are probably going to too many seminars.
-* We expect you to take at least one weekend day completely off per week.
 * Sometimes we will send you time-sensitive requests and often we will send you requests that are not time-sensitive. We will do our best to clarify this in our tickets, but please always feel free to ask about the timeline for a project or a request.
 * We follow the Booth RP leave policy, which gives four weeks of vacation/personal leave per year (in addition to the eight university holidays). We encourage you to use this leave (unused days will roll over according to UChicago policy here). If you would like to take a vacation day or there is a day when you would like to work remotely: 
   * Please email both of us at least four weeks in advance to ask for permission.
