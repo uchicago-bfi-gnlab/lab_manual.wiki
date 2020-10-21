@@ -56,7 +56,7 @@
 # Professional Development
 * Before you start, we will recommend a few books on writing good code and staying organized as well as a few academic papers related to the topic that you will be working on.
 * We are committed to two-way feedback (i.e. we tell you how you can improve and you tell us how we can improve). We do two-way feedback once a month when you first start the job and at least once a quarter during your time with us.
-* By 5pm the night before a two-way feedback session, we ask that you write a brief note describing what you think is going well, how you think you can improve, and any questions you have. After the session, you will write up some brief notes summarizing the conversation.
+* By 5pm the night before a two-way feedback session, we ask that you write a brief note describing what you think is going well, how you think you can improve, and any questions you have. After the session, you will write up some brief notes summarizing the conversation. Details are [here](https://docs.google.com/document/d/1ximYTPSJ5bzU-rjnz3yTNYMGovGeM6VM0Ajt0EcIaVY/edit)
 * We are committed to giving you regular feedback on how to improve your code.
 * We are committed to ensuring that you learn new skills.
 * We will try to explain our reasoning for tasks we assign.
