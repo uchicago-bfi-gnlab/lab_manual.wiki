@@ -2,7 +2,7 @@
 
 Job description
 
-* [[Full time RA expectations]]
+* [[GNLab Full time RA expectations]]
 * [[Analyst, not a coder]]
 
 Guides
