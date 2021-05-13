@@ -73,6 +73,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * When an assignee thinks a task is complete, he/she should:
   * Ensure that the deliverable meets our standards as outlined above
   * If there are checkboxes that are deferred, cut-and-paste those checkboxes from the top comment into the comment that closes the issue.
+  * Add or update the description of the scripts to be merged in the `README.md`. A good example of this is in [`ui_public`](https://github.com/ganong-noel/ui_public).
   * Create a pull request (see below)
 
 ### Creating a pull request
@@ -86,7 +87,6 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * If possible, avoid pull requests that change many files.
   * Tip: if a branch changes many files in an unwanted way because the master branch has changed since the old branch was created, merge changes from master into branch and reproduce output within the branch.
 * When a pull request that changes many files is unavoidable, explicitly notify your peer reviewer and remind them to check that “important” files (e.g. main figures of a paper) have not changed.
-* Add or update the description of the scripts you merged in the `README.md`. A good example of this is in [`ui_public`](https://github.com/ganong-noel/ui_public).
 
 ### What does a peer reviewer do (and not do)?
 
