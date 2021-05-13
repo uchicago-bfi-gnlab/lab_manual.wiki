@@ -116,6 +116,7 @@ Assignee should:
   * a link to the pull request 
   * a summary of the task or a [permalink](https://help.github.com/en/articles/getting-permanent-links-to-files) to the `/issues/###_brief_description/*` output file (or subdirectory) as the final comment.
 * Delete the `issue_###_brief_description` branch. The permalink will still work.
+* Add or update the description of the scripts you merged in the `README.md`. A good example of this is in [`ui_public`](https://github.com/ganong-noel/ui_public).
 
 ### PI review
 
