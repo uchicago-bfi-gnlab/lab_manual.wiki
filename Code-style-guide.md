@@ -4,7 +4,6 @@
 
 ## Clarity and parsimony
 * Your first priority should be for your code to be clearly written. 
-* All scripts begin with a header statement. Example [here](https://github.com/ganong-noel/covid_inc_sprt/pull/146/files#r502470349)
 * Good names are an essential part of clear code
   * Name functions, files and folders by what they do, not who wrote the code. 
   * Use `under_scores` and not `camelCase` nor `hyp-hens`
