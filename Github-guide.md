@@ -85,7 +85,8 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
   * Choose a reviewer for the pull request
 * If possible, avoid pull requests that change many files.
   * Tip: if a branch changes many files in an unwanted way because the master branch has changed since the old branch was created, merge changes from master into branch and reproduce output within the branch.
-* When a pull request that changes many files is unavoidable, explicitly notify your peer reviewer and remind them to check that “important” files (e.g. main figures of a paper) have not changed. 
+* When a pull request that changes many files is unavoidable, explicitly notify your peer reviewer and remind them to check that “important” files (e.g. main figures of a paper) have not changed.
+* Add or update the description of the scripts you merged in the `README.md`. A good example of this is in [`ui_public`](https://github.com/ganong-noel/ui_public).
 
 ### What does a peer reviewer do (and not do)?
 
@@ -116,7 +117,6 @@ Assignee should:
   * a link to the pull request 
   * a summary of the task or a [permalink](https://help.github.com/en/articles/getting-permanent-links-to-files) to the `/issues/###_brief_description/*` output file (or subdirectory) as the final comment.
 * Delete the `issue_###_brief_description` branch. The permalink will still work.
-* Add or update the description of the scripts you merged in the `README.md`. A good example of this is in [`ui_public`](https://github.com/ganong-noel/ui_public).
 
 ### PI review
 
