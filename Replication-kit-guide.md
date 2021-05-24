@@ -19,7 +19,7 @@ Results should reproduce from the simplest building blocks and build up to the f
 
 ## Documented
       
-* The purpose of each script is conveyed by both file name and one-line comment at the top of script.
+* The purpose of each script is conveyed by file name.
 * Documentation for different options when running repkit (e.g. options to skip slow parts of the code).
 
 ## Parsimonious
