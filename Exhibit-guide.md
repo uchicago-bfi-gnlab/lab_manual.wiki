@@ -27,7 +27,7 @@ This document describes default settings. We deviate from these defaults in spec
 * Histograms with two series
   * use bars side-by-side to emphasize similarity (e.g. Figure 1 in our strategic default paper)
   * solid vs hollow bars to emphasize difference (e.g. online appendix figure 19 in our UI paper)
-* The `rotate_y_title()` function in `prelim.R` can be used to write the y-axis title at the top left of the plotting area rather than on the y-axis itself. The function will take a plot as its only argument and return a plot with a rotated y-axis title (e.g. `rotate_y_title(plot_1)`). The title will cover any data that is in the top left of the plotting area, so you should be sure to check that it is empty (or adjust the plotting to be empty) before applying the function.
+* Axis titles: we use `subtitle` to convey the y-axis label, not the vertical `ylab`. Be sure to specify `theme(plot.title.position = "plot")`
 * For social media
   * Extra wide: use 8 x 4 aspect ratio
   * Include a plot title with the lesson (e.g. "Two-thirds of unemployment recipients have benefits greater than earnings" not "Distribution of UI replacement rates")
