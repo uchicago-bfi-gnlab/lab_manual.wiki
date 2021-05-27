@@ -76,7 +76,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 
 - [ ]  All citations in the text match references in the bibliography.
 - [ ]  All references in the bibliography are cited somewhere in the text.
-- [ ] Author names and years in text citations are correct and in-text citations follow the formatting guidance in the [draft style guide](https://docs.google.com/document/d/1ackUlHcaD8e6fc8sBlklo5Icg5VDAlLrY2G2fqdkFYs/edit) including punctuation.
+- [ ] Author names and years in text citations are correct and in-text citations follow the formatting guidance in the [writing style guide](https://github.com/ganong-noel/lab_manual/wiki/Writing-style-guide) including punctuation.
 - [ ] If we are citing working papers, check the publication status. If they have been published update the reference accordingly.
 - [ ] The references list is correct and uses a consistent style. (It is not important which style guide we follow, just that we are consistent.)
 
@@ -112,7 +112,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 
 **Goals**
 
-- Follow rules outlined in [draft style guide](https://docs.google.com/document/d/1ackUlHcaD8e6fc8sBlklo5Icg5VDAlLrY2G2fqdkFYs/edit) section of RA manual
+- Follow rules outlined in [writing style guide](https://github.com/ganong-noel/lab_manual/wiki/Writing-style-guide)
 - [ ] Typos, spelling/grammar errors, unclear wording, etc. corrected (don’t forget to include table notes, figure notes, footnotes, axis labels, appendices, etc.)
 - [ ] Check that when a statistic in the text reports a number from a table it matches what is actually in the table
 - [ ] Check that table/figure references refer to the correct table/figure, and that the table/figure presents the promised information (as far as you are able)
@@ -138,7 +138,7 @@ _remarks_
 - Up to 16 hours (1 RA)
 
 **Goals**
-- [ ] Correct spelling, grammar, figure/table refs, etc. Follow the [draft style guide](https://docs.google.com/document/d/1ackUlHcaD8e6fc8sBlklo5Icg5VDAlLrY2G2fqdkFYs/edit) section of RA manual
+- [ ] Correct spelling, grammar, figure/table refs, etc. Follow the [draft style guide](https://github.com/ganong-noel/lab_manual/wiki/Writing-style-guide)
 - Note: If there is a recurring issue, inform PIs immediately via comment and @ tag below, and provide examples. PI will decide how to handle. Possible solutions: (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. PN/PG will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
 - This task does not extend to (if extant) the cover letter and referee replies.
 
