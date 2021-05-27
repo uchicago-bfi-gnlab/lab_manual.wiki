@@ -21,3 +21,4 @@ Guides
 Resources
 
 * [[Simulation techniques]]
+* [[Overlaying plots]]
