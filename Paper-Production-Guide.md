@@ -272,6 +272,7 @@ NOTE: For ALL changes to lyx text, use **track changes**
  - [ ] Check that all tables/figure are referenced at least once in main text or appendix.
  - [ ] Check that all content in the appendix is referenced at least once in the paper
  - [ ] Within each section (tables, figures, discussion) of the online appendix, check that content appears in the order it is referenced in the paper.
+ - [ ] Exception to the above: any figure/table using Chase data that is in a referee or editor response (when applicable) but NOT in the regular paper still needs to be included at the end of the appendix to meet disclosure requirements. These figures/tables do _not_ need to be referenced in the text.
 
 **Deliverables**
  - [ ] Produce a list of plots that are not referenced
