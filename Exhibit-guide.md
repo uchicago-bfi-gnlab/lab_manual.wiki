@@ -28,6 +28,7 @@ This document describes default settings. We deviate from these defaults in spec
   * use bars side-by-side to emphasize similarity (e.g. Figure 1 in our strategic default paper)
   * solid vs hollow bars to emphasize difference (e.g. online appendix figure 19 in our UI paper)
 * Axis titles: we use `subtitle` to convey the y-axis label, not the vertical `ylab`. Be sure to specify `theme(plot.title.position = "plot")`
+  * Note: an exception to this rule is for faceted plots. Here, use the vertical `ylab`
 * For social media
   * Extra wide: use 8 x 4 aspect ratio
   * Include a plot title with the lesson (e.g. "Two-thirds of unemployment recipients have benefits greater than earnings" not "Distribution of UI replacement rates")
