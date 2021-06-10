@@ -87,6 +87,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * If possible, avoid pull requests that change many files.
   * Tip: if a branch changes many files in an unwanted way because the master branch has changed since the old branch was created, merge changes from master into branch and reproduce output within the branch.
 * When a pull request that changes many files is unavoidable, explicitly notify your peer reviewer and remind them to check that “important” files (e.g. main figures of a paper) have not changed.
+* Add the pull request to the relevant project and put it in the relevant column on the project board (usually the assigned reviewer's column)
 
 ### What does a peer reviewer do (and not do)?
 
