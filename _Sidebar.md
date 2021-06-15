@@ -1,4 +1,4 @@
-[Home and jargon](Home)
+[Home](Home)
 
 Job description
 
