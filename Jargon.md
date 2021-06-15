@@ -6,7 +6,7 @@
 * CCC is a citation
 * NNN means the author wants Pascal __Noel__ to read this. 
   * After Pascal reads it, he will change to PN  
-* GGG for Peter G, WWW for Wuthenow, RRR for Peter R, BBB for Tessa B, ZZZ for Zhang
+* GGG for Peter G, WWW for Wuthenow, RRR for Peter R, BBB for Tessa B, ZZZ for Zhang, PPP for Liam Purkey, TTT for Tim Cejka
 
 ## Todo lifecycle
 1. Candidate_TODO means the author wants the other PI to read this
