@@ -1,5 +1,3 @@
-# jargon 
-
 ## Lyx or Google Docs
 * Xxx is a must fix issue
 * Ooo is an issue that needs work but is optional
