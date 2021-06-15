@@ -8,6 +8,7 @@ Job description
 Guides
 
 * [[IT platform guide]]
+* [[Jargon]]
 * [[Github guide]]
 * [[Code style guide]]
 * [[Writing style guide]]
