@@ -12,7 +12,7 @@ q()
 6. Do not try to run parallelised computations from within RStudio in an interactive session. This will just lead to memory errors and sadness.
 7. Pascal notes from running CRISM on RCC for strategic
     1. When log in, default directory is /home/pnoel
-    1. Create `repo` directory there, so path is `\home/pnoel/repo`
+    1. Create `repo` directory there, so path is `/home/pnoel/repo`
     1. Clone both the strategic repo and lab_code, since strategic calls some code from lab_code
     1. Need to set up SSH token. Relevant links are above, but this step is a little finicky. 
     1. Once repo set up and in the relevant directory, launch interactive session. `sinteractive --account=pi-ganong --mem=32g --time=02:00:00`. Can ask for more mem (up to 64g we think) and more time. Asking for more time will result in it taking longer to get allocated the resources
