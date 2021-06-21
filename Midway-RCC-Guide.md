@@ -18,4 +18,4 @@ q()
     1. Once repo set up and in the relevant directory, launch interactive session. `sinteractive --account=pi-ganong --mem=32g --time=02:00:00`. Can ask for more mem (up to 64g we think) and more time. Asking for more time will result in it taking longer to get allocated the resources
     1. Load studio: `module load rstudio`, then open an studio session with `rstudio` 
     1. Type `exit` at terminal to exit interactive session, even after have shut down the Rstudio window
-    1. For interactive coding, need to manually set the home directory (the shell scripts do this automatically with relative paths), i.e `setwd("home/pnoel/repo/strategic")
+    1. For interactive coding, need to manually set the home directory (the shell scripts do this automatically with relative paths), i.e `setwd("home/pnoel/repo/strategic")`
