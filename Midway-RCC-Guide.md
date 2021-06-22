@@ -11,6 +11,7 @@ q()
 ```
 6. Do not try to run parallelised computations from within RStudio in an interactive session. This will just lead to memory errors and sadness.
 7. Pascal notes from running CRISM on RCC for strategic
+    1. For PC, easier to use MobaXterm even if can connect using Powershell
     1. When log in, default directory is /home/pnoel
     1. Create `repo` directory there, so path is `/home/pnoel/repo`
     1. Clone both the strategic repo and lab_code, since strategic calls some code from lab_code
