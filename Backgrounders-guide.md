@@ -28,7 +28,7 @@ Note: We’d like a detailed answer to the first question. For the other five qu
 
 
 ## Process
-1. When you are assigned the work, create a new folder gnlab/ref_reports_2020/<pi initials>/<journal abbreviation + a few words on subject matter>. Save the paper there. 
+1. When you are assigned the work, create a new folder gnlab/ref_reports_<year>/<pi initials>/<journal abbreviation + a few words on subject matter>. Save the paper there. 
 2. When you are done with the backgrounder, save it to the same folder.
 3. Notify PI who assigned the task by Slack that backgrounder is complete
 
