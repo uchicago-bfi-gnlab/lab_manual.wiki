@@ -22,4 +22,5 @@ q()
     1. For interactive coding, need to manually set the home directory (the shell scripts do this automatically with relative paths), i.e `setwd("home/pnoel/repo/strategic")`
     1. To run one particular shell script (not the master), run `[pnoel@midway2-login1 strategic]$ sbatch analysis/source/CRISM/sh_scripts/R_match_and_plot.sh`
     1. To run the master script, run instead `sh ...` rather than `sbatch`
+    1. Terminal output from shell scripts is recorded in log files. The system sends emails from slurm with job number. This creates a log file in the directory from which the shell script is being run. Can read this with the command `cat slurm-######.out`
 
