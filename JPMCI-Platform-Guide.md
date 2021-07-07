@@ -43,7 +43,7 @@ To recap, below is a (non-exhaustive) list of the best places for communication 
 
 |Use case|Platform|
 |:--|:--|
-|Quick question or clarification on the task you’re working on|Slack (and document in Jira if sufficiently important). If this is an Institute project and the question is relevant JPMCI team members outside of gnlab, use Symphony|
+|Quick question or clarification on the task you’re working on|Slack (and document in Jira if sufficiently important). If this is an Institute project and the question is relevant to JPMCI team members outside of gnlab, use Symphony|
 |Update on progress on a ticket, possibly including tables, figures, etc.|Jira|
 |Lasting documentation of new practices, tools, etc.|Confluence|
 |Troubleshooting tech/cluster issues|Email Preeti/DATs team or message Spark Support or Tech Issues Symphony channel|
