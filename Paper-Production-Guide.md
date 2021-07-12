@@ -215,6 +215,19 @@ NOTE: For ALL changes to lyx text, use **track changes**
 **Deliverables**
 - [ ] A list of any inconsistencies between text and code
 
+## Paper_production AGGREGATION - Check aggregation standards for Chase
+
+**Work Allocation**
+- 8 hours (1 RA, inside Chase)
+
+**Goals**
+- [ ] Aggregation standards document filled out. Details inside Chase. Must be turned in with pdf of paper for any PUBLIC disclosure review
+- [ ] Any required code review documents also filled out.
+
+**Deliverables**
+- [ ] An excel file with the aggreation standards documented. File should be (a) emailed to PIs at Chase email and (b) saved in the project's repo
+- [ ] Any required code review documents
+
 
 ## Paper_production SOCIAL - Make annotated plots for social media
 
