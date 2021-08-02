@@ -4,6 +4,7 @@ Job description
 
 * [[GNLab Full time RA expectations]]
 * [[Analyst, not a coder]]
+* [[Common challenges]]
 
 Guides
 
