@@ -10,3 +10,5 @@ We used to keep all our lab knowledge in the `lab_docs` folder on google drive. 
 [orientation June 2021](https://docs.google.com/document/d/1SsCkDxobyTw3il_3s9uWNXf40d2sJDXymJkfk4sjZX4/edit#), [September 2021](https://docs.google.com/document/d/1TmX4D1LXH3yGhEyfCMrG629Iv8GgETdHNewzgR5Hxcs/edit#heading=h.xapxftqm5ow1)
 
 [gnlab IT setup guide](https://docs.google.com/document/d/14BW2HJwsC2LyEPcey9EOA9-3A7ynhXif_piSNqmbyFA/edit)
+
+[Professional Development and PhD Application guide](https://docs.google.com/document/d/1ximYTPSJ5bzU-rjnz3yTNYMGovGeM6VM0Ajt0EcIaVY/edit#heading=h.afyjv4f6u03)
