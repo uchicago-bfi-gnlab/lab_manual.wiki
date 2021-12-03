@@ -33,6 +33,24 @@ Follow the [tidyverse](http://style.tidyverse.org) style guide
 
 See [this](https://github.com/ganong-noel/lab_manual/blob/master/examples/r_tips.md) internal guide for (among other sings) some tips on using `purrr` and on using `dplyr` joins.
 
+Positional indexing to copy over a base rate:
+* A clear way to do this is to use the `which` function and use a condition to identify the observation you're looking for.
+* An example using a csv file that is in the uieip repo:
+```
+state_ui <- read_csv("analysis/input/ar539.csv") %>%
+  transmute(state_abb = st,
+            week = mdy(c2),
+            state_ic = c3 + c4 + c5 + c6 + c7,
+            state_cc = c8 + c9 + c10 + c11 + c12 + c13) 
+
+state_ui %>%
+  filter(year(week) >= 2020) %>%
+  group_by(state_abb) %>%
+  mutate(start_covid_ic = state_ic[which(week == ymd("2020-03-14"))],
+         inc_ic_since_covid = state_ic - state_ic[which(week == ymd("2020-03-14"))])
+```
+* `start_covid_ic` is an example of copying over the base rate to a new column
+* `inc_ic_since_covid` is an example of how you can directly incorporate the base rate in your calculation and not generate an extra column
 
 Helpful resources
 * R4DS [textbook](http://r4ds.had.co.nz)
