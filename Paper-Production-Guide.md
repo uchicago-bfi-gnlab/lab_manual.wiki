@@ -142,18 +142,20 @@ _remarks_
 - Note: If there is a recurring issue, inform PIs immediately via comment and @ tag below, and provide examples. PI will decide how to handle. Possible solutions: (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. PN/PG will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
 - This task does not extend to (if extant) the cover letter and referee replies.
 
-**Tasks**
+**Tasks (identical to ARS)**
 
 Note: Use **track changes** in lyx
-- [ ] Use lyx spellcheck
 - [ ] Check text (including table/figure notes, footnotes, axis labels, appendices, etc.) for typos, spelling/grammar errors, unclear wording, etc.
 - [ ] Check that when a statistic in the text reports a number from a table it matches what is actually in the table
 - [ ] Check that table/figure references refer to the correct table/figure, and that the table/figure presents the promised information 
 - [ ] Check that figures and tables are referenced in order
 - [ ] Titles of sections, tables, figures, etc. are clear, descriptive
 - [ ] Variable names, notation, and other concepts are used consistently; the same notation is never used to refer to two different things 
-- [ ] Check that spacing between headers looks reasonable. If it does not, right-click on each header and change the spacing to 1.5 until the issue is resolved.
 - [ ] Suggest any other improvements to the writing you might have
+
+**Tasks (unique to RA)**
+- [ ] Use lyx spellcheck
+- [ ] Within text, check that vertical white space looks reasonable. If you see a problem adjacent to a section header right-click on each header and change the spacing to 1.5 until the issue is resolved. If you see a problem elsewhere, use custom vertical space (insert -> formatting -> vertical space -> custom) to adjust. 
 
 **Deliverables**
 - [ ] A single lyx document with tracked changes. Any notes should be in yellow stickies, with your initials to GGG/NNN at the beginning, i.e. “[your initials] to GGG/NNN: I recommend a different word choice here for xx and yy reason”
