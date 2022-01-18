@@ -86,6 +86,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
   - JMP/non-NBER: Authors. (year). Title. _Working Paper_
   - NBER: Authors. (year). Title. Working Paper 12345, National Bureau of Economic Research
 - The preferred way to manage citations is ‘Cite in lyx’ (preferred by PG/easy to use): use the `lyz` plugin in zotero, open the lyx document and navigate to relevant section, and click ‘cite in lyx’ in zotero.
+  - Tip (for Mac and Linux users): Setting up LyZ on Mac or Linux (but not on Windows) involves setting the LyXServer path inside LyX and Zotero to be identical. (This allows Zotero to use LyZ to drop citations directly into your LyX document.) The installation [guide](https://github.com/wshanks/lyz) is a bit brief about this step, but the note ["References in LYX Using Zotero"](http://derekwolfson.weebly.com/uploads/2/1/3/4/21340124/references_in_lyx_using_zotero.pdf) by Derek Wolfson provides step-by-step instructions that may be useful. 
   - If you can’t get this to work, as a backup you can export the updated bib file from zotero and repoint the lyx document to the new bib file. Use lyx Insert->Citation… to cite. This method is not preferred because it destroys the change history.
 - For institutional authors (e.g. “Bureau of Labor Statistics”), set the ‘name’ field in Zotero to single name, in order to get citations to show up properly. Check that there are no extraneous curly braces around cites. Might have to re-export from Zotero to fix.
 - Do not create a new .bib file. Instead, make updates.
