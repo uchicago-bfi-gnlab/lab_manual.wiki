@@ -48,7 +48,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 - [ ] Quadrature accuracy set sufficiently high
 - [ ] Tolerances on solvers satisfactory
 - [ ] Exit flags for solvers indicate convergence
-- [ ] Ensure there are no xxx, ccc, ggg, or nnn’s remaining in the draft, editor letter, or referee response letters
+- [ ] Ensure there are no xxx, ccc, ggg, nnn, or track changes remaining in the draft, editor letter, or referee response letters
 
 ## Paper_production EXT - Audit external Calls
 
