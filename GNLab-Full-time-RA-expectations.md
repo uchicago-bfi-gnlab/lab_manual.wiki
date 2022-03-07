@@ -5,7 +5,7 @@ If you would like to take a vacation day or there is a day when you would like t
 * Please email both of us at least four weeks in advance to ask for permission.
 * Create an event in our team calendar gnlab noting that you are OOO.
 * Update the google sheet tracking your leave
-* Mark your UChicago timesheet accordingly
+* Mark your UChicago timesheet accordingly in Workday
 
 Note that we generally do not allow remote work on travel days
 
