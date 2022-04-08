@@ -24,3 +24,4 @@ Resources
 
 * [[Simulation techniques]]
 * [[Overlaying plots]]
+* [[Shortcuts for git (and other) commands]]
