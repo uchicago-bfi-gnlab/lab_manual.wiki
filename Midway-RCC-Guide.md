@@ -11,17 +11,17 @@ install.packages("dplyr")
 q()
 ```
 6. Do not try to run parallelised computations from within RStudio in an interactive session. This will just lead to memory errors and sadness.
-7. Your home directory is `/home/CNetId`
+7. Your home directory is `/home/<CNetId>`
 
 
 ### Working on the RCC
-The easiest way to work the RCC is through an interactive session. This enables one to use RStudio on the RCC in the same way that it is used on a local computer. For this, I would recommend connecting to the RCC with [ThinLinc](https://www.cendio.com/thinlinc/download).
+The easiest way to work on the RCC is through an interactive session. This enables one to use RStudio on the RCC in the same way that it is used on a local computer. For this, I would recommend connecting to the RCC with [ThinLinc](https://www.cendio.com/thinlinc/download).
 
 1. Open and connect with ThinLinc ([instructions here](https://rcc.uchicago.edu/docs/connecting/index.html#macintosh-linux-user-ssh-access))
 1. Open the Terminal in ThinLinc: `Applications`>`System Tools`>`Terminal`
-1. In the terminal navigate to the repo directory - for example `cd repo/strategic`
+1. In the terminal navigate to the repo directory - for example `cd repo/strategic`. This will be your home directory once the interactive session starts.
 1. Start an interactive job with the command `sinteractive --account=pi-ganong --mem=32g --time=04:00:00`
-   1. All the computing units are requested for `pi-ganong` so this is the only option for this argument
+   1. All our computing units are requested for `pi-ganong` so this is the only option for this argument
    1. You can request more memory, but if you need more than 64GB you need to additionally specify `--node=bigmem2`. The maximum memory that can be requested is 512GB.
    1. The time is specified by hh:mm:ss. The maximum time that can be requested is 32h. There is no cost in requesting more time than needed as the counter stops as soon as you finish the interactive session, but keep in mind that queuing time will increase.
 1. Once the terminal stops loading you are in an interactive session. Now we need to load the programs we will use.
@@ -87,5 +87,5 @@ Another common exit code is `FAILED, ExitCode 135` or `FAILED, ExitCode 139`. Th
 Another type of exit code is `TIMEOUT, ExitCode 0`. As the name suggests here the job stopped before finishing because it ran out of time. It can be that this error shows up with another exit code but you can usually recognize this failure by the similarity of run time and requested time, for example, like here: `Slurm Job_id=15065566 Name=ph_reg Failed, Run time 18:00:01, TIMEOUT, ExitCode 0`.
 
 
-For any exotic exit codes, you can always send a message to [help@rcc.uchicago.edu](mailto:help@rcc.uchicago.edu).
+For any exotic exit codes, you can always send a message to [help@rcc.uchicago.edu](mailto:help@rcc.uchicago.edu) or google "exit code X slurm".
 
