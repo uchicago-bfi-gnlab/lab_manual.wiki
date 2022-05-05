@@ -1,3 +1,11 @@
+### Requesting computing units
+Computing units on the RCC expire each year on September 30th. To receive computing units, we need to request new ones before September 30th. The application can be sent at any moment - also after September 30th. Usually around the end of August, the RCC sends out a reminder email to apply for new units. If one applies early for new units, it is important to specify in the application that there are intended for the next cycle.
+
+There are two possible applications for allocation: Research I and Research II. The important difference is that Research II allows for a higher number of computing units allocated (up to 1M). But we have, so far, always applied for Research I, as the allocated 50,000 units have been enough in the previous cycles.
+
+An example application is in this repo [here](https://github.com/ganong-noel/lab_manual/blob/master/examples/RCC%20Research%20I%20Allocation%20Request%20%E2%80%93%20Fall%20%202021.docx). In the past years, we have only adjusted the percentage of units used, the research goals and plans, and the justification for the request. Once that is done, the application can be submitted [here](https://rcc.uchicago.edu/accounts-allocations/research-i-allocation-request).
+
+
 ### Getting started
 1. Request an account [here](https://rcc.uchicago.edu/accounts-allocations/request-account). Your account should be associated with `pi-ganong`.
 2. Connect to the RCC using the guide [here](https://rcc.uchicago.edu/docs/connecting/index.html)
