@@ -19,6 +19,7 @@ Guides
 * [[AEA Submission guide]]
 * [[Backgrounders guide]]
 * [[Computing cluster guides]]
+* [[JPMCI guide]]
 
 Resources
 
