@@ -27,9 +27,11 @@ For style questions not explicitly addressed here, we will follow whatever the A
 * No nested parentheses in parenthetical references: "Some authors (e.g., Gentzkow and Shapiro 2010)..." not "Some authors (e.g., Gentzkow and Shapiro (2010))..."
 * Possessive apostrophe before parenthetical reference: "Gentzkow's (2006) approach" not "Gentzkow (2006)'s approach"
 * Use numerals for numbers >=10 (“increases 10 percentage points”) and write out numbers <10 (“increases nine percentage points”). This rule should be broken when necessary to maintain parallelism (“with 3, 12, and 100 observations respectively” not “with three, 12, and 100 observations respectively”).
+* The “references” section of the online appendix should include only those references cited in the online appendix but not cited in the body of the paper.
+
+### capitalization
 * Titles of sections and subsections, tables, and figures, are written in “title caps” (e.g., "Main Results" not "Main results").
 * Axis labels, row and column headers in tables, etc. should only have the first word capitalized (e.g., “Log population” not “Log Population”)
-* The “references” section of the online appendix should include only those references cited in the online appendix but not cited in the body of the paper.
 
 ## From Econscribe (aka Varanya Chaubey)
 
