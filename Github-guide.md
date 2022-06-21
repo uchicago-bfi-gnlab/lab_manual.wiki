@@ -7,13 +7,13 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 
 * Each task should have a final deliverable summarizing the results.
 * The form of the deliverable may be:
-  * Content added to the draft, slides, online appendix, or ondeck appendix in the repository
-  * A markdown file stored in an `/issues/` subdirectory.
+  * Content added to the draft, slides, or online appendix in the repository
+  * A markdown file stored in an `issues` subdirectory.
   * A final summary comment in the task comment thread (only for small tasks where the deliverable content is no more than a paragraph or so of text)
 * The deliverable should be self-contained. It should usually begin with a concise summary of the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from a task from the deliverable without looking back at the comment thread or task description. The source of any figures, tables, or statistics should also be clear; this will be automatic for markdown files or checked in drafts, slides, etc. so long as figures and tables are produced form links to checked in files in the repository.
 * The final comment at the time a task is closed should include a clear, revision-stable pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft).
-* If an `/issues/` subdirectory is used, it should be versioned in git within the issue branch.
-* The `/issues/` subdirectory should be deleted before merging into the master branch. The revision stable link at the end of the task thread will still work.
+* If an `issues` subdirectory is used, it should be versioned in git within the issue branch.
+* The `issues` subdirectory should be deleted before merging into the master branch. The revision stable link at the end of the task thread will still work.
 
 ## Lifecycle of a task
 
@@ -47,7 +47,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * If you have a question that requires input from another lab member, you should write a comment, including an '@' reference, that makes clear exactly what input is needed. E.g., '@ganong123, Where would you like me to store the data files?' Users should keep email notifications for '@' references turned on.
 * It is up to you to judge the optimal time to request feedback. You should usually not send results until you have spent some time making sure they are correct and make sense. When you do request feedback, you should provide a clear and concise summary making clear the situation and exactly what input you need. At the same time, you should not feel shy about requesting feedback when you are confident it will be efficient and valuable.
 * If you have an important interaction about a task outside of GitHub -- in person, over slack, etc. -- add a comment to briefly summarize the content of that interaction and the conclusions reached.
-* Any link in a comment or the `/issues/###_brief_description/*` markdown file to other files in the repo should contain a **permalink** to the file at a specific commit (see [here](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files) for details).
+* Any link in a comment or the `/issue_###_brief_description/*` markdown file to other files in the repo should contain a **permalink** to the file at a specific commit (see [here](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files) for details).
 * Any link within an issue to another issue should be hyperlinked using the '#' reference. E.g., #123. Links to issues within the markdown files should also be hyperlinked manually using the same format.
 * Your commits should reference the issue that you are working on in the comments. This is useful because it means that the issue will automatically be updated with links to your commits.
 * Editing comments
@@ -117,7 +117,7 @@ Assignee should:
 * Use a squash merge to merge the issue-specific branch into the master branch. If the work is diagnostic in nature and performed entirely within an issues subdirectory, the branch should not be merged.  
 * Leave a comment in the task's original GitHub issue with 
   * a link to the pull request 
-  * a summary of the task or a [permalink](https://help.github.com/en/articles/getting-permanent-links-to-files) to the `/issues/###_brief_description/*` output file (or subdirectory) as the final comment.
+  * a summary of the task or a [permalink](https://help.github.com/en/articles/getting-permanent-links-to-files) to the `/issue_###_brief_description/*` output file (or subdirectory) as the final comment.
 * Delete the `issue_###_brief_description` branch. The permalink will still work.
 
 ### PI review
@@ -127,7 +127,7 @@ Assignee should:
 * Once reviewed, PIs move issues to the “done” column on the project board
   * If there is more back and forth on this ticket, the PI will tag the assignee and move the ticket back to the assignee’s column. 
   * When the assignee has completed the additional request, they should again tag the PI and move the ticket to the PI’s column.
-* The PI may require changes in the /issues/###_brief_description/* output files. To change the files, pull the issue from the last commit before deleting the issues branch and make a new stable link with the updated files.
+* The PI may require changes in the /issue_###_brief_description/* output files. To change the files, pull the issue from the last commit before deleting the issues branch and make a new stable link with the updated files.
 
 ## Directory structure
 * We try to follow the directory structure used by `gslab`. They published a template [here](https://github.com/gslab-econ/template).
