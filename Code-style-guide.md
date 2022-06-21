@@ -19,8 +19,13 @@
   * Include a unit test for every crucial output number. By crucial, we mean a parameter that has a big impact on our estimates. You decide what is crucial (it is somewhat subjective).
 * Complete code shouldn’t throw warnings. If code does throw warning, have a comment explaining why.
 * Review output carefully. View the data frame at every stage. 
-* Joins should explicitly specify what variables you are joining on.
 * When using `summarise` or `mutate` you will often be tempted to use `na.rm = TRUE` to drop values that are NA. This is allowed but risky. When you do, add a unit test directly above that clarifies which columns have NA values and which do not, ideally with a description of why those columns have NA values.
+
+## Joins
+* Explicitly specify join keys
+* Count the number of unique values of the join key in both source tables using `test_that` functions
+* Use `anti_join()` to see which values will be dropped in each table from the join. Delete this once you are satisfied that you understand why these rows will be dropped.
+* Count the number of unique values of the join key in the joined table using `test_that`
 
 ## When does my code need to meet these standards?
 * Code which is merged to `master` needs to meet these standards. It is OK to be sloppier for exploratory work. However, it is useful to think about sloppy code in terms of creating [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
