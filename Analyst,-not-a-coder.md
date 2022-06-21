@@ -2,14 +2,14 @@
 
 Your job in gnlab is to analyze and answer questions about the world. Writing code is one small piece of answering questions. This might be a change from expectations in places where you have been a research assistant in the past or coursework you might have done. This page provides advice on the non-code aspects of being a successful analyst. 
 
-# Understanding context
+# Understanding motivation
 * One of the hardest parts of being an RA is that it is often difficult to understand the bigger picture: Why am I doing this task? How does it fit into the broader project? It is essential that you know the answers to these questions before you start working on the task.
 * We try to communicate context four ways
   * Latest draft of slides or paper
   * Practice runthroughs
   * Objective at the top of github ticket
   * Live discussion at checkin
-* If we haven't succeeded in explaining the context, please ask! A pet peeve of Peter’s from when he was an RA was being assigned work and not understanding how it fit in to the broader picture.
+* If we haven't succeeded in explaining the motivation, please ask! A pet peeve of Peter’s from when he was an RA was being assigned work and not understanding how it fit in to the broader picture.
 
 # Getting stuck
 
@@ -26,12 +26,12 @@ When possible, we prefer path (2) because this allows you to surface parts of yo
 
 An effective ticket comment usually includes
 1. Choices you made (see "getting stuck" above)
-1. statistical output (tables or figures) 
-1. written interpretation of the output
+1. Statistical output (tables or figures) 
+1. Written interpretation of the output
     * does this answer the assigned question?
     * does it make sense given what you know about the project more broadly?
-    * does it make sense given what you know about the world?
-1. (if ticket is not ready to close) next steps
+    * does it make sense given what you know about the world? (compare to what you find via google)
+1. Next steps (if ticket is not ready to close) 
     * if left to my own devices, this is what I would do next
     * here are some other options that I considered
 
@@ -43,6 +43,10 @@ Most of the time, we will ask for additional iterations of output. This is chall
     * Did the numbers change a little bit, but the interpretation is the same? (we call this "numbers changing")
     * Did the numbers change a lot? (we call this "sentences changing" or "substantively changing")
     * If it isn't obvious already, why did the numbers change?
+
+## Troubleshooting bugs
+
+When we ask you to find and/or fix a bug, please tell us how the bug arose and how you fixed it, rather than just that you fixed it.
 
 ## Clarity and proofreading
 
