@@ -390,3 +390,16 @@ _task for a PI_
 **Deliverables**
 - [ ] A tracked changes version of editor, R1, R2, R3, and R4 letters (if they exist)
 
+## Paper_production TEMP_PERMISSIONS_CLEANUP - file cleanup inside firewall
+
+_This task done by an RA with Chase data access_
+
+**Goals**
+Clean up and allocate ownership correctly in `teams/gnlab/project_name`
+
+**Deliverables**
+- [ ] verify that the `md` file listing all the builds is a complete record of what is saved to the drive and update `md` if needed. then, propose a subset of builds to keep
+- [ ] after PI signs off, delete all the builds that are not explicitly kept.
+- [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
+
+
