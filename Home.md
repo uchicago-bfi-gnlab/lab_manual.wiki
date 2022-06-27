@@ -7,7 +7,7 @@ We used to keep all our lab knowledge in the `lab_docs` folder on google drive. 
 
 [pre-start reading list](https://docs.google.com/document/d/1QybPK6wCTHHAM3l1qVt9RVhULFXCYAaqiAffWEJLhcY/edit)
 
-[orientation June 2021](https://docs.google.com/document/d/1SsCkDxobyTw3il_3s9uWNXf40d2sJDXymJkfk4sjZX4/edit#), [September 2021](https://docs.google.com/document/d/1TmX4D1LXH3yGhEyfCMrG629Iv8GgETdHNewzgR5Hxcs/edit#heading=h.xapxftqm5ow1)
+[orientation July 2022](https://docs.google.com/document/d/1e0OQiJtsHS1ucpwZLBRLSv3qz-qdJ2FpFn86Jb_bZSQ/edit#)
 
 [gnlab IT setup guide](https://docs.google.com/document/d/14BW2HJwsC2LyEPcey9EOA9-3A7ynhXif_piSNqmbyFA/edit)
 
