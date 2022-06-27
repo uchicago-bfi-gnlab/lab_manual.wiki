@@ -49,7 +49,10 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
     ```
 
 ## Make tex tables
-* we don't have a fully specified table style guide. ideally, in the future, an RA will add some sample code on how to make tables in tex.
-* as an interim, feel free to look to Table 1 of the UI replacement rate paper and Table 2 of the racial disparities paper as a guide. the code for the former is [here](https://github.com/ganong-noel/covid_inc_sprt/blob/413ecd8f4805926104439b68909d58e3b2691c9f/analysis/source/plot_ui.R#L1472) 
-* be sure to not wrap tables in a float. for example, using the `stargazer` package in R, set `float = FALSE`.
-* tables should have a double horizontal line at the top and a single horizontal line at the bottom.
+* We don't have a fully specified table style guide. Ideally, in the future, an RA will add some sample code on how to make tables in tex.
+* As an interim, feel free to look to Table 1 of the UI replacement rate paper and Table 2 of the racial disparities paper as a guide. The code for the former is [here](https://github.com/ganong-noel/covid_inc_sprt/blob/413ecd8f4805926104439b68909d58e3b2691c9f/analysis/source/plot_ui.R#L1472) 
+* Be sure to not wrap tables in a float. For example, using the `stargazer` package in R, set `float = FALSE`.
+* Tables should have a double horizontal line at the top and a single horizontal line at the bottom. The lines should be set using the package `booktabs` as follows:
+    * Start table with `\toprule \toprule`. End table with `\bottomrule`.
+    * Use `\midrule` (and, for shorter lines, `\cmidrule`) inside tables.
+    * Do *not* use `\hline` for formatting tex tables.
