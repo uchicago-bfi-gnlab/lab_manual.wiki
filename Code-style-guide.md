@@ -44,7 +44,7 @@ Helpful resources
 * [`ViewPipeSteps()`](https://github.com/daranzolin/ViewPipeSteps) for double-checking intermediate output.
 
 #### Common functions shared in gnlab
-The script `prelim.R` maintained in this repo provides a number of useful functions shared in our lab: 
+The script `prelim.R` maintained in gnlab's template repo `template_repo` (link [here](https://github.com/ganong-noel/template_repo)) provides a number of useful functions shared in our lab: 
 
 * `fte_theme`
 * `coef_label`
