@@ -33,12 +33,48 @@
 # Language-specific
 ### R
 
+#### General
 Follow the [tidyverse](http://style.tidyverse.org) style guide
 * [lintr](https://github.com/jimhester/lintr#project-configuration) checks for adherence to the style guide. More info on [automating lintr](https://github.com/ganong-noel/ra_manual/wiki/Automating-lintr-with-git-hooks)
 
 See [this](https://github.com/ganong-noel/lab_manual/blob/master/examples/r_tips.md) internal guide for (among other sings) some tips on using `purrr` and on using `dplyr` joins.
 
-Positional indexing to copy over a base rate:
+Helpful resources
+* R4DS [textbook](http://r4ds.had.co.nz)
+* [`ViewPipeSteps()`](https://github.com/daranzolin/ViewPipeSteps) for double-checking intermediate output.
+
+#### Common functions shared in gnlab
+The script `prelim.R` maintained in this repo provides a number of useful functions shared in our lab: 
+
+* `fte_theme`
+* `coef_label`
+* `test_equal_stat`
+* `winsor`
+* `save_animation`
+
+#### Stable paths in R
+* Code should be easily movable between computers as well as Rmd and R scripts.
+* Use one directory/folder to store all gnlab repos. Peter usually calls this folder `repo`. 
+* Use `rprojroot` to determine where the base directory of your repo is.
+   * Your R working directory needs to be "inside" the repo to find the proper root file. In a script that means you
+   will have a code block such as:
+      ```{r}
+      if (Sys.getenv()[["USER"]] == "peterganong") {
+        setwd("~/repo/strategic/")
+      } else {
+        setwd("~/gnlab/strategic/")
+      }
+      ```
+   * relative paths can be built off the repo using a helper function such as:
+      ```{r}
+      make_path <- rprojroot::is_git_root$make_fix_file()
+      out_path <- make_path("analysis/build/structural_model_fortran/")
+      ```
+   * Throughout your code use the variables storing the path to refer to files
+* Use a config.yml file to manage paths outside of the repo.
+([more details](https://github.com/ganong-noel/one_offs/issues/4#issuecomment-452458928).)
+
+#### Positional indexing to copy over a base rate:
 * A clear way to do this is to use the `which` function and use a condition to identify the observation you're looking for.
 * An example using a csv file that is in the uieip repo:
 ```
@@ -57,9 +93,6 @@ state_ui %>%
 * `start_covid_ic` is an example of copying over the base rate to a new column
 * `inc_ic_since_covid` is an example of how you can directly incorporate the base rate in your calculation and not generate an extra column
 
-Helpful resources
-* R4DS [textbook](http://r4ds.had.co.nz)
-* [`ViewPipeSteps()`](https://github.com/daranzolin/ViewPipeSteps) for double-checking intermediate output.
 
 ### Python 
 Follow the [google](https://github.com/google/styleguide/blob/gh-pages/pyguide.md) style guide. 
