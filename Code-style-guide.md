@@ -35,7 +35,7 @@
 
 #### General
 Follow the [tidyverse](http://style.tidyverse.org) style guide
-* [lintr](https://github.com/jimhester/lintr#project-configuration) checks for adherence to the style guide. More info on [automating lintr](https://github.com/ganong-noel/ra_manual/wiki/Automating-lintr-with-git-hooks)
+* [lintr](https://github.com/jimhester/lintr#project-configuration) checks for adherence to the style guide. More info on [automating lintr](https://github.com/ganong-noel/lab_manual/wiki/git-hooks-guide)
 
 See [this](https://github.com/ganong-noel/lab_manual/blob/master/examples/r_tips.md) internal guide for (among other sings) some tips on using `purrr` and on using `dplyr` joins.
 
