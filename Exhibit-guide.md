@@ -56,3 +56,11 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
     * Start table with `\toprule \toprule`. End table with `\bottomrule`.
     * Use `\midrule` (and, for shorter lines, `\cmidrule`) inside tables.
     * Do *not* use `\hline` for formatting tex tables.
+
+## Embed plots in a Lyx document
+* Plot sizing
+    * With two plots on a page, we set "scale graphics" to 80%
+        * Deviation: Sometimes we will go down to 70% in order to fit two separate figures on to the same page.
+    * With 4+ plots on a page, we set "scale graphics" to 50%
+* Plot titles are specified here, so there is no need to specify a title in R
+    * It is fine to have titles in R on diagnostic plots or when we are iterating on a plot to convey a message to other team members.
