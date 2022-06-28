@@ -195,3 +195,8 @@ Incoming correspondence like editor and referee letters go in google drive folde
   * go to list of branches (linked above) and restore that branch
   * make a new branch off the restored branch
   * merge in changes from master
+
+# gnlab's template repo
+* Our lab's template repo `template_repo` can be found [here](https://github.com/ganong-noel/template_repo).
+* New repos should be created using this template repo. 
+* The template repo maintains the script `prelim.R` containing a number of useful common functions shared in gnlab.
