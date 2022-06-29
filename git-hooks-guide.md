@@ -86,7 +86,7 @@ Double check this works by  `git add`ing an R file with some style issues. When 
 ## Set-up step 4: Add `commit-msg` to `.githooks`
 1. Create a file called `commit-msg` in `.githooks`
 1. Copy the code from below
-1. Make the file executable. `chmod u+x pre-commit`
+1. Make the file executable. `chmod u+x commit-msg`
 ``` 
 #!/bin/sh
 
