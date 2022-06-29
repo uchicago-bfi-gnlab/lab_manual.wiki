@@ -55,7 +55,7 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
 * Tables should have a double horizontal line at the top and a single horizontal line at the bottom. The lines should be set using the package `booktabs` as follows:
     * Start table with `\toprule \toprule`. End table with `\bottomrule`.
     * Use `\midrule` (and, for shorter lines, `\cmidrule`) inside tables.
-    * Do *not* use `\hline` for formatting tex tables.
+    * Do *not* use `\hline` or `\cline` for formatting tex tables.
 
 ## Embed plots in a Lyx document
 * Plot sizing
