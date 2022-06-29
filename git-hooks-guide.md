@@ -18,6 +18,12 @@ By default, git looks for hooks in the director `.git/hooks/` which cannot be tr
 git config core.hooksPath .githooks
 ```
 
+By default, files in the `.githooks` folder are non-executable. To make them executable, run the following command:
+```
+chmod ug+x .githooks/*
+```
+(FYI: The `chmod` is a command that changes permissions, the `x` option tells the command to make files executable and `u`, `g` stand for user and group.)
+
 To revert to the defaults, type `git config core.hooksPath .git/hooks/`. 
 
 You will need to do this step each time you clone a repo.
