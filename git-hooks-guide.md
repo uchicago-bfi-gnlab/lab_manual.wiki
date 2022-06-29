@@ -10,7 +10,7 @@ We use [git hooks](https://githooks.com/) for two purposes:
 
 If someone has already added `.githooks/pre-commit` and `.githooks/commit-msg` to the repo, all you have to do is tell git where to look:
 
-## Tell git to look for hooks in `.githooks` ` 
+## Tell git to look for hooks in `.githooks` 
 
 By default, git looks for hooks in the director `.git/hooks/` which cannot be tracked by git. Our solution is to make a new folder `.githooks` in the root directory of the repo that contains hooks and can be tracked. We need to tell git to look there by updating the config file, which can be handled through the command line like so:
 
