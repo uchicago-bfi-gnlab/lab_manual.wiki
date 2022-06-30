@@ -46,7 +46,7 @@ Most of the time, we will ask for additional iterations of output. This is chall
 
 ## Architecture of comments
 
-For longer comments, it should be easy to quickly get the main takeaway  with a (TLDR)[https://www.dictionary.com/browse/tldr]).
+For longer comments, it should be easy to quickly get the main takeaway with a [TLDR](https://www.howtogeek.com/435266/what-does-tldr-mean-and-how-do-you-use-it/]).
 
 The "details" part of a comment should be easy to skim. Use section headers, bolding and underlines.
 
