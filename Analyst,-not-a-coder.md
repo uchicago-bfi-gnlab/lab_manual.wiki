@@ -44,6 +44,12 @@ Most of the time, we will ask for additional iterations of output. This is chall
     * Did the numbers change a lot? (we call this "sentences changing" or "substantively changing")
     * If it isn't obvious already, why did the numbers change?
 
+## Architecture of comments
+
+For longer comments, it should be easy to quickly get the main takeaway  with a (TLDR)[https://www.dictionary.com/browse/tldr]).
+
+The "details" part of a comment should be easy to skim. Use section headers, bolding and underlines.
+
 ## Troubleshooting bugs
 
 When we ask you to find and/or fix a bug, please tell us how the bug arose and how you fixed it, rather than just that you fixed it.
