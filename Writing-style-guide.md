@@ -4,14 +4,16 @@ For style questions not explicitly addressed here, we will follow whatever the A
 
 * Capitalize “Section”
 * “U.S.” has two periods
-* Refer to Appendix sections as “Appendix <letter.number>”, not “Appendix Section <letter.number>”. In main text, refer to the "online Appendix <letter.number>". Inside appendix, refer to "Appendix <letter.number>".
+* Refer to Appendix sections as “Appendix <letter.number>”.
 * A paper is singular (e.g. “Ganong and Noel finds”). Strive to describe a paper, its data and its research design, rather than the author(s).
 * Wrap equation numbers in parentheses: “Equation (1), not equation 1.”
+* All Lyx comments (“yellow stickies”) should begin with “SOURCE” or “BACKGROUND”
+
+## References
 * In general, we want to reference online appendices by their order in the appendix. Sometimes, however, we deviate because we need to maintain the overall structure of the appendices.
 * AER guide: “On first references, use the full name followed by the abbreviation in parentheses. Subsequent references should use abbreviation only; for example: Social Science Research Council (SSRC) [first reference], SSRC [subsequently].”
   * Exception: If an acronym is not well-known to readers and hasn’t been used in several sections it is OK to re-spell it out.
 * Minimize the use of footnotes in an appendix
-* All Lyx comments (“yellow stickies”) should begin with “SOURCE” or “BACKGROUND”
 * Citation guidance
   * Use “et al.” for references to papers with four or more authors: “Gentzkow et al. 2004” not “Gentzkow, Glaeser, Goldfish, and Goldin 2004.”
   * Separate multiple references in parenthetical references with semicolons not commas: “(Gentzkow and Shapiro 2006; Shapiro 2012)” not “(Gentzkow and Shapiro 2006, Shapiro 2012)”. However, a list of references outside of parentheses should be separated by commas.
