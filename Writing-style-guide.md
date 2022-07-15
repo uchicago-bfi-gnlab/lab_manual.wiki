@@ -32,7 +32,7 @@ For style questions not explicitly addressed here, we will follow whatever the A
 * The “references” section of the online appendix should include only those references cited in the online appendix but not cited in the body of the paper.
 
 ### capitalization
-* Titles of sections and subsections, tables, and figures, are written in “title caps” (e.g., "Main Results" not "Main results").
+* Titles of sections and subsections, tables, figures, subfloats within tables and figures are written in “title caps” (e.g., "Main Results" not "Main results").
 * Axis labels, row and column headers in tables, etc. should only have the first word capitalized (e.g., “Log population” not “Log Population”)
 
 ## From Econscribe (aka Varanya Chaubey)
