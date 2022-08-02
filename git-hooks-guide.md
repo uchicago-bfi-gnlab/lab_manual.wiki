@@ -34,7 +34,7 @@ In R Studio console run `R.home()` to return the R home directory and `Sys.geten
 
 Once you locate these paths:
 
-In GitBash you will run the following (remember to replace `/c/Users/User02/Documents/R/win-library/3.5` and `/c/Program Files/R/R-3.5.2/bin/x64` with your specific paths attained above): 
+In GitBash you will run the following (remember to replace `/c/Users/User02/Documents/R/win-library/3.5` and `/c/Program Files/R/R-3.5.2/bin/x64` with your specific paths attained above. Be sure to edit the file paths given by R so that they're formatted like the file paths below -- forward slash, lower case c, etc.): 
 ```
 echo 'export PATH="${PATH:+${PATH}:}/c/Program Files/R/R-3.5.2/bin/x64"' >> ~/.profile
 ```
