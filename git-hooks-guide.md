@@ -102,7 +102,10 @@ fi
 ```
 
 # Setting up githooks inside Chase
-* You will need to implement the step "For Windows: Writing a .profile file to set up environmental variables" above. 
+* You will need to implement the step "For Windows: Writing a .profile file to set up environmental variables" above but _with one difference_. Specifically, I had to add this to `~/.profile`:
+```
+export PATH=$PATH:/apps/ANACONDA-GTIPAAS/4.6.14/3/lib/R
+```
 * Additionally, change the line
 ```
 #!/bin/sh
