@@ -101,3 +101,16 @@ if ! grep -iE $commit_regex $1; then
 fi
 ```
 
+# Setting up githooks inside Chase
+* You will need to implement the step "For Windows: Writing a .profile file to set up environmental variables" above. 
+* Additionally, change the line
+```
+#!/bin/sh
+```
+to 
+```
+#!/bin/bash
+```
+everywhere.
+
+
