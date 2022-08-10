@@ -106,7 +106,7 @@ fi
 ```
 export PATH=$PATH:/apps/ANACONDA-GTIPAAS/4.6.14/3/lib/R
 ```
-* Additionally, change the line
+* Additionally, if you are creating new githooks from scratch, you need to change the line
 ```
 #!/bin/sh
 ```
