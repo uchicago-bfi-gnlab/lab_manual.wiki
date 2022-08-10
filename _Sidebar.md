@@ -11,6 +11,7 @@ Guides
 * [[IT platform guide]]
 * [[Jargon]]
 * [[Github guide]]
+* [[git hooks guide]]
 * [[Code style guide]]
 * [[Writing style guide]]
 * [[Replication kit guide]]
