@@ -308,24 +308,6 @@ NOTE: For ALL changes to lyx text, use **track changes**
 - [ ] Produce a list of plots that you think have legibility issues, fail to follow good guidelines, or are otherwise not acceptable 
 - [ ] Note: If it is easy to modify the plots, the ideal format for suggestions is graphics files attached to the relevant issue illustrating the proposed alternative coloring
 
-## Paper_production REPLY - Check claims in response to editor/referees (R&R only)
-
-**Work Allocation**
-- 8 hours each (2 RAs)
-- Note: There should be separate (duplicate) tickets for each RA working on this
-
-**Goals**
-- [ ] Every question or comment by an editor or referee is addressed directly in the corresponding response letter.
-- [ ] Every statement made in a cover letter to the editor or a reply to a referee is correct. If the statement refers to a change to the paper, the paper has changed as indicated since the previous submission. If the statement is a table or figure referenced but not shown in the paper, the table or figure presented to the editor/referee matches a supporting document.
-- [ ] If a table or figure is included in the referee report and uses Chase data, it is also included in the paper. Even if it is not referenced in the paper, it should be included at the end of the online appendix. 
-- [ ] Conduct [PROOF](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production#task-proof-proofread-spelling-grammar-table-references-math-etc) on the cover letter and replies, with a focus on clear errors or issues that would cause confusion. Consistency in style is not that key in replies since they will not be published and are intrinsically transient.
-- [ ] Fill in correct exhibit numbers in paper when listed as xxx
-- [ ] Check all figure and table numbers in referee reports to make sure they are correct
-
-**Deliverables**
-- [ ] A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions clearly marked using Adobe Acrobat’s commenting tools.
-- [ ] A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
-
 ## Paper_production MATH- Check theoretical claims in paper
 
 **Work Allocation**
@@ -352,6 +334,68 @@ _task for a PI_
 - [ ] upload as NBER working paper
 - [ ] send to BFI as working paper
 
+## Paper_production SLIDES - Update slides to match the most recent version of the paper
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Goals**
+- All figures and tables in the slide deck are up to date
+
+**Deliverables**
+- [ ] A revised slide deck with figures and tables as they appear in the paper
+- [ ] A list of places where the interpretation of a figure or table appears to have changed (e.g. such that the sentence we would say in the voiceover is different)
+
+## Paper_production CLEANUP_IN_FIREWALL
+
+_This task done by an RA with Chase data access_
+
+**Goals**
+* Clarify what code corresponds to the released document
+* Clean up and allocate ownership correctly in `teams/gnlab/project_name`
+
+**Deliverables**
+- [ ] "tag" the final commit (bitbucket instructions [here](https://support.atlassian.com/bitbucket-cloud/docs/repository-tags/))
+- [ ] verify that the `md` file listing all the builds is a complete record of what is saved to the drive and update `md` if needed. then, propose a subset of builds to keep
+- [ ] after PI signs off, delete all the builds that are not explicitly kept.
+- [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
+
+# Paper_production TAG
+- [ ] "tag" the final commit (github instructions [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/managing-commits/managing-tags))
+
+# Only during publication process
+
+
+## Paper_production REPLY - Check claims in response to editor/referees (R&R only)
+
+**Work Allocation**
+- 8 hours each (2 RAs)
+- Note: There should be separate (duplicate) tickets for each RA working on this
+
+**Goals**
+- [ ] Every question or comment by an editor or referee is addressed directly in the corresponding response letter.
+- [ ] Every statement made in a cover letter to the editor or a reply to a referee is correct. If the statement refers to a change to the paper, the paper has changed as indicated since the previous submission. If the statement is a table or figure referenced but not shown in the paper, the table or figure presented to the editor/referee matches a supporting document.
+- [ ] If a table or figure is included in the referee report and uses Chase data, it is also included in the paper. Even if it is not referenced in the paper, it should be included at the end of the online appendix. 
+- [ ] Conduct [PROOF](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production#task-proof-proofread-spelling-grammar-table-references-math-etc) on the cover letter and replies, with a focus on clear errors or issues that would cause confusion. Consistency in style is not that key in replies since they will not be published and are intrinsically transient.
+- [ ] Fill in correct exhibit numbers in paper when listed as xxx
+- [ ] Check all figure and table numbers in referee reports to make sure they are correct
+
+**Deliverables**
+- [ ] A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions clearly marked using Adobe Acrobat’s commenting tools.
+- [ ] A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
+
+## Paper_production QUOTES- Update quotes in editor and referee letters match the most recent version of the paper
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Goals**
+- All quotes from the paper text in editor and referee letters reflect the most recent version of the paper as it appears _after_ all proofreading has been completed
+
+**Deliverables**
+- [ ] A tracked changes version of editor, R1, R2, R3, and R4 letters (if they exist)
+
+
 ## Paper_production GALLEY - Check galley proofs
 
 **Work Allocation**
@@ -366,40 +410,3 @@ _task for a PI_
   * Pay special attention to the formatting of tables, figures, and equations, as these are where most discrepancies tend to arise. 
   * "meaningful" is tricky to define. Exclude recurring stylistic edits to make the writing consistent with the journal's style guide (e.g. removal of hyphens, changes in capitalization, change from "panel (a)" to "left panel)). Sometimes, this is a judgment call. If you aren't sure if the change is meaningful, do tell us about it.
 - [ ] In the same pdf document, also comment on anything else that looks like a typo or error that you happen to come across. Note that you should be looking only for discrepancies with respect to the last submission, not doing any other form of proofreading. But if you do notice a probable error along the way it is best to flag it as it may still be possible to correct it.
-
-## Paper_production SLIDES - Update slides to match the most recent version of the paper
-
-**Work Allocation**
-- 4 hours (1 RA)
-
-**Goals**
-- All figures and tables in the slide deck are up to date
-
-**Deliverables**
-- [ ] A revised slide deck with figures and tables as they appear in the paper
-- [ ] A list of places where the interpretation of a figure or table appears to have changed (e.g. such that the sentence we would say in the voiceover is different)
-
-## Paper_production QUOTES- Update quotes in editor and referee letters match the most recent version of the paper
-
-**Work Allocation**
-- 4 hours (1 RA)
-
-**Goals**
-- All quotes from the paper text in editor and referee letters reflect the most recent version of the paper as it appears _after_ all proofreading has been completed
-
-**Deliverables**
-- [ ] A tracked changes version of editor, R1, R2, R3, and R4 letters (if they exist)
-
-## Paper_production CLEANUP_IN_FIREWALL
-
-_This task done by an RA with Chase data access_
-
-**Goals**
-* Clarify what code corresponds to the released document
-* Clean up and allocate ownership correctly in `teams/gnlab/project_name`
-
-**Deliverables**
-- [ ] "tag" the final commit (instructions [here](https://support.atlassian.com/bitbucket-cloud/docs/repository-tags/))
-- [ ] verify that the `md` file listing all the builds is a complete record of what is saved to the drive and update `md` if needed. then, propose a subset of builds to keep
-- [ ] after PI signs off, delete all the builds that are not explicitly kept.
-- [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
