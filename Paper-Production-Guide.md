@@ -218,14 +218,14 @@ NOTE: For ALL changes to lyx text, use **track changes**
 **Deliverables**
 - [ ] A list of any inconsistencies between text and code
 
-## Paper_production AGGREGATION - Check aggregation standards for Chase
+## Paper_production AGGREGATION_IN_FIREWALL - Check aggregation standards for Chase
 
 **Work Allocation**
 - 8 hours (1 RA, inside Chase)
 
 **Goals**
 - [ ] Aggregation standards document filled out. Details inside Chase. Must be turned in with pdf of paper for any PUBLIC disclosure review
-- [ ] Any required code review documents also filled out.
+- [ ] Any required code review documents also filled out. This document usually has one row for each pull request that has been approved
 
 **Deliverables**
 - [ ] An excel file with the aggreation standards documented. File should be (a) emailed to PIs at Chase email and (b) saved in the project's repo
@@ -390,16 +390,16 @@ _task for a PI_
 **Deliverables**
 - [ ] A tracked changes version of editor, R1, R2, R3, and R4 letters (if they exist)
 
-## Paper_production TEMP_PERMISSIONS_CLEANUP - file cleanup inside firewall
+## Paper_production CLEANUP_IN_FIREWALL
 
 _This task done by an RA with Chase data access_
 
 **Goals**
-Clean up and allocate ownership correctly in `teams/gnlab/project_name`
+* Clarify what code corresponds to the released document
+* Clean up and allocate ownership correctly in `teams/gnlab/project_name`
 
 **Deliverables**
+- [ ] "tag" the final commit (instructions [here](https://support.atlassian.com/bitbucket-cloud/docs/repository-tags/))
 - [ ] verify that the `md` file listing all the builds is a complete record of what is saved to the drive and update `md` if needed. then, propose a subset of builds to keep
 - [ ] after PI signs off, delete all the builds that are not explicitly kept.
 - [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
-
-
