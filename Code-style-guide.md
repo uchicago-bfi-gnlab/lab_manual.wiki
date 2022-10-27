@@ -5,7 +5,6 @@
 ## Clarity and parsimony
 * Your first priority should be for your code to be clearly written. 
 * Good names are an essential part of clear code
-  * Name functions, files and folders by what they do, not who wrote the code. 
   * Use `under_scores` and not `camelCase` nor `hyp-hens`
   * Only use comments when you cannot convey the information through well-named objects. See Chapter 7 of CodeAndData. 
 * Conditional on being clear, parsimony is better. If you have copy-pasted twice, it is time to rewrite your code.
@@ -29,6 +28,34 @@
 
 ## When does my code need to meet these standards?
 * Code which is merged to `master` needs to meet these standards. It is OK to be sloppier for exploratory work. However, it is useful to think about sloppy code in terms of creating [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
+
+## File names
+File names should be meaningful and end in .R. Avoid using special characters in file names - stick with numbers, letters, -, and _.
+
+```
+# Good
+fit_models.R
+utility_functions.R
+# Bad
+fit models.R
+foo.r
+stuff.r
+```
+
+If files should be run in a particular order, prefix them with numbers. If it seems likely you’ll have more than 10 files, left pad with zero:
+```
+00_download.R
+01_explore.R
+...
+09_model.R
+10_visualize.R
+If you later realise that you’ve missed some steps, it’s tempting to use 02a, 02b, etc. However, I think it’s generally better to bite the bullet and rename all files.
+```
+
+Pay attention to capitalization, since you, or some of your collaborators, might be using an operating system with a case-insensitive file system (e.g., Microsoft Windows or OS X) which can lead to problems with (case-sensitive) revision control systems. Prefer file names that are all lower case, and never have names that differ only in their capitalization.
+
+[source](https://style.tidyverse.org/files.html)
+
 
 # Language-specific
 ### R
