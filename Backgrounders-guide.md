@@ -2,7 +2,7 @@
 
 This task should usually take 4-8 hours. Do not spend more than 8 hours (1 day) on it.
 
-Note: We’d like a detailed answer to the first question. For the other five questions, answer whatever parts seem useful to you. 
+Note: We require answers to (1), (2) and (4.iv). For the other questions, answer whatever parts seem useful to you. Conveying that you are unable to answer any of the other questions is *very* helpful since we will learn that the paper has, at best, a communication problem.
 
 1. Relation to Literature 
    1. What are the 3-5 most important papers in this literature? 
@@ -17,7 +17,7 @@ Note: We’d like a detailed answer to the first question. For the other five qu
    1. What are the limitations of the authors' data and empirical setting relative to the ideal experiment?
 4. Identification 
    1. Imagine their entire paper had to be summarized in one OLS equation. What would that equation be?
-   1. s there a key estimating equation in their paper for whatever empirical model they have that you can paste in and explain?
+   1. Is there a key estimating equation in their paper for whatever empirical model they have that you can paste in and explain?
    1. How is the paper’s estimating equation identified? 
    1. What is your biggest criticism of the identification strategy?
 5. The “Mother” Test  -- Would you tell your mother about this paper as teaching you something interesting about the world? Here are three sub-questions to help you evaluate if your mom would want to know about this paper.
