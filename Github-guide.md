@@ -90,7 +90,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * When a pull request that changes many files is unavoidable, explicitly notify your peer reviewer and remind them to check that “important” files (e.g. main figures of a paper) have not changed.
 * Add the pull request to the relevant project and put it in the relevant column on the project board (usually the assigned reviewer's column)
 
-### Peer review
+### Peer review metadata
 
 Every pull request should clarify: (i) whether the goal is replication or correctness and (ii) time estimate.
 
@@ -110,7 +110,7 @@ Every pull request should clarify: (i) whether the goal is replication or correc
 * + Verify that empirical and theoretical results are clear and appear correct
 * + Suggest sanity checks to be sure the results are correct
 
-### Time estimate
+#### Time estimate
 
 The time estimate is not a maximum or a minimum amount of time to spend. Rather, it is a piece of metadata. If the creator thinks the PR is quick and the reviewer is taking a long time or the creator thinks the PR is complicated and the reviewer thinks it is quick, then this suggests that there has been some miscommunication. Talk live to resolve.
 
