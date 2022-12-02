@@ -83,24 +83,36 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
   * Initial pull request comment should 
     * link to the issue using syntax "Closes #[ORIGINAL ISSUE NO]"
     * link to the proposed output
+  * Time estimate and replication vs correctness (more on this below)
   * Choose a reviewer for the pull request
 * If possible, avoid pull requests that change many files.
   * Tip: if a branch changes many files in an unwanted way because the master branch has changed since the old branch was created, merge changes from master into branch and reproduce output within the branch.
 * When a pull request that changes many files is unavoidable, explicitly notify your peer reviewer and remind them to check that “important” files (e.g. main figures of a paper) have not changed.
 * Add the pull request to the relevant project and put it in the relevant column on the project board (usually the assigned reviewer's column)
 
-### What does a peer reviewer do (and not do)?
+### Peer review
 
+Every pull request should clarify: (i) whether the goal is replication or correctness and (ii) time estimate.
+
+#### For replication
 * Verify that the deliverable is clear, complete, and conforms to the standards above
 * Verify that the files committed to the repository conform to our organizational and code style rules
-* Verify that empirical and theoretical results are clear and appear correct
+  * It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review.
 * Verify that the code runs
   * By default, you should always run the code. If the code takes a long time to run, you might decide not to run it. If the code could run much more quickly with some edits, suggest those edits and pass back. If are convinced that speed cannot be improved and you don’t run the code, please note this in your review. 
-* Suggest sanity checks to be sure the results are correct
-* It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review.
 * The peer reviewer should review every plot that has changed. 
   * If png, github will show the diff, so every plot should be reviewed. 
   * If pdf, then reviewer should open and visually compare every plot to the prior version for any figure in the main paper (or main slide deck, if only a slide deck), but not the appendix or backup plots. 
+
+#### For correctness 
+* all of the steps above, plus
+* + Compare to written material in the paper or appendix discussing the results
+* + Verify that empirical and theoretical results are clear and appear correct
+* + Suggest sanity checks to be sure the results are correct
+
+### Time estimate
+
+The time estimate is not a maximum or a minimum amount of time to spend. Rather, it is a piece of metadata. If the creator thinks the PR is quick and the reviewer is taking a long time or the creator thinks the PR is complicated and the reviewer thinks it is quick, then this suggests that there has been some miscommunication. Talk live to resolve.
 
 ### Peer review mechanics
 
