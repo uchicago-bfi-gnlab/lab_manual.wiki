@@ -11,5 +11,5 @@ Here are few resources on consumption-saving models that helped Spence get more 
 
 1. This [slide deck](https://scholar.harvard.edu/files/nbairoliya/files/lec11.pdf) on a two period model was a very helpful quick primer before reading the longer papers.
 1. This [paper](https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.15.3.23) was the most helpful thing I read for getting a sense of the underlying economics.
-1. This [paper](http://www.econ2.jhu.edu/people/ccarroll/SolvingMicroDSOPs.pdf) would be really helpful if I needed to understand how to solve the model. Because I didn't, I probably would have been better off reading something else.
+1. This [paper](http://www.econ2.jhu.edu/people/ccarroll/SolvingMicroDSOPs.pdf) (also linked above) would be really helpful if I needed to understand how to solve the model. Because I didn't, I probably would have been better off reading something else.
 1. Our [model notes](https://github.com/ganong-noel/rdfo/blob/9f0892f0004d07365819b366a69490e76575003c/analysis/model/model.pdf) have been a helpful reference since I started working with the code.
