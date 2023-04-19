@@ -12,6 +12,8 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
   - Keep track of each task and its completion status. It may be useful to have a “master” paper production issue with a table that tracks each task, issue number, task name, task lead and assignees, status, and priority.
 - Each production tasks should branch off the `paper_production` branch using standard gnlab procedure. Naming follows `issueXXX_taskname` convention
 - After a task is completed, the issue should be moved for PI review, and then the task branch `issueXXX_taskname` should be merged back into `paper_production` branch. PG/PN might do this merge themselves during review.
+  - If you get a merge conflict and choose to resolve it in a text editor, it's _really_ important to be careful with what text editor you use. Some editors delete trailing white spaces which will wreak havoc on the formatting in lyx. We suggest using Visual Studio Code.
+    - If you accidentally do delete trailing white spaces, it's helpful but not sufficient to use the diff in Github to see where errors might have been introduced. You should also look at the spacing around citation/exhibit references, sticky notes, quotation marks, italicized words, and math.
 - DAILY TASK: Supervisor should send a daily update on Slack about the current status of paper production, and dependencies across tickets
 
 ## Additional notes (for everyone working on paper production)
