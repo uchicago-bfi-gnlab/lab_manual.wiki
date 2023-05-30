@@ -87,7 +87,7 @@ The script `prelim.R` maintained in gnlab's template repo `template_repo` (link 
 #### Stable paths in R
 * Code should be easily movable between computers as well as Rmd and R scripts.
 * Use one directory/folder to store all gnlab repos. Peter usually calls this folder `repo`. 
-* JS: I think the bullet below is out-of-date and faulty. An easier, equally stable solution is to  create the `repo` folder in your Home directory if you're on Mac and in your Documents directory if you're on PC. Then, for example, if you're working in the `rdfo` repo and use the file path `"~/repo/rdfo/"` at the top of your script, it will reference the correct folder on everyone's machine. 
+* JS: I think the bullet below is out-of-date and faulty. An easier, equally stable solution is to  create the `repo` folder in your Home directory if you're on Mac and in your Documents directory if you're on PC. Then, for example, if you're working in the `rdfo` repo and use the file path `"~/repo/rdfo/"`, it will reference the correct folder on everyone's machine. 
 * Use `rprojroot` to determine where the base directory of your repo is.
    * Your R working directory needs to be "inside" the repo to find the proper root file. In a script that means you
    will have a code block such as:
