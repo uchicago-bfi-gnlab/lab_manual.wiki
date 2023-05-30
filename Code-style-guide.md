@@ -1,4 +1,7 @@
-# Cross language
+# When does my code need to meet these standards?
+* Code which is merged to `master` needs to meet these standards. It is OK to be sloppier for exploratory work. However, it is useful to think about sloppy code in terms of creating [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
+
+# Cross language style
 
 [CodeAndData.pdf](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf) from gslab is a good starting place 
 
@@ -30,9 +33,6 @@
 * Count the number of unique values of the join key in both source tables using `test_that` functions
 * Use `anti_join()` to see which values will be dropped in each table from the join. Delete this once you are satisfied that you understand why these rows will be dropped.
 * Count the number of unique values of the join key in the joined table using `test_that`
-
-## When does my code need to meet these standards?
-* Code which is merged to `master` needs to meet these standards. It is OK to be sloppier for exploratory work. However, it is useful to think about sloppy code in terms of creating [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
 
 ## File names
 File names should be meaningful and end in .R. Avoid using special characters in file names - stick with numbers, letters, -, and _.
