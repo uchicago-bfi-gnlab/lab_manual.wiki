@@ -14,6 +14,7 @@ Guides
 * [[git hooks guide]]
 * [[Code style guide]]
 * [[Writing style guide]]
+* [[Memo writing guide]]
 * [[Replication kit guide]]
 * [[Paper production guide]]
 * [[Exhibit guide]]
