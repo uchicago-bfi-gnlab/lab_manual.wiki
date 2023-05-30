@@ -12,5 +12,3 @@ We used to keep all our lab knowledge in the `lab_docs` folder on google drive. 
 [gnlab IT setup guide](https://docs.google.com/document/d/14BW2HJwsC2LyEPcey9EOA9-3A7ynhXif_piSNqmbyFA/edit)
 
 [Professional Development and PhD Application guide](https://docs.google.com/document/d/1ximYTPSJ5bzU-rjnz3yTNYMGovGeM6VM0Ajt0EcIaVY/edit#heading=h.afyjv4f6u03)
-
-[How to write a memo (applies to github comments, etc.)](https://docs.google.com/document/d/1ossJ1uIa_WfkUmgbpgmeixlK2cgfUSuO/edit?usp=sharing&ouid=109867246087560465213&rtpof=true&sd=true)
