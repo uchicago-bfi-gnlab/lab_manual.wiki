@@ -1,3 +1,26 @@
+## Provisional git hooks 5/31/22
+
+Follow the installation instructions [here](https://lorenzwalthert.github.io/precommit/articles/precommit.html), but when you get to the step that says run `precommit::use_precommit()`, run `precommit::use_precommit(ci = NULL)` instead. The precommit package will set up a number of helpful git hooks including one that automatically applies `styler` and one that automatically applies `lintr`. The `styler` hook will block the commit if `styler` modifies your file, so you have to re-add the modified file to the commit. This is a good opportunity to look at the diff. The `lintr` hook doesn't modify your file, but it blocks the commit if `lintr` finds any style gaffes.
+
+Note, I got this to work for my personal mac. I could not get it to work for my work PC.
+
+I still need to think about how this interacts with the below. Right now, I believe the above overwrites the below. I think it's possible to leave in the issue number hook.
+
+If you only want to use the `styler` hook, open the .pre-commit-config.yaml file, and delete everything except:
+
+```
+# All available hooks: https://pre-commit.com/hooks.html
+# R specific hooks: https://github.com/lorenzwalthert/precommit
+repos:
+-   repo: https://github.com/lorenzwalthert/precommit
+    rev: v0.3.2.9011
+    hooks: 
+    -   id: style-files
+        args: [--style_pkg=styler, --style_fun=tidyverse_style]
+```
+
+***
+
 We use [git hooks](https://githooks.com/) for two purposes:
 1. To check that commits are appropriately linking issues numbers
 2. To automate checking that code conforms to the style guide
