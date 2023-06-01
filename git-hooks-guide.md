@@ -1,6 +1,6 @@
 ## Provisional git hooks 5/31/23 - 6/14/23
 
-(New lab members who are onboarding should skip this section)
+(New lab members who are onboarding should skip this section and start reading after the grey line)
 
 This does not work well for PCs. If you're working on a PC, I don't suggest trying it. If you're on a Mac, it works great.
 
