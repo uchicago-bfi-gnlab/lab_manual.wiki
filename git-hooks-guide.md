@@ -1,8 +1,10 @@
-## Provisional git hooks 5/31/22
+## Provisional git hooks 5/31/23 - 6/14/23
+
+(New lab members who are onboarding should skip this section)
+
+This does not work well for PCs. If you're working on a PC, I don't suggest trying it. If you're on a Mac, it works great.
 
 Follow the installation instructions [here](https://lorenzwalthert.github.io/precommit/articles/precommit.html), but when you get to the step that says run `precommit::use_precommit()`, run `precommit::use_precommit(ci = NULL)` instead. The precommit package will set up a number of helpful git hooks including one that automatically applies `styler` and one that automatically applies `lintr`. The `styler` hook will block the commit if `styler` modifies your file, so you have to re-add the modified file to the commit. This is a good opportunity to look at the diff. The `lintr` hook doesn't modify your file, but it blocks the commit if `lintr` finds any style gaffes.
-
-Note, I got this to work for my personal mac. I could not get it to work for my work PC.
 
 I still need to think about how this interacts with the below. Right now, I believe the above overwrites the below. I think it's possible to leave in the issue number hook.
 
