@@ -5,10 +5,10 @@ Your job in gnlab is to analyze and answer questions about the world. Writing co
 # Understanding motivation
 * One of the hardest parts of being an RA is that it is often difficult to understand the bigger picture: Why am I doing this task? How does it fit into the broader project? It is essential that you know the answers to these questions before you start working on the task.
 * We try to communicate context four ways
-  * Latest draft of slides or paper
-  * Practice runthroughs
   * Objective at the top of github ticket
-  * Live discussion at checkin
+  * Live discussion at standup
+  * Weekly meeting
+  * Practice runthroughs
 * If we haven't succeeded in explaining the motivation, please ask! A pet peeve of Peter’s from when he was an RA was being assigned work and not understanding how it fit in to the broader picture.
 
 # Getting stuck
