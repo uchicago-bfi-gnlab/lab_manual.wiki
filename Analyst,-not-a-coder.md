@@ -20,7 +20,12 @@ It is normal to get stuck. At the same time, we put a high premium on working au
 
 When possible, we prefer path (2) because this allows you to surface parts of your work that you are uncertain about while still pushing forward with the analysis
 
-# Written output
+# Going in depth on hard problems
+At times, we will give you hard problems to work on. The more you work independently and propose creative solutions the better. "Going deep" is obviously useful because it improves the research, but it also has professional development benefits. First, you will learn more by independently solving a problem. Second, if you are applying to grad school, it will be easier for us to write you a strong letter of recommendation which illustrates your brilliance because we will have better and more concrete examples to point to.
+
+-----
+
+# Written output (not discussed at retreat but still live)
 
 ## Your first comment
 
@@ -90,8 +95,7 @@ A constant tradeoff in writing code and prose is that having good style is time 
 * For code: writing sloppy code is called going into ["technical debt"](https://en.wikipedia.org/wiki/Technical_debt). Code that is merged to `main` must follow the [style](https://github.com/ganong-noel/lab_manual/wiki/Code-style-guide) guide (and therefore not be sloppy). Debt has pros and cons. Be thoughtful about whether to go into debt. 
 
 
-# Going in depth on hard problems
-At times, we will give you hard problems to work on. The more you work independently and propose creative solutions the better. "Going deep" is obviously useful because it improves the research, but it also has professional development benefits. First, you will learn more by independently solving a problem. Second, if you are applying to grad school, it will be easier for us to write you a strong letter of recommendation which illustrates your brilliance because we will have better and more concrete examples to point to.
+-----
 
 # Deprecated material
 ## "Live" summaries
