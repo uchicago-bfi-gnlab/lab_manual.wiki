@@ -20,6 +20,20 @@ It is normal to get stuck. At the same time, we put a high premium on working au
 
 When possible, we prefer path (2) because this allows you to surface parts of your work that you are uncertain about while still pushing forward with the analysis
 
+
+# Level of polish
+A constant tradeoff in writing code and prose is that having good style is time consuming. How much time to invest in style and polish?
+* For github comments and memos: more time for longer work products, more time where the subject matter is complex. Always proofread memos and material written for appendices of papers.
+* For code: writing sloppy code is called going into ["technical debt"](https://en.wikipedia.org/wiki/Technical_debt). Code that is merged to `main` must follow the [style](https://github.com/ganong-noel/lab_manual/wiki/Code-style-guide) guide (and therefore not be sloppy). Debt has pros and cons. Be thoughtful about whether to go into debt. 
+
+
+__Tips on Proofreading__
+
+* Print a hard copy
+* Block external noise. Pascal has special headphones for this.
+* Go to a place where no one will bug you. Peter likes to go to the fourth floor of Harris.
+
+
 # Going in depth on hard problems
 At times, we will give you hard problems to work on. The more you work independently and propose creative solutions the better. "Going deep" is obviously useful because it improves the research, but it also has professional development benefits. First, you will learn more by independently solving a problem. Second, if you are applying to grad school, it will be easier for us to write you a strong letter of recommendation which illustrates your brilliance because we will have better and more concrete examples to point to.
 
@@ -82,17 +96,6 @@ __Clarity__
   * This is the first time I have implemented methodology y so it's hard for me to check my work
   * The work assigned doesn't provide a compelling answer to the objective in the ticket because of z
   * A skeptic would also really want to know about q to find this answer credible
-
-__Tips on Proofreading__
-
-* Print a hard copy
-* Block external noise. Pascal has special headphones for this.
-* Go to a place where no one will bug you. Peter likes to go to the fourth floor of Harris.
-
-# Level of polish
-A constant tradeoff in writing code and prose is that having good style is time consuming. How much time to invest in style and polish?
-* For github comments and memos: more time for longer work products, more time where the subject matter is complex. Always proofread memos and material written for appendices of papers.
-* For code: writing sloppy code is called going into ["technical debt"](https://en.wikipedia.org/wiki/Technical_debt). Code that is merged to `main` must follow the [style](https://github.com/ganong-noel/lab_manual/wiki/Code-style-guide) guide (and therefore not be sloppy). Debt has pros and cons. Be thoughtful about whether to go into debt. 
 
 
 -----
