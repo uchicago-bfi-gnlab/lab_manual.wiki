@@ -8,8 +8,8 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 
 - One or more RAs will be assigned to supervise production. The supervisor is in charge of implementing the process, which includes the following tasks:
   - Create a main `paper_production` branch. 
-  - Create and assign github issues for each task and assignee for each paper production task. Assigned tasks should be allocated on project board. Note that a task should be a unit of work *and* a person. For example, when we split FACT to be done across two RAs, we should split the issue ticket in two.
-  - Keep track of each task and its completion status. It may be useful to have a “master” paper production issue with a table that tracks each task, issue number, task name, task lead and assignees, status, and priority.
+  - Create github issues for each task and add to the project board. Note that a task should be a unit of work *and* a person. For example, when we split FACT to be done across two RAs, we should split the issue ticket in two.
+  - Keep track of each task and its completion status. It may be useful to have a "main" paper production issue with a table that tracks each task, issue number, task name, task lead and assignees, status, and priority.
 - Each production tasks should branch off the `paper_production` branch using standard gnlab procedure. Naming follows `issueXXX_taskname` convention
 - After a task is completed, the issue should be moved for PI review, and then the task branch `issueXXX_taskname` should be merged back into `paper_production` branch. PG/PN might do this merge themselves during review.
   - If you get a merge conflict and choose to resolve it in a text editor, it's _really_ important to be careful with what text editor you use. Some editors delete trailing white spaces which will wreak havoc on the formatting in lyx. We suggest using Visual Studio Code.
