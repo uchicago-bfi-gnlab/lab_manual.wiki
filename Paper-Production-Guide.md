@@ -4,7 +4,7 @@ Note: this guide is slightly adapted from the gslab guide [here](https://github.
 
 Whenever we get ready to circulate or submit a draft of a paper, the following tasks need to be done. These will usually be allocated among the RAs with one person in charge of supervising a given task and pulling together the results in a single deliverable. Each task has a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, PN/PG should be consulted.
 
-## Important notes for production supervisor
+## Notes for production supervisor
 
 - One or more RAs will be assigned to supervise production. The supervisor is in charge of implementing the process, which includes the following tasks:
   - Create a main `paper_production` branch. 
