@@ -206,7 +206,6 @@ Examples of qualitative statements that do not need to be checked
 NOTE: For ALL changes to lyx text, use **track changes**
 
 - [ ] _factcheck_ Produce a version of `paper.lyx` where every claim is either supported, marked unsupported, or maybe wrong 
-- [ ] _table and figure references for attention_ Version of the preceding file labeled "for attention" that include only flags for items that need review.
 
 ## Paper_production DEF - Check sample definitions, variable definitions, empirical specification, model specification
 
