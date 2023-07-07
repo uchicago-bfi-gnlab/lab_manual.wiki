@@ -8,6 +8,7 @@ For style questions not explicitly addressed here, we will follow whatever the A
 * A paper is singular (e.g. “Ganong and Noel finds”). Strive to describe a paper, its data and its research design, rather than the author(s).
 * Wrap equation numbers in parentheses: “Equation (1), not equation 1.”
 * All Lyx comments (“yellow stickies”) should begin with “SOURCE” or “BACKGROUND”
+* Percent not %
 
 ## References
 * In general, we want to reference online appendices by their order in the appendix. Sometimes, however, we deviate because we need to maintain the overall structure of the appendices.
