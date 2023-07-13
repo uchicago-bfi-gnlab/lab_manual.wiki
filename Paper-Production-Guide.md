@@ -219,7 +219,7 @@ NOTE: For ALL changes to lyx text, use **track changes**
 **Deliverables**
 - [ ] A list of any inconsistencies between text and code
 
-## Paper_production AGGREGATION_IN_FIREWALL - Check aggregation standards for Chase
+## Paper_production AGGREGATION_AND_CR_IN_FIREWALL - Check aggregation standards and code review for Chase
 
 **Work Allocation**
 - 8 hours (1 RA, inside Chase)
