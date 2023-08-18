@@ -227,6 +227,7 @@ NOTE: For ALL changes to lyx text, use **track changes**
 **Goals**
 - [ ] Aggregation standards document filled out. Details inside Chase. Must be turned in with pdf of paper for any PUBLIC disclosure review
 - [ ] Any required code review documents also filled out. This document usually has one row for each pull request that has been approved
+Note: see the confluence page "JPMCI Release Workflow" for details. Eventually we need to submit every item listed in "Initial Handoff". 
 
 **Deliverables**
 - [ ] An excel file with the aggreation standards documented. File should be (a) emailed to PIs at Chase email and (b) saved in the project's repo
