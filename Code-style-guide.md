@@ -7,9 +7,9 @@
 
 ## Clarity and parsimony
 * Your first priority should be for your code to be clearly written. 
-* Good names are an essential part of clear code
-  * Use `under_scores` and not `camelCase` nor `hyp-hens`
-  * Only use comments when you cannot convey the information through well-named objects. See Chapter 7 of CodeAndData. 
+* Good names are an essential part of clear code. Use `under_scores` and not `camelCase` nor `hyp-hens`. See Chapter 7 of CodeAndData.
+* Use comments when, after having chosen the best possible names, you have additional explanation to share with a future reader or user of the code. This will happen a lot.
+  * The main cost of comments is when they accidentally become out-of-date. Comments are therefore more useful when they explain what a function or code block does or why it is there, rather than discuss results which are likely to change in the future when the underlying data change.
 * Conditional on being clear, parsimony is better. If you have copy-pasted twice, it is time to rewrite your code.
   * The [functions](https://r4ds.had.co.nz/functions.html) and [iteration](https://r4ds.had.co.nz/iteration.html) chapters of the R4DS textbook are helpful for learning how to write concise code.
 * When filtering a data frame, use a new line for each filter condition (e.g. `filter(x, \n y)` and not `filter(x, y)`)
