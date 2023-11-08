@@ -23,6 +23,7 @@ Guides
 * [[Computing cluster guides]]
 * [[JPMCI guide]]
 * [[Bootstrap]]
+* [[Redlines guide]]
 * [Offboarding](https://docs.google.com/document/d/15JiTbWWeQ5aZf_UVlxX9sgRh4Qm5Fcyh3m3kmAVgxow/edit)
 
 Resources
