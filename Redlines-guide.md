@@ -29,4 +29,4 @@ Once you have set up `latexdiff`, the process is straightforward. To do the diff
 latexdiff old_paper.tex new_paper.tex > diff_paper.tex
 ```
 
-And this should give a very nice `.tex` file with all the differences highlighted. The default is the deleted text is in red and struck-through, while the added text is in blue.
+And this should give a very nice `.tex` file with all the differences highlighted. The default is the deleted text is in red and struck-through, while the added text is in blue. You can change up these defaults in the command line and the different options can be seen by writing `latexdiff -h` in the command line. 
