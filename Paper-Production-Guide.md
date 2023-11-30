@@ -362,7 +362,14 @@ _This task done by an RA with Chase data access_
 - [ ] after PI signs off, delete all the builds that are not explicitly kept.
 - [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
 
-# Paper_production TAG
+
+# Paper_production README
+
+_This task is often done more than once because some code lives in various restricted environments_
+
+**Deliverables**
+- [ ] Update `README.md` following guidelines [here](https://github.com/ganong-noel/lab_manual/wiki/Replication-kit-guide#readmemd)
+- [ ] Update date on `README.md`
 - [ ] "tag" the final commit (github instructions [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/managing-commits/managing-tags))
 
 # Only during publication process
