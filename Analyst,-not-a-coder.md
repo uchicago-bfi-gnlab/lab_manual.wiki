@@ -11,6 +11,14 @@ Your job in gnlab is to analyze and answer questions about the world. Writing co
   * Practice runthroughs
 * If we haven't succeeded in explaining the motivation, please ask! A pet peeve of Peter’s from when he was an RA was being assigned work and not understanding how it fit in to the broader picture.
 
+# Titling exhibits
+
+Add a title to every table and figure you make with what you think the key lesson is.*
+
+Think back to the motivation. Does your current draft of the exhibit answer the motivation? Why or why not? If not, consider mentioning this in your github comment or memo. 
+
+*The one exception is that if you know for certain that an exhibit is going in a slide deck or paper then omit the title. But this is true for < 10% of the exhibits that we make.
+
 # Getting stuck
 
 It is normal to get stuck. At the same time, we put a high premium on working autonomously. When you are unsure between two choices, you can
