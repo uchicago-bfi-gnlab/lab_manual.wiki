@@ -404,6 +404,13 @@ _This task is often done more than once because some code lives in various restr
 **Deliverables**
 - [ ] A tracked changes version of editor, R1, R2, R3, and R4 letters (if they exist)
 
+## Paper_production PLAGIARISM -- Check for inadvertent plagiarism
+
+**Work Allocation**
+- Unsure
+
+**Goals**
+- All language in the paper and appendixes has been checked for similarity to other text. We haven't figured out the technology for how this will work yet, ideally there's an online platform where you can submit free text (or even better, a PDF) and check it for plagiarism. Given that Turnitin.com has existed for a long time, it seems likely that there's a good way to do this but not sure of the tech details yet.
 
 ## Paper_production GALLEY - Check galley proofs
 
