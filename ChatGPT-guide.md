@@ -23,5 +23,5 @@
 * GPT returns code that does not work 
 ### General technology issues inside Chase VDI
 * The environment is proprietary and so GPT is unable to answer even pretty basic questions about where things are and how things work
-###  Converting one type of code to another 
+###  Converting one coding language to another 
 * Often GPT will say the file is too long or that it needs more information because the code types do not easily map
