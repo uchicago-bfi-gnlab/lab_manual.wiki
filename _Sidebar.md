@@ -17,6 +17,7 @@ Guides
 * [[Memo writing guide]]
 * [[Replication kit guide]]
 * [[Paper production guide]]
+* [[ChatGPT guide]]
 * [[Exhibit guide]]
 * [[AEA Submission guide]]
 * [[Backgrounders guide]]
