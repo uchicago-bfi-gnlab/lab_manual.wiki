@@ -80,3 +80,5 @@ If you do more, GPT will often screw something up as below:
 ### Involved coding questions
 * ChatGPT is extremely helpful when I want to remember how to do something that can be done in a line or two of pretty simple logic.  I've found that it struggles to understand and answer longer questions involving larger segments of code, and it's very hit-or-miss whether it produces correct output.
 * If it produces a long block of code on its own you must **check every single line**. It has a high error rate on long blocks of code.
+### Data documentation
+* Can't answer questions about IPUMS or other (public) data sources
