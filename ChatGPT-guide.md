@@ -6,7 +6,7 @@
 * GPT is best at drafting plots and telling you how to do specific things you otherwise would not know how to. 
 * You can prompt the first by a) describing the data b) describing the plot. It is important here to take the extra time to be precise
    * Sidenote: I (JL) have found that it works well to ask questions as if you were asking another human being on e.g. StackOverflow
-* You can prompt the ladder by for example asking "how do I place and arrow inside of a ggplot bar plot." 
+* You can prompt the latter by for example asking "how do I place and arrow inside of a ggplot bar plot." 
 * Alterantivly, you can paste code in and write "add an arrow to this plot"
 ### Optimizing code for speed (only ok) 
 * GPT is only ok at this
