@@ -13,7 +13,8 @@
    * Fun fact from JL: A friend once did this with some code that was running too slowly in a programming competition and ChatGPT correctly identified and improved the slow part, after which the code was accepted
 * GPT has a comprehansive understanding of `DataTable` which already increases speed a lot for slow code
 ### Issues with Git
-* Prompt: "how do I do xxx in git" or "what does xxx mean in git"
+* Prompt: "how do I do xxx in git" or "what does xxx mean in git" or "how do I fix xxx error in git?" 
+  * Example [here](https://chat.openai.com/c/f9a8fad6-2419-4c27-bf9e-0bb489450e13) for error
 ### LaTeX tables 
 * If you draw a table on paper, GPT will turn it into a passable latex table
 * GPT is bad at the final polishing step 
