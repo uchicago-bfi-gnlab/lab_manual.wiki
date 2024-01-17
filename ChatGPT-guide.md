@@ -33,6 +33,7 @@
 * GPT can explain a basic difference in difference model, but will struggle with anything more complex, often making mistakes. 
 ### Coding in SQL Athena, Pyspark 
 * GPT returns code that does not work 
+  * PN addendum: I have found that it is quite helpful in explaining and remediating errors from Pyspark code though.
 ### General technology issues inside Chase VDI
 * The environment is proprietary and so GPT is unable to answer even pretty basic questions about where things are and how things work
 ###  Converting one coding language to another 
