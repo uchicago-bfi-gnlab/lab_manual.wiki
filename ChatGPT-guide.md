@@ -1,6 +1,7 @@
 ## Works well
 ### Debugging
 *  GPT is quite helpful when debugging code. Simply copy and paste the code into the textbox and write after it: "debug this."
+*  GPT is also good at interpreting errors. This may be especially useful for coding inside Chase, since we can't (yet) copy out large chunks of code into GPT, but we can hand type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
 ### GGplot 
 * GPT is best at drafting plots and telling you how to do specific things you otherwise would not know how to. 
 * You can prompt the first by a) describing the data b) describing the plot. It is important here to take the extra time to be precise
@@ -24,6 +25,8 @@
 * I initially would have expected that I'd continue to use Google for quick questions but that I'd use ChatGPT for longer, more involved questions Google is ill-suited to parsing.
 * In fact, the reverse has been true for me: ChatGPT is very good at answering basic questions about programming or the world (e.g. I've asked lots of simple questions about basic `data.table` questions and have gotten answers much faster than I would have on Google), while for more complicated questions I've generally had more success searching on Google and looking for StackOverflow results.
 * [Example here](https://chat.openai.com/c/29a4778d-b77e-4c5a-a0b1-79884d348a57): this was a much more useful/organized response than Google gave
+* Example: like how to translate log changes into percent changes ([here](https://chat.openai.com/c/862b1b3f-d94a-4754-a77f-50b07dd04882)). This is something you can figure out buried in various pages when googling, but the Chat GPT answer is very clear and gives the "cookbook" directions.
+* It does a reasonable job at some economics questions that might be relevant for a referee report or understanding something we are doing. For example [here](https://chat.openai.com/c/5e50d57d-eec9-4b98-99e7-9748b8734055) is a prompt about understanding the difference between a notch and a kink in bunching estimators. Be careful here because it might hallucinate, but in this case it does a very nice job.
 
 ## Works poorly
 ### Explaining econometrics 
