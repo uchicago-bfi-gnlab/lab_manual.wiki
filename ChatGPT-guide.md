@@ -59,7 +59,9 @@ If you do more, GPT will often screw something up as below:
     you should get Aaronson as first author last name. Please do the same thing again with this change
 ```
 * I think that once you break into chunks, you can use those chunks all at once later: image below
-<img width="725" alt="Screenshot 2024-01-16 at 9 23 11 PM" src="![](https://github.com/ganong-noel/lab_manual/assets/122332902/56b1febd-b912-4767-be27-f1da259aa1c2)">
+
+<img width="769" alt="Screenshot 2024-01-22 at 7 14 39 AM" src="https://github.com/ganong-noel/lab_manual/assets/122332902/1dc08057-6035-4fa0-8f76-5c8accca04d3">
+
 
 * Click the arrow next to analyzing to see the code GPT is writing; very useful to catch small mistakes
 * Full conversation here: https://chat.openai.com/share/b5f61029-3e0e-443d-9add-ecd5d91522a7
