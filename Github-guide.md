@@ -176,6 +176,14 @@ When you are working on an issue and it is now time for someone else to work on 
 ### email notifications
 * Always review github comments in the web browser, not via the automatically-generated emails. The reason for this is that when a github comment is updated, it does not trigger a new email notification.
 
+### Tables
+
+* [This site](https://www.tablesgenerator.com/markdown_tables) is a helpful resource for creating markdown tables to embed in GitHub comments.
+* A particularly useful feature this site offers is importing existing tables from GitHub (or other Markdown sources).
+  * Copy the text in the table and then click "File -> Paste table data".
+  * This often doesn't work for reading in formatting (e.g. bold text, LaTeX, etc) but does consistently get the table structure and content right.
+  * This is very useful for making edits (e.g. adding rows/columns) that are annoying to do by hand.
+
 ### Useful resources
 
 * Intro to git: [here](https://philchodrow.github.io/cos_2017/1_terminal_and_git/Introduction%20to%20git.pdf)
