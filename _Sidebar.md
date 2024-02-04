@@ -6,31 +6,38 @@ Job description
 * [[Analyst, not a coder]]
 * [[Common challenges]]
 
-Guides
-
-* [[IT platform guide]]
-* [[Jargon]]
-* [[Github guide]]
-* [[git hooks guide]]
-* [[Code style guide]]
-* [[Writing style guide]]
-* [[Memo writing guide]]
-* [[Replication kit guide]]
-* [[Paper production guide]]
+Advice for doing research guides
 * [[ChatGPT guide]]
 * [[Exhibit guide]]
-* [[AEA Submission guide]]
-* [[Backgrounders guide]]
-* [[Computing cluster guides]]
-* [[JPMCI guide]]
-* [[Bootstrap]]
-* [[Redlines from Overleaf guide]]
-* [Offboarding](https://docs.google.com/document/d/15JiTbWWeQ5aZf_UVlxX9sgRh4Qm5Fcyh3m3kmAVgxow/edit)
+* [[Memo writing guide]]
+
+Code and computation guides
+* [[Code style guide]]
+* [[IT platform guide]]
+* [[Simulation techniques]]
 * [[Logging: Best Practices]]
 * [[Consumption model guide]]
+* [[Bootstrap]]
+* [[Computing cluster guides]]
+* [[JPMCI guide]]
 
-Resources
-
-* [[Simulation techniques]]
-* [[Overlaying plots]]
+Github and git guides
+* [[Github guide]]
+* [[git hooks guide]]
 * [[Shortcuts for git (and other) commands]]
+* [[Overlaying plots]]
+
+Producing papers guides 
+* [[Writing style guide]]
+* [[Replication kit guide]]
+* [[Paper production guide]]
+* [[AEA Submission guide]]
+* [[Redlines from Overleaf guide]]
+
+Misc guides
+* [[Backgrounders guide]]
+* [[Jargon]]
+* [Offboarding](https://docs.google.com/document/d/15JiTbWWeQ5aZf_UVlxX9sgRh4Qm5Fcyh3m3kmAVgxow/edit)
+
+
+
