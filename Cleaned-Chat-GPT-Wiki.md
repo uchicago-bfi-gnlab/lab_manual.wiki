@@ -2,13 +2,15 @@
 ### Debugging
 *  Debugging code. 
    * Simply copy and paste the code into the textbox and write after it: "debug this."
-*  GPT is also good at interpreting errors. This may be especially useful for coding inside Chase, since we can't (yet) copy out large chunks of code into GPT, but we can hand type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
+* Interpreting errors, specifically for coding inside Chase.
+   * Since we can't (yet) copy out large chunks of code into GPT, we can hand type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
 ### GGplot 
-* GPT is best at drafting plots and telling you how to do specific things you otherwise would not know how to. 
-* You can prompt the first by a) describing the data b) describing the plot. It is important here to take the extra time to be precise
-   * Sidenote: I (JL) have found that it works well to ask questions as if you were asking another human being on e.g. StackOverflow
-* You can prompt the latter by for example asking "how do I place and arrow inside of a ggplot bar plot." 
-* Alterantivly, you can paste code in and write "add an arrow to this plot"
+* Drafting plots
+   * Do this by a) describing the data b) describing the plot. It is important here to take the extra time to be precise.
+      * Sidenote: I (JL) have found that it works well to ask questions as if you were asking another human being on e.g. StackOverflow
+* Explaining how to add features you are unfamiliar with
+   * For example, you can ask "how do I place and arrow inside of a ggplot bar plot?" 
+   * Alternatively, you can paste code in and write "add an arrow to this plot."
 ### Optimizing code for speed (only ok) 
 * GPT is only ok at this
 * Paste code and prompt gpt to "make this run faster" 
