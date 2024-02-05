@@ -34,11 +34,11 @@
   * This is relevant for a referee report or understanding something we are doing. For example, [here](https://chat.openai.com/c/5e50d57d-eec9-4b98-99e7-9748b8734055) is a prompt about understanding the difference between a notch and a kink in bunching estimators. Be careful here because it might hallucinate, but in this case it does a very nice job.
 * For all other and more complicated questions, you will have more success searching on Google and looking for StackOverflow results.
 ### Cross-Referencing Studies
-* Advice for Success
-  * 1) Break the work into small steps 
-    * ChatGPT can do a very good job at matching things
+1) Break the work into small steps 
+  * ChatGPT can do a very good job at matching things
 you might do well.
-  * 2) Save things in files often and never work with pdfs (txt and csv seem to do fine).
+2) 
+  * Save things in files often and never work with pdfs (txt and csv seem to do fine).
 Here, for example, I take the works cited and ask to get a txt back with one line per entry:
 ```
     Aaronson D, Mazumder B, Schechter S. 2010. What is behind the rise in long-term unemployment? Econ. Perspect. 34(2):28–51
@@ -51,15 +51,15 @@ Here, for example, I take the works cited and ask to get a txt back with one lin
     Baily MN. 1978. Some aspects of optimal unemployment insurance. J. Public Econ. 10:379–402
     This is a list of citations. Can you create a file "svwreferences.txt" file where each line has one entry from this works cited
 ```
-  * 3) Use Chunks
-    * By trial and error, 19 is usually the best chunk size.
+3) Use Chunks
+  * By trial and error, 19 is usually the best chunk size.
 If you do more, GPT will often screw something up as below:
 ```
     Error analyzing
     It seems that the text for the eighth chunk of citations was not completed, leading to a syntax error. Could you please provide the 
     complete list for chunk 8, including all 23 citations? This will enable me to compile them correctly into the text file.
 ```
-  * 4) Always provide example output when you have complex output. As below:
+  * 4. Always provide example output when you have complex output. As below:
 ```
     Ok, just a problem with the last names...you have done the first initial of the last author. Names go last then first. For example, with 
 
