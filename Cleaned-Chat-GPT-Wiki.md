@@ -1,8 +1,8 @@
 ## Works well
 ### Debugging
-*  Debugging code. 
-   * Simply copy and paste the code into the textbox and write after it: "debug this."
-* Interpreting errors, specifically for coding inside Chase.
+*  Debugging code
+   * Simply copy and paste the code into the textbox and write after it: "debug this"
+* Interpreting errors, specifically for coding inside Chase
    * Since we can't (yet) copy out large chunks of code into GPT, we can hand type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
 ### GGplot 
 * Drafting plots
@@ -10,7 +10,7 @@
       * Sidenote: I (JL) have found that it works well to ask questions as if you were asking another human being on e.g. StackOverflow
 * Explaining how to add features you are unfamiliar with
    * For example, you can ask "how do I place and arrow inside of a ggplot bar plot?" 
-   * Alternatively, you can paste code in and write "add an arrow to this plot."
+   * Alternatively, you can paste code in and write "add an arrow to this plot"
 ### Optimizing code for speed (only ok) 
 * Paste in code and prompt GPT to "make this run faster" 
    * Fun fact from JL: A friend once did this with some code that was running too slowly in a programming competition and ChatGPT correctly identified and improved the slow part, after which the code was accepted
@@ -20,17 +20,22 @@
   * Prompt: "how do I do xxx in git?" or "what does xxx mean in git?" or "how do I fix xxx error in git?" 
     * Example [here](https://chat.openai.com/c/f9a8fad6-2419-4c27-bf9e-0bb489450e13) for error
 ### LaTeX tables 
-* If you draw a table on paper, GPT will turn it into a passable latex table
-* GPT is bad at the final polishing step 
+* Translating tables on paper to a passable LaTeX table
+  * Performs poorly at the final polishing step 
 ### Brainstorming
-* ChatGPT is much better than I would have expected at proposing explanations for economic phenomena.  [Example here](https://chat.openai.com/c/75be9ebe-25bb-42ae-bda1-49888f283007)
+* Proposing explanations for economic phenomena
+  * GPT performs better than expected:[example here](https://chat.openai.com/c/75be9ebe-25bb-42ae-bda1-49888f283007)
 ### Answering basic questions
-* I initially would have expected that I'd continue to use Google for quick questions but that I'd use ChatGPT for longer, more involved questions Google is ill-suited to parsing.
-* In fact, the reverse has been true for me: ChatGPT is very good at answering basic questions about programming or the world (e.g. I've asked lots of simple questions about basic `data.table` questions and have gotten answers much faster than I would have on Google), while for more complicated questions I've generally had more success searching on Google and looking for StackOverflow results.
-* [Example here](https://chat.openai.com/c/29a4778d-b77e-4c5a-a0b1-79884d348a57): this was a much more useful/organized response than Google gave
-* Example: like how to translate log changes into percent changes ([here](https://chat.openai.com/c/862b1b3f-d94a-4754-a77f-50b07dd04882)). This is something you can figure out buried in various pages when googling, but the Chat GPT answer is very clear and gives the "cookbook" directions.
-* It does a reasonable job at some economics questions that might be relevant for a referee report or understanding something we are doing. For example [here](https://chat.openai.com/c/5e50d57d-eec9-4b98-99e7-9748b8734055) is a prompt about understanding the difference between a notch and a kink in bunching estimators. Be careful here because it might hallucinate, but in this case it does a very nice job.
+* Programming questions
+  * For example, `data.table` questions or how to translate log changes into percent changes ([here](https://chat.openai.com/c/862b1b3f-d94a-4754-a77f-50b07dd04882))
+* Functional questions
+  * [Example here about understanding dentistry](https://chat.openai.com/c/29a4778d-b77e-4c5a-a0b1-79884d348a57): this was a much more useful/organized response than Google gave
+* Economics questions 
+  * This is relevant for a referee report or understanding something we are doing. For example, [here](https://chat.openai.com/c/5e50d57d-eec9-4b98-99e7-9748b8734055) is a prompt about understanding the difference between a notch and a kink in bunching estimators. Be careful here because it might hallucinate, but in this case it does a very nice job.
+* For all else and more complicated questions, you will have more success searching on Google and looking for StackOverflow results.
+
 ### Cross-Referencing Studies
+
 * If you break things into small steps ChatGPT can do a very good job matching things
 you might do well.
 * Save things in files often and never work with pdfs (txt and csv seem to do fine).
