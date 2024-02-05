@@ -12,11 +12,11 @@
    * For example, you can ask "how do I place and arrow inside of a ggplot bar plot?" 
    * Alternatively, you can paste code in and write "add an arrow to this plot"
 ### Optimizing code for speed (only ok) 
-* Paste in code and prompt GPT to "make this run faster" 
+* Pasting in code and prompting GPT to "make this run faster" 
    * Fun fact from JL: A friend once did this with some code that was running too slowly in a programming competition and ChatGPT correctly identified and improved the slow part, after which the code was accepted
 * Strong at `DataTable` optimization, which will increase speed a lot for slow code
 ### Issues with Git
-* Explain and understand GitHub messaging
+* Explaining and understanding GitHub messaging
   * Prompt: "how do I do xxx in git?" or "what does xxx mean in git?" or "how do I fix xxx error in git?" 
     * Example [here](https://chat.openai.com/c/f9a8fad6-2419-4c27-bf9e-0bb489450e13) for error
 ### LaTeX tables 
@@ -32,14 +32,14 @@
   * [Example here about understanding dentistry](https://chat.openai.com/c/29a4778d-b77e-4c5a-a0b1-79884d348a57): this was a much more useful/organized response than Google gave
 * Economics questions 
   * This is relevant for a referee report or understanding something we are doing. For example, [here](https://chat.openai.com/c/5e50d57d-eec9-4b98-99e7-9748b8734055) is a prompt about understanding the difference between a notch and a kink in bunching estimators. Be careful here because it might hallucinate, but in this case it does a very nice job.
-* For all else and more complicated questions, you will have more success searching on Google and looking for StackOverflow results.
-
+* For all other and more complicated questions, you will have more success searching on Google and looking for StackOverflow results.
 ### Cross-Referencing Studies
-
-* If you break things into small steps ChatGPT can do a very good job matching things
+* Advice for Success
+  * 1) Break the work into small steps 
+    * ChatGPT can do a very good job at matching things
 you might do well.
-* Save things in files often and never work with pdfs (txt and csv seem to do fine).
-Here for example, I take the works cited and ask to get a txt back with one line per entry:
+  * 2) Save things in files often and never work with pdfs (txt and csv seem to do fine).
+Here, for example, I take the works cited and ask to get a txt back with one line per entry:
 ```
     Aaronson D, Mazumder B, Schechter S. 2010. What is behind the rise in long-term unemployment? Econ. Perspect. 34(2):28–51
     Altmann S, Falk A, Ja ̈ger S, Zimmermann F. 2015. Learning about job search: a field experiment with job seekers in Germany. Discuss. Pap. 
@@ -51,14 +51,15 @@ Here for example, I take the works cited and ask to get a txt back with one line
     Baily MN. 1978. Some aspects of optimal unemployment insurance. J. Public Econ. 10:379–402
     This is a list of citations. Can you create a file "svwreferences.txt" file where each line has one entry from this works cited
 ```
-* Use Chunks--by trial and error, I've found that 19 is usually the best chunk size.
+  * 3) Use Chunks
+    * By trial and error, 19 is usually the best chunk size.
 If you do more, GPT will often screw something up as below:
 ```
     Error analyzing
     It seems that the text for the eighth chunk of citations was not completed, leading to a syntax error. Could you please provide the 
     complete list for chunk 8, including all 23 citations? This will enable me to compile them correctly into the text file.
 ```
-* Always provide example output when you have complex output. As below:
+  * 4) Always provide example output when you have complex output. As below:
 ```
     Ok, just a problem with the last names...you have done the first initial of the last author. Names go last then first. For example, with 
 
@@ -66,7 +67,7 @@ If you do more, GPT will often screw something up as below:
 
     you should get Aaronson as first author last name. Please do the same thing again with this change
 ```
-* I think that once you break into chunks, you can use those chunks all at once later: image below
+* After all these steps, you can use those chunks all at once later: image below
 
 <img width="769" alt="Photo of multiple files in GPT" src="https://github.com/ganong-noel/lab_manual/assets/122332902/1dc08057-6035-4fa0-8f76-5c8accca04d3">
 
