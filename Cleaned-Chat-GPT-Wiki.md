@@ -34,6 +34,7 @@
   * This is relevant for a referee report or understanding something we are doing. For example, [here](https://chat.openai.com/c/5e50d57d-eec9-4b98-99e7-9748b8734055) is a prompt about understanding the difference between a notch and a kink in bunching estimators. Be careful here because it might hallucinate, but in this case it does a very nice job.
 * For all other and more complicated questions, you will have more success searching on Google and looking for StackOverflow results.
 ### Cross-Referencing Studies
+How to Do:
 1) Break the work into small steps 
    * ChatGPT can do a very good job at matching things
 you might do well.
