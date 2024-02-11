@@ -8,7 +8,6 @@ Job description
 
 Advice for doing research guides
 * [[ChatGPT guide]]
-* [[Exhibit guide]]
 * [[Memo writing guide]]
 
 Code and computation guides
@@ -25,6 +24,9 @@ Github and git guides
 * [[Github guide]]
 * [[git hooks guide]]
 * [[Shortcuts for git (and other) commands]]
+
+Exhibits
+* [[Exhibit guide]]
 * [[Overlaying plots]]
 
 Producing papers guides 
