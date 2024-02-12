@@ -3,7 +3,7 @@
 * Describe the purpose of the replication code, and what analyses are/are not included in the replication kit.
   * Specify proprietary data used in the paper and give instructions on how to get access to it. For example, providing contact information of the owner of the data.
 * Give clear instructions on how to run the scripts. 
-  * Have one master script that runs all the programs in order
+  * Have one driver script that runs all the programs in order
   * Clarify necessary dependencies and packages in a prelim script
 * A detailed description of input, scripts, and output. 
   * Input: the content and source of data
@@ -15,7 +15,7 @@ Results should reproduce from the simplest building blocks and build up to the f
 
 * Include public data/raw files as much as possible
 * No “magic numbers” (un-referenced, hard-coded numbers).
-* No absolute file paths!
+* No absolute file paths
 
 ## Documented
       
