@@ -2,13 +2,13 @@ In builds, logging is a very important part of keeping track of what happens in 
 
 - Always name your log file something different on each run.
   - This will help you distinguish between log files from different runs of the build.
-  - Easiest way to do this is to include the date on the log file. For example: “rdfo_logfile_20240129”. 
+  - Easiest way to do this is to write code that automatically appends the date to the name of the log file. For example: “rdfo_logfile_20240129”. 
 - Include dates and timestamps in log files. 
   - This is one of the most important todos while making a log file so you can traceback to what exactly you ran on a particular day and even a particular time.
   - Include timestamps for all messages.
   - Always store your date as YYYYMMDD, which helps with sorting.
 - Include a message that tells you what kind of sample you are running. 
-  - For example, if you have created an output using a 1% build, the log file from this run should let you know you ran a 1% sample on day 29 January 2024 at 10am.
+  - For example, if you have created an output using a 1% build, the log file from this run should let you know you ran a 1% sample on 29 January 2024 at 10am.
 - Avoid ambiguous messages that only you can understand. Often better to write in full sentences, avoiding short forms/acronyms unless they are very common.
   - Include critical information that can easily be understood by other members of your team by themselves and without your intervention. You should even add context if needed.
 - Include statements when a table has been written. 
