@@ -35,6 +35,7 @@ Producing papers guides
 * [[Paper production guide]]
 * [[AEA Submission guide]]
 * [[Redlines from Overleaf guide]]
+* [[Citation guide]]
 
 Misc guides
 * [[Backgrounders guide]]
