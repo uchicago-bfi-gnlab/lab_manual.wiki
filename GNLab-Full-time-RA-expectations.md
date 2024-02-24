@@ -3,7 +3,7 @@ Expectations are described [here](https://docs.google.com/document/d/1mFBbESvc_1
 # Leave Mechanics
 If you would like to take a vacation day or there is a day when you would like to work remotely:
 * Please email both of us at least four weeks in advance to ask for permission.
-* Create an event in our team calendar gnlab noting that you are OOO.
+* Create an event in our team calendar gnlab noting that you are OOO or that you are remote.
 * Update the google sheet tracking your leave
 * Mark your UChicago timesheet accordingly in Workday
 
