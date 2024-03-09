@@ -66,7 +66,38 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
     * Whether the table note spans is text-aligned or table-aligned
     * Space between columns (unless necessary to reduce the width of a particularly large table)
     * Font size (unless necessary to reduce the width of a particularly large table)
-
+* Below is sample code that produces a simple table consistent without our guidelines:
+```
+\begin{table}[htbp]
+\caption{Reasons for Unpaid Temporary Leave}
+\label{tab: reason codes}
+\centering
+\setlength{\tabcolsep}{3pt}
+\small
+\begin{tabular}{llcc}
+\toprule \toprule
+Broad category & Reason                    & Share of spells & Share of spell-weeks \\
+\midrule
+Worker-driven  & Family and parental leave & 0.181           & 0.145                \\
+Worker-driven  & Medical leave             & 0.155           & 0.120                \\
+Worker-driven  & Education leave           & 0.131           & 0.155                \\
+Worker-driven  & Total                     & 0.467           & 0.420                \\
+\midrule
+Firm-driven    & Work is slow              & 0.211           & 0.225                \\
+Firm-driven    & Seasonal employment       & 0.125           & 0.145                \\
+Firm-driven    & Contract on hold          & 0.050           & 0.065                \\
+Firm-driven    & Total                     & 0.386           & 0.435                \\
+\midrule
+Other          & Miscellaneous             & 0.147.          & 0.145                \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{\textwidth}
+\vspace{0.2cm}
+\footnotesize
+Notes: This table shows the six most common reason codes for temporary unpaid leave within employment relationships in the PayrollCompany data. Within ``Miscellaneous'', COVID-related inactivity accounts for 8\% of spells and another 326 codes account for the remaining inactivity spells.
+\end{minipage}
+\end{table}
+```
 
 ## Embed plots in a Lyx document
 * Plot sizing
