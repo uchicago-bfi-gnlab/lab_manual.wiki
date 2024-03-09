@@ -57,10 +57,10 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
     * Use `\midrule` (and, for shorter lines, `\cmidrule`) inside tables.
     * Do *not* use `\hline` or `\cline` for formatting tex tables. You can tell when tables are erroneously using \hline and \cline because these lines are not as bold as those set corerectly with `booktabs`.
 * Tables should never extend into the margins of a paper. Strategies to reduce the width of tables include:
-    * Reducing space between columns by modifying \setlength{\tabcolsep}{3pt}.
-    * By default, we set the font size of the table content to \small. However, you may reduce this to \footnotesize.
+    * Reducing space between columns by modifying `\setlength{\tabcolsep}{3pt}`.
+    * By default, we set the font size of the table content to `\small`. However, you may reduce this to `\footnotesize`.
 * Tables are permitted to be narrower than the width of a line of text. While you may increase the width of a table, the rule of thumb is that the font size of text within a table may never exceed the font size outside of a table.
-* Tables should have vertical space before the table note. We default to \vspace{0.2cm}.
+* Tables should have vertical space before the table note. We default to `\vspace{0.2cm}`.
 * When reviewing all the tables in a paper, ensure that they are consistent when it comes to:
     * Space between the table and the table note
     * Whether the table note spans is text-aligned or table-aligned
