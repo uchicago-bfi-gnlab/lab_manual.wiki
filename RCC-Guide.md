@@ -3,7 +3,7 @@ Computing units on the RCC expire each year on September 30th. To receive comput
 
 There are two possible applications for allocation: Research I and Research II. The important difference is that Research II allows for a higher number of computing units allocated (up to 1M). But we have, so far, always applied for Research I, as the allocated 50,000 units have been enough in the previous cycles.
 
-An example application is in this repo [here](https://github.com/ganong-noel/lab_manual/blob/master/examples/RCC%20Research%20I%20Allocation%20Request%20%E2%80%93%20Fall%20%202021.docx). In the past years, we have only adjusted the percentage of units used, the research goals and plans, and the justification for the request. Once that is done, the application can be submitted [here](https://rcc.uchicago.edu/accounts-allocations/research-i-allocation-request).
+Example applications are [here](https://github.com/ganong-noel/lab_manual/blob/master/examples/RCC%20Research%20I%20Allocation%20Request%20%E2%80%93%20Fall%20%202021.docx) and [here](https://github.com/ganong-noel/lab_manual/blob/master/examples/RCC%20Research%20I%20Allocation%20Request%20%E2%80%93%20Fall%20%202023.docx). In the past years, we have only adjusted the percentage of units used, the research goals and plans, and the justification for the request. Once that is done, the application can be submitted [here](https://rcc.uchicago.edu/accounts-allocations/research-i-allocation-request).
 
 
 ### Getting started
