@@ -144,7 +144,8 @@ Assignee should:
 
 ## Directory structure
 * We try to follow the directory structure used by `gslab`. They published a template [here](https://github.com/gslab-econ/template).
-  * One potentially confusing thing is that in the strategic [repo](https://github.com/ganong-noel/strategic), the directory which should be named `analysis/release/` was accidentally named `analysis/build`. It is too costly to change the name at this time so for now we are stuck with the wrong name.
+* When you create a new issue branch, create a folder with the same name as the branch, i.e. `issue_XXX_brief_description/` with `input`, `source`, and `release` subfolders. All new inputs, scripts, and output should be housed in these subfolders. If/when it's time to merge to master, migrate everything essential to producing paper output of the ticket to the equivalent `analysis` subfolders and check that paths don't break. 
+  * When you are modifying inputs, scripts and/or outputs that have been previously merged to master, don't migrate anything to the issue folder. This is the only case before PR that you should be doing anything outside of the issue folder. 
 
 ## Other Github notes
 
