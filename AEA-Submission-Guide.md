@@ -1,4 +1,4 @@
-This is a guide for producing final paper materials for submission to AEA journals. The guide was produced by Xian with some minor edits from Pete.
+This is a guide for producing final paper materials for submission to AEA journals. The guide was produced by Xian with some minor edits from Pete. **PG 2024-04-02: This guide needs some small updates. It was written when we worked in Lyx; we now work in Overleaf.**
 
 ## References
 [AEA Style Guide for Accepted Papers](https://www.aeaweb.org/journals/aer/submissions/accepted-articles/styleguide)
