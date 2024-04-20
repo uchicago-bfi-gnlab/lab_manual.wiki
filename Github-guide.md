@@ -50,6 +50,8 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * Any link in a comment or the `/issue_###_brief_description/*` markdown file to other files in the repo should contain a **permalink** to the file at a specific commit (see [here](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files) for details).
 * Any link within an issue to another issue should be hyperlinked using the '#' reference. E.g., #123. Links to issues within the markdown files should also be hyperlinked manually using the same format.
 * Your commits should reference the issue that you are working on in the comments. This is useful because it means that the issue will automatically be updated with links to your commits.
+  * In GitHub, this means that if you are working on ticket 123, your commit message must contain the string `#123`.
+  * In Chase, we use Jira to manage tickets.  This means that your commit message must contain `[PROJECTNAME-123]`, where 123 is replaced by your ticket number and PROJECTNAME is replaced by the name of the Jira project containing your ticket.
 * Editing comments
   * Try to avoid editing prior comments where possible. Instead, you can mark an old comment as “outdated” if needed.
   * If you edit a comment on github there’s no notification generated so you need to manually notify others working on the project with you.
