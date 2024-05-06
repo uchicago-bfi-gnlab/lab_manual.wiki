@@ -20,6 +20,7 @@ q()
 ```
 6. Do not try to run parallelised computations from within RStudio in an interactive session. This will just lead to memory errors and sadness.
 7. Your home directory is `/home/<CNetId>`
+8. For easier file transfers between the RCC and your computer, you can mount the RCC drive as a network drive on your computer.  This allows you to interact with files existing on the RCC exactly as you would files on your own computer.  Instructions [here](https://rcc-uchicago.github.io/user-guide/samba/).
 
 
 ### Working on the RCC
