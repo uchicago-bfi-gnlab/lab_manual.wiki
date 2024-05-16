@@ -20,7 +20,6 @@ Code and computation guides
 * [[Computing cluster guides]]
 * [[RCC guide]]
 * [[JPMCI guide]]
-* [[JPMCI Platform Guide]]
 
 Github and git guides
 * [[Github guide]]
