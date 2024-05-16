@@ -8,6 +8,7 @@ Job description
 
 Advice for doing research guides
 * [[ChatGPT guide]]
+* [[Cleaned Chat GPT Wiki]]
 * [[Memo writing guide]]
 
 Code and computation guides
@@ -40,6 +41,7 @@ Producing papers guides
 * [[AEA Submission guide]]
 * [[Redlines from Overleaf guide]]
 * [[Citation guide]]
+* [[Dealing with Lyz Zotero]]
 
 Misc guides
 * [[Backgrounders guide]]
