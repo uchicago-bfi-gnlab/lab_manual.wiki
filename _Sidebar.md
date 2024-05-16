@@ -7,7 +7,6 @@ Job description
 * [[Common challenges]]
 
 Advice for doing research guides
-* [[ChatGPT guide]]
 * [[Cleaned Chat GPT Wiki]]
 * [[Memo writing guide]]
 
@@ -20,8 +19,6 @@ Code and computation guides
 * [[Bootstrap]]
 * [[Computing cluster guides]]
 * [[RCC guide]]
-* [[Booth grid guide]]
-* [[Odyssey guide]]
 * [[JPMCI guide]]
 * [[JPMCI Platform Guide]]
 
