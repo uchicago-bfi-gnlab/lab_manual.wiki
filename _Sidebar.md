@@ -7,7 +7,7 @@ Job description
 * [[Common challenges]]
 
 Advice for doing research guides
-* [[Cleaned Chat GPT Wiki]]
+* [[ChatGPT guide]]
 * [[Memo writing guide]]
 
 Code and computation guides
