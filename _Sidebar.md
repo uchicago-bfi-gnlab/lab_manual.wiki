@@ -1,5 +1,12 @@
 [Home](Home)
 
+Starting at gnlab
+
+* [Goals, Job Description, Rhythms, and Professional Dev't](https://docs.google.com/document/d/1mFBbESvc_1klBKwV8e0OuWycoDS60_mGGVzd1Z8nLLY/edit)
+* [Pre-start reading list](https://docs.google.com/document/d/1QybPK6wCTHHAM3l1qVt9RVhULFXCYAaqiAffWEJLhcY/edit)
+* [IT setup guide](https://docs.google.com/document/d/14BW2HJwsC2LyEPcey9EOA9-3A7ynhXif_piSNqmbyFA/edit)
+* [Orientation (June 2023)](https://docs.google.com/document/d/1e0OQiJtsHS1ucpwZLBRLSv3qz-qdJ2FpFn86Jb_bZSQ/edit)
+
 Job description
 
 * [[GNLab Full time RA expectations]]
