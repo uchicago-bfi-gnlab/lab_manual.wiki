@@ -18,7 +18,11 @@ Code and computation guides
 * [[Consumption model guide]]
 * [[Bootstrap]]
 * [[Computing cluster guides]]
+* [[RCC guide]]
+* [[Booth grid guide]]
+* [[Odyssey guide]]
 * [[JPMCI guide]]
+* [[JPMCI Platform Guide]]
 
 Github and git guides
 * [[Github guide]]
