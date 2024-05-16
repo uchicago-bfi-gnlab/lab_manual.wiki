@@ -1,4 +1,11 @@
-## Intro
+# Contents
+This JPMCI guide contains two sections: 
+1. An introduction to working in JPMCI
+2. JPMCI best practices and detailed FAQ
+
+# Intro to JPMCI
+
+## Summary
 This short guide is meant to give incoming Chase RAs tips for managing all of the different platforms you’ll be using inside and outside the firewall. The goal is to help you understand the best places to share output of different types, especially when working with non-gnlab researchers (either coauthors or JPMCI team members). The guide will first walk through the different platforms we use, and then give some general advice on how to keep you on top of all of them.
 ## Platforms
 ### Jira
@@ -62,3 +69,6 @@ Just as there are a lot of platforms to choose from when sharing information wit
 * Remember that messages from certain platforms delete over time and should be recorded elsewhere when relevant
    * Both Slack messages and Chase emails are deleted after a few months, so any requests you have from these channels should be documented elsewhere when necessary.
 
+# JPMCI best practices and FAQ
+
+https://docs.google.com/document/d/1flyDs7hAKwAvIbi5jWACYSSiw6e5C_9vQgMg-AA8jOA/edit
