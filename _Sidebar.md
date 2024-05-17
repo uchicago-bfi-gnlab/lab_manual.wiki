@@ -13,11 +13,11 @@ Job description
 * [[Analyst, not a coder]]
 * [[Common challenges]]
 
-Advice for doing research guides
+Advice for doing research
 * [[ChatGPT guide]]
 * [[Memo writing guide]]
 
-Code and computation guides
+Code and computation
 * [[Code style guide]]
 * [[JPMCI guide]]
 * [[RCC guide]]
@@ -27,7 +27,7 @@ Code and computation guides
 * [[Simulation techniques]]
 * [[Bootstrap]]
 
-Github and git guides
+Github and git
 * [[Github guide]]
 * [[git hooks guide]]
 * [[Shortcuts for git (and other) commands]]
@@ -36,7 +36,7 @@ Exhibits
 * [[Exhibit guide]]
 * [[Overlaying plots]]
 
-Producing papers guides 
+Producing papers
 * [[Writing style guide]]
 * [[Replication kit guide]]
 * [[Paper production guide]]
@@ -49,7 +49,7 @@ Professional development and career rhythms
 * [[Offboarding]]
 
 
-Miscellaneous guides
+Miscellaneous
 * [[Backgrounders guide]]
 * [[Jargon]]
 
