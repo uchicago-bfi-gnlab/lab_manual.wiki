@@ -6,12 +6,12 @@ This JPMCI guide contains two sections:
 # Intro to JPMCI
 
 ## Summary
-This short guide is meant to give incoming Chase RAs tips for managing all of the different platforms you’ll be using inside and outside the firewall. The goal is to help you understand the best places to share output of different types, especially when working with non-gnlab researchers (either coauthors or JPMCI team members). The guide will first walk through the different platforms we use, and then give some general advice on how to keep you on top of all of them.
+This short guide is meant to give incoming Chase RPs tips for managing all of the different platforms you’ll be using inside and outside the firewall. The goal is to help you understand the best places to share output of different types, especially when working with non-gnlab researchers (either coauthors or JPMCI team members). The guide will first walk through the different platforms we use, and then give some general advice on how to keep you on top of all of them.
 ## Platforms
 ### Jira
 Outside of Chase, we use Github to manage our code bases and to assign and track tasks. Inside Chase, these functionalities are split between two platforms: Jira and Bitbucket. Jira is used for project management - creating issue tickets, posting output, managing the project board, etc. We use tickets in Jira just as we would in Github and link to code in Bitbucket by tagging our git commits with Jira ticket numbers.
 
-In terms of communication, Jira is best for posting updates on the tasks you are working on and any accompanying output. When you do this, make sure to tag the PIs/RAs/Insitute team members who you want to see it, so that they get an email notification.
+In terms of communication, Jira is best for posting updates on the tasks you are working on and any accompanying output. When you do this, make sure to tag the PIs/RPs/Insitute team members who you want to see it, so that they get an email notification.
 	
 ### Bitbucket
 Bitbucket is equivalent to the repo management side of Github. You can use Bitbucket for tracking changes you’ve made to your code and for reviewing pull requests. Very little communication happens here outside of code review. Again, you can link your code in Bitbucket to the relevant Jira ticket by tagging your commits with the Jira ticket number.
@@ -27,7 +27,7 @@ Among these, the most important group for you to keep your eye on is the Spark S
 ### Slack
 Continue using Slack for quick communication within gnlab, especially if asking a PI to review something time-sensitive. Since you have to be logged into LVDI to get Symphony notifications, it is typically better to message gnlab team members outside of LVDI in Slack, as we’re more likely to see them quickly. 
 
-It is also common for you to get small requests from PIs or other RAs in Slack. Make sure to document these requests in the appropriate place (often a Jira ticket) since we lose Slack messages after a certain period of time.
+It is also common for you to get small requests from PIs or other RPs in Slack. Make sure to document these requests in the appropriate place (often a Jira ticket) since we lose Slack messages after a certain period of time.
 
 ### Chase email
 You’ll use your Chase email mainly for 1) keeping on top of Institute meetings and events, 2) troubleshooting with the DATs team, and 3) communicating with Fiona and Chris Wheat. It’s possible that if you’re working on an Institute project, your specific team may use email to communicate more than Symphony or Jira, but at least for projects spearheaded by Peter and Pascal, we tend not to use email very often.
@@ -44,7 +44,7 @@ I hardly ever use Skype, but some people still use this for DMs (Sarah Kuehl, so
 
 ### Managing outgoing
 	
-To recap, below is a (non-exhaustive) list of the best places for communication of different types when you’re working in Chase. If you’re ever unsure, just ask Peter, Pascal, or one of the gnlab RAs working inside Chase and they’ll point you in the right direction. 
+To recap, below is a (non-exhaustive) list of the best places for communication of different types when you’re working in Chase. If you’re ever unsure, just ask Peter, Pascal, or one of the gnlab RPs working inside Chase and they’ll point you in the right direction. 
 
 
 
@@ -60,7 +60,7 @@ To recap, below is a (non-exhaustive) list of the best places for communication 
 
 ### Managing incoming
 	
-Just as there are a lot of platforms to choose from when sharing information with others, there are also a lot of platforms you’ll be getting requests from. Having a system for keeping track of these is important so that nothing gets lost in the mix. Here are a few tips for things that have worked well for me (future RAs please update if you have additional ideas!).
+Just as there are a lot of platforms to choose from when sharing information with others, there are also a lot of platforms you’ll be getting requests from. Having a system for keeping track of these is important so that nothing gets lost in the mix. Here are a few tips for things that have worked well for me (future RPs please update if you have additional ideas!).
 * Keep a master list of all tasks that have been assigned to you
    * This includes major tasks like Jira tickets and backgrounders, as well as minor tasks like sending emails.
    * On this list, keep both a short (one line) description of the task, and what platform it came from (eg. Slack, Jira, stand up, etc.)
