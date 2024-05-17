@@ -1,4 +1,4 @@
-Expectations are described [here](https://docs.google.com/document/d/1mFBbESvc_1klBKwV8e0OuWycoDS60_mGGVzd1Z8nLLY/edit#)
+Expectations are described [here](https://github.com/ganong-noel/lab_manual/wiki/Goals%2C-Job-Description%2C-Rhythms%2C-and-Professional-Dev%27t)
 
 # Leave Mechanics
 If you would like to take a vacation day or there is a day when you would like to work remotely:
