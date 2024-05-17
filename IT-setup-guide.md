@@ -43,7 +43,7 @@
 ## Material you might need to set up in the future
 12. Python
     * Version 3.12.3 is currently used as of April 2024
-        * Note: Other RAs and PIs might have lower versions but they should upgrade 
+        * Note: Other RPs and PIs might have lower versions but they should upgrade 
     * Install the anaconda distribution (https://www.anaconda.com/download/) 
     * For the built-in Spyder IDE, refer to  (https://github.com/spyder-ide/spyder) 
     * Jupyter (https://jupyter.org/install) 
