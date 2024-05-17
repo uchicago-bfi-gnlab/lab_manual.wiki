@@ -1,4 +1,4 @@
-Becoming an RA is a new and different challenge from what you have done before.
+Becoming an RP is a new and different challenge from what you have done before.
 
 Here are a few common aspects of what is challenging:
 1. When you are assigned a task in a class, the professor (hopefully) has a clear idea of what the answer is. In research, by definition we don't know the answer. Often we don't even know what the right question is! We hope you will ask clarifying questions about the task and propose an alternative question if you think we have assigned the wrong task to achieve the objective.
