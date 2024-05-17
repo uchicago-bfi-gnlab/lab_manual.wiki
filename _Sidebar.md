@@ -19,14 +19,13 @@ Advice for doing research guides
 
 Code and computation guides
 * [[Code style guide]]
+* [[JPMCI guide]]
+* [[RCC guide]]
 * [[IT platform guide]]
-* [[Simulation techniques]]
 * [[Logging: Best Practices]]
 * [[Consumption model guide]]
+* [[Simulation techniques]]
 * [[Bootstrap]]
-* [[Computing cluster guides]]
-* [[RCC guide]]
-* [[JPMCI guide]]
 
 Github and git guides
 * [[Github guide]]
@@ -41,9 +40,9 @@ Producing papers guides
 * [[Writing style guide]]
 * [[Replication kit guide]]
 * [[Paper production guide]]
+* [[Citation guide]]
 * [[AEA Submission guide]]
 * [[Redlines from Overleaf guide]]
-* [[Citation guide]]
 
 Professional development and career rhythms 
 * [Professional Development and PhD Application guide](https://docs.google.com/document/d/1ximYTPSJ5bzU-rjnz3yTNYMGovGeM6VM0Ajt0EcIaVY/edit#heading=h.afyjv4f6u03)
