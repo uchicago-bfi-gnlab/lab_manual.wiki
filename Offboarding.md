@@ -26,12 +26,12 @@ Objective
     * PN note from live discussion with PG 5/6/2024: This was a legacy from when we worked on the edge node in MTD. Now we don’t do this. However, we still might want to create a `gnlab_alums` directory if we have uncommitted code or files that we want to preserve.
 
 ## Policies
-* PI unshares RA from repos.
-* PI writes an email asking RA to delete source data.
-* It is acceptable to keep local copies of repos that RA worked on.
-* If an RA wants to share code more broadly (e.g. as part of a job application), they need to ask PI for written permission and say who they are sharing the code with
+* PI unshares RP from repos.
+* PI writes an email asking RP to delete source data.
+* It is acceptable to keep local copies of repos that RP worked on.
+* If an RP wants to share code more broadly (e.g. as part of a job application), they need to ask PI for written permission and say who they are sharing the code with
 
-## Full-time RA Only
+## RPs Only
 * Return keys to Harris storage units
 
 ## PI notes to self
