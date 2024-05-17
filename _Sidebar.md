@@ -9,7 +9,7 @@ Starting at gnlab
 
 Job description
 
-* [[GNLab RP expectations]]
+* [[GnLab RP expectations]]
 * [[Analyst, not a coder]]
 * [[Common challenges]]
 
