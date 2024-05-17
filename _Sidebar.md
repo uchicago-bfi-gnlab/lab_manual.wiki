@@ -45,7 +45,7 @@ Producing papers guides
 * [[Redlines from Overleaf guide]]
 
 Professional development and career rhythms 
-* [Professional Development and PhD Application guide](https://docs.google.com/document/d/1ximYTPSJ5bzU-rjnz3yTNYMGovGeM6VM0Ajt0EcIaVY/edit#heading=h.afyjv4f6u03)
+* [[Professional Development and PhD Application guide]]
 * [[Offboarding]]
 
 
