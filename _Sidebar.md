@@ -46,7 +46,7 @@ Producing papers guides
 
 Professional development and career rhythms 
 * [Professional Development and PhD Application guide](https://docs.google.com/document/d/1ximYTPSJ5bzU-rjnz3yTNYMGovGeM6VM0Ajt0EcIaVY/edit#heading=h.afyjv4f6u03)
-* [Offboarding](https://docs.google.com/document/d/15JiTbWWeQ5aZf_UVlxX9sgRh4Qm5Fcyh3m3kmAVgxow/edit)
+* [[Offboarding]]
 
 
 Miscellaneous guides
