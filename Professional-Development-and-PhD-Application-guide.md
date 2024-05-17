@@ -4,14 +4,14 @@ We are interested in helping your professional growth whether that is a PhD in e
 
 Even if your primary goal is to do a PhD, we will ask you to spend some time thinking about what you will do if you do not enroll in a PhD program.
 
-Both of us worked as full-time RAs before starting our PhDs in economics. Pascal was a resident tutor for five years in Adams House at Harvard mentoring undergraduate students interested in public service and economics. Peter took a year off in graduate to school to work for the City of Boston.
+Both of us worked as RPs before starting our PhDs in economics. Pascal was a resident tutor for five years in Adams House at Harvard mentoring undergraduate students interested in public service and economics. Peter took a year off in graduate to school to work for the City of Boston.
 
 This document has a lot of detail on the PhD Application path simply because it is fairly routinized. We are committed to spending time helping you map out next steps and introduce you to relevant contacts in whatever your chosen area of interest is.
 
 ## Two-Way Feedback
 
 Once a month during the summer and at the end of each academic quarter, we will have a meeting to discuss:
-* RA work.
+* RP work.
     * What work are you most proud of or excited about?
     * Where do you see room for you to improve?
 * Classes. Other decisions/issues related to your PhD application.
@@ -21,7 +21,7 @@ Once a month during the summer and at the end of each academic quarter, we will 
 We will schedule this meeting with you. By 5pm the night before the meeting, please update our shared google doc with any of the following information that is relevant:
 * Grades from any courses you have taken at UChicago or other institutions in previous quarters.
 * A list of courses taken in the current quarter with whatever information you have on grade outcomes (exam grades, problem set grades, etc.)
-* A _brief_ summary of the main areas of RA work you have been involved in over the past quarter (or month, if this is a monthly meeting).
+* A _brief_ summary of the main areas of RP work you have been involved in over the past quarter (or month, if this is a monthly meeting).
 * A list of what you think is going well with your work and where you can improve in your work
 * A list of what you think we as managers are doing well and, more importantly, where we can improve
 * An outline of any other issues you wish to discuss regarding your progress or other questions you have
@@ -39,14 +39,14 @@ The primary way of evaluating (i) is to look at the history of courses the candi
 
 The primary way of evaluating (ii) is through letters of recommendation. The best letters are from well-recognized faculty at top institutions and speak not only to the candidate’s proficiency in research tasks but also to their creativity in developing and executing independent research ideas. The best candidates can supplement these letters with concrete independent research, from an undergraduate thesis or other independent project.
 
-During your time as an RA you can improve how PhD programs will evaluate you on both of these dimensions. It is our job to design the work you do as an RA to ensure that, in addition to getting our own work done, we also put ourselves in a good position to evaluate your research skills in our letters.
+During your time as an RP you can improve how PhD programs will evaluate you on both of these dimensions. It is our job to design the work you do as an RP to ensure that, in addition to getting our own work done, we also put ourselves in a good position to evaluate your research skills in our letters.
 
 The rest is largely up to you. However, we can contribute to the other aspects of your application by advising you on courses, providing feedback on application materials, and giving you guidance on independent research. In addition, our letters allow us to make credible statements about “softer” elements of your application, such as the quality of independent research you have done.
 
 ## Advice for writing a personal statement
 We suggest that your personal statement be:
 * <10% personal narrative. This should be minimal unless there are facts in your personal background that are truly unusual and may change how people think about your file.
-* 10-20% description of your past record & accomplishments including RA work. There's no need here for extensive detail about what you did in your RA work; our letters will flesh that out. A high-level summary is fine.
+* 10-20% description of your past record & accomplishments including RP work. There's no need here for extensive detail about what you did in your RP work; our letters will flesh that out. A high-level summary is fine.
 * 20-30% summary of prior independent research. By far the most important thing to communicate is your ability to think clearly and independently about research. This is the hardest thing to tell from the rest of your application. You want to show that you can articulate a research question, motivate why it's important, and lay out a credible strategy for answering it.
 * >50% outlining your research agenda for grad school and beyond. Include a detailed description of one or more proposed research projects. You will not be committed to actually doing what you propose once you get to grad school. What is important is the thinking and understanding that's revealed in laying out a plan. But if you have made some concrete progress on these projects, that's a bonus, and you should make it clear.
 
@@ -67,8 +67,8 @@ Below is a list of the elements of your application that it will be useful for u
     * Final transcripts from undergraduate and any other courses you have taken.
     * A draft of your personal/research statement and any other essay materials (e.g. writing sample) you will be submitting with your applications.
     * A draft of your CV.
-    * A list of what you see as your most impressive accomplishments in your RA work. Please provide links to specific Github tickets, memos you have written, or numbers of JIRA tickets.
-    * A list of the main things you think you’ve learned / main ways in which you’ve improved in your RA work.
+    * A list of what you see as your most impressive accomplishments in your RP work. Please provide links to specific Github tickets, memos you have written, or numbers of JIRA tickets.
+    * A list of the main things you think you’ve learned / main ways in which you’ve improved in your RP work.
     * After you send us these materials, you should contact us to schedule a meeting so that we can have a final conversation about your application.
 * _Ongoing._ After September 30 please keep us posted in real time on:
     * Any exam or course grades for courses in which you are enrolled in the fall quarter of the year in which you are applying.
@@ -82,8 +82,8 @@ When sending a request for a letter of recommendation, please post to our shared
 * Final transcripts from undergraduate and any other courses you have taken.
 * A draft of your personal statement and any other essay materials (e.g. writing sample) you will be submitting with your applications.
 * A draft of your CV.
-* A list of what you see as your most impressive accomplishments in your RA work. Please provide links to specific Github tickets, memos you have written, or numbers of JIRA tickets.
-* A list of the main things you think you’ve learned / main ways in which you’ve improved in your RA work.
+* A list of what you see as your most impressive accomplishments in your RP work. Please provide links to specific Github tickets, memos you have written, or numbers of JIRA tickets.
+* A list of the main things you think you’ve learned / main ways in which you’ve improved in your RP work.
 
 ## Application Logistics
 PhD applications generate a large volume of emails to those writing reference letters. Peter and Pascal will ask their assistants to submit the reference letters. You should check with them to get the appropriate email address and use this address rather than their regular email on all applications. 
