@@ -1,4 +1,4 @@
-### Resources on consumption-saving models that helped former RAs get up to speed:
+### Resources on consumption-saving models that helped former RPs get up to speed:
 
 1. This [slide deck](https://scholar.harvard.edu/files/nbairoliya/files/lec11.pdf) on a two period model was a very helpful quick primer before reading the longer papers.
 1. This [paper](https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.15.3.23) was the most helpful thing I read for getting a sense of the underlying economics.
@@ -8,7 +8,7 @@
 
 ### Resources on dynamic stochastic optimization:
 
-* [solvingmicrodsops.pdf](https://github.com/ganong-noel/strategic/files/2813113/solvingmicrodsops.pdf). This is Chris Carroll's explanation of the general problem and _his_ solution method (endogenous grid points). I do not think that is what CC do, but this is a general idea. 
+* [solvingmicrodsops.pdf](https://github.com/ganong-noel/strategic/files/2813113/solvingmicrodsops.pdf). This is Chris Carroll's explanation of the general problem and _his_ solution method (endogenous grid points). 
 * [problemSet3_2013.pdf](https://github.com/ganong-noel/strategic/files/2813117/problemSet3_2013.pdf), 
 [PS3_Noel_FINAL.PDF](https://github.com/ganong-noel/strategic/files/2813119/PS3_Noel_FINAL.PDF). See question 2 in this problem set and my writeup. This was from Alp Simsek's macro field course at MIT. I am going to save what I _think_ is the matlab code with the solution, which might be helpful in `strategic_drive/lit/numerical methods/`.
 * Alp (and Laibson, see below) cites Stokey and Lucas. Alp specifically cites Chapter 4. I saved a pdf of that textbook to `strategic_drive/lit/numerical methods/`, and you might also find it at the library. 

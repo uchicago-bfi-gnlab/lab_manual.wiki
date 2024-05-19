@@ -1,7 +1,7 @@
 
 This document describes default settings. We deviate from these defaults in specific cases when a plot is unclear or ugly.
 
-## Capitalization (from gslab)
+## Capitalization (from `gslab`)
 * Titles of tables and figures, are written in “title caps” (e.g., "Main Results" not "Main results").
 * Axis labels, row and column headers in tables, etc. should only have the first word capitalized (e.g., “Log population” not “Log Population”)
 
@@ -10,23 +10,23 @@ This document describes default settings. We deviate from these defaults in spec
     * Default is bottom-right `c(0,1)` inside the plotting area
     * If the legend is within the plot and the plot is animated, set the justification to the top left `c(0, 1)` to avoid the legend moving as more items are added.  An example of this is in the [minimum working example for animation](https://github.com/ganong-noel/lab_code/tree/master/examples/save_animation_example.R) for animation (discussed below)
     * Caveats:
-        * move legend so it doesn't block data. [Instructions](https://stackoverflow.com/questions/10747307/legend-placement-ggplot-relative-to-plotting-region/35193668#35193668).
-        * if there is no place within the plot region that doesn't block data, put the legend below the plot area using `"bottom"`
+        * Move legend so it doesn't block data. [Instructions](https://stackoverflow.com/questions/10747307/legend-placement-ggplot-relative-to-plotting-region/35193668#35193668).
+        * If there is no place within the plot region that doesn't block data, put the legend below the plot area using `"bottom"`
 * File format: plots are PNGs 8 inches wide by 4.5 inches tall
     * We prefer PNG to PDF since git can [diff](https://help.github.com/articles/rendering-and-diffing-images/) on PNGs, but not PDFs.
         * Caveat: sometimes if you switch to a new computer there will be subtle plot differences ([example](https://github.com/ganong-noel/strategic/issues/281#issuecomment-519529238)). When you take over someone else's code, you should first run it without making any changes. Ideally, this will lead to a commit with only these plot changes.
     * Use 300 dpi
 * Colors: use package `RColorBrewer` (nicely visualized at http://colorbrewer2.org)
-    * for two colors or with an idea that we are moving around a single variable, we use `Blues`
-    * for qualitaitve differences, we use `Set2`. if possible, add other info (e.g. `shape` aesthetic) so lines are distinguishable in black-and-white printing.  
+    * For two colors or with an idea that we are moving around a single variable, we use `Blues`
+    * For qualitaitve differences, we use `Set2`. if possible, add other info (e.g. `shape` aesthetic) so lines are distinguishable in black-and-white printing.  
 * Scales: use `scale_y_continuous(labels = scales::percent)` for variables measured in percent and `scale_y_continuous(labels = scales::dollars)` for variables measured in dollars
 * Animations: save intermediate plots in a list and then use `save_animation()` to automatically save the graphs following the naming conventions. See MWE [here](https://github.com/ganong-noel/lab_code/tree/master/examples/save_animation_example.R), which includes tips on getting the legend not to move.
   * The argument `show.legend` can be added to a geom to ensure that it does not appear in the legend. This may be useful for adding text or shading without altering the legend from earlier plots.
   * The argument `drop` can be set to `FALSE` in `scale_colour_manual()` (and similar functions) to include an item on the scale for levels of a factor which are not currently on the plot. This is useful if for example different colors are being revealed at different times. Make sure that the variable being mapped to color (or similar) is explicitly a factor (not, for example, a logical) to get this to work. 
   * Labels can be added to faceted plots using `geom_text()` rather than annotate which will apply the label all facets. The `geom_text()` should take a separate data frame which includes your label, the location you want it and the facet it should appear in. More detail in this [stack exchange post](https://stackoverflow.com/questions/11889625/annotating-text-on-individual-facet-in-ggplot2). 
 * Histograms with two series
-  * use bars side-by-side to emphasize similarity (e.g. Figure 1 in our strategic default paper)
-  * solid vs hollow bars to emphasize difference (e.g. online appendix figure 19 in our UI paper)
+  * Use bars side-by-side to emphasize similarity (e.g. Figure 1 in our strategic default paper)
+  * Solid vs hollow bars to emphasize difference (e.g. online appendix figure 19 in our UI paper)
 * Axis titles: we use `subtitle` to convey the y-axis label, not the vertical `ylab`. Be sure to specify `theme(plot.title.position = "plot")`
   * Note: an exception to this rule is for faceted plots. Here, use the vertical `ylab`
 * For social media
@@ -49,7 +49,7 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
     ```
 
 ## Make tex tables
-* We don't have a fully specified table style guide. Ideally, in the future, an RA will add some sample code on how to make tables in tex.
+* We don't have a fully specified table style guide. Ideally, in the future, an RP will add some sample code on how to make tables in tex.
 * As an interim, feel free to look to Table 1 of the UI replacement rate paper and Table 2 of the racial disparities paper as a guide. The code for the former is [here](https://github.com/ganong-noel/covid_inc_sprt/blob/413ecd8f4805926104439b68909d58e3b2691c9f/analysis/source/plot_ui.R#L1472) 
 * Be sure to not wrap tables in a float. For example, using the `stargazer` package in R, set `float = FALSE`.
 * Tables should have a double horizontal line at the top and a single horizontal line at the bottom. The lines should be set using the package `booktabs` as follows:

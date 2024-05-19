@@ -32,8 +32,7 @@ When possible, we prefer path (2) because this allows you to surface parts of yo
 # Level of polish
 A constant tradeoff in writing code and prose is that having good style is time consuming. How much time to invest in style and polish?
 * For github comments and memos: more time for longer work products, more time where the subject matter is complex. Always proofread memos and material written for appendices of papers.
-* For code: writing sloppy code is called going into ["technical debt"](https://en.wikipedia.org/wiki/Technical_debt). Code that is merged to `main` must follow the [style](https://github.com/ganong-noel/lab_manual/wiki/Code-style-guide) guide (and therefore not be sloppy). Debt has pros and cons. Be thoughtful about whether to go into debt. 
-
+* For code: writing sloppy code is called going into ["technical debt"](https://en.wikipedia.org/wiki/Technical_debt). Code that is merged to `main` must follow the [style](https://github.com/ganong-noel/lab_manual/wiki/Code-style-guide) guide (and therefore not be sloppy). Debt has pros and cons. Be thoughtful about whether to go into debt and communicate when you are going into debt. 
 
 __Tips on Proofreading__
 
@@ -41,13 +40,13 @@ __Tips on Proofreading__
 * Block external noise. Pascal has special headphones for this.
 * Go to a place where no one will bug you. Peter likes to go to the fourth floor of Harris.
 
-
 # Going in depth on hard problems
 At times, we will give you hard problems to work on. The more you work independently and propose creative solutions the better. "Going deep" is obviously useful because it improves the research, but it also has professional development benefits. First, you will learn more by independently solving a problem. Second, if you are applying to grad school, it will be easier for us to write you a strong letter of recommendation which illustrates your brilliance because we will have better and more concrete examples to point to.
 
 -----
 
-# Written output (not discussed at retreat but still live)
+# Written output 
+_We will not discuss this material at the retreat, but use this as a yardstick for your Github comments_
 
 ## Your first comment
 
@@ -62,20 +61,18 @@ An effective ticket comment usually includes
     * if left to my own devices, this is what I would do next
     * here are some other options that I considered
 
+For longer comments, it should be easy to quickly get the main takeaway with a [TLDR](https://www.howtogeek.com/435266/what-does-tldr-mean-and-how-do-you-use-it/]).
+
+The "details" part of a comment should be easy to skim. Use section headers, bolding and underlines. [This guide](https://docs.google.com/document/d/1ossJ1uIa_WfkUmgbpgmeixlK2cgfUSuO/edit) shows how to write skimmable comments. 
+
 ## Subsequent comments
 
-Most of the time, we will ask for additional iterations of output. This is challenging because it bc it adds an additional variable: your answers might change. Here, a good response includes the three items above, together with: 
+We will invariably ask for additional iterations of output. This is challenging because it because it adds an additional variable: your answers might change. A good response includes the four items above, together with: 
 
 5. Does the answer exactly replicate? 
     * Did the numbers change a little bit, but the interpretation is the same? (we call this "numbers changing")
     * Did the numbers change a lot? (we call this "sentences changing" or "substantively changing")
     * If it isn't obvious already, why did the numbers change?
-
-## Architecture of comments
-
-For longer comments, it should be easy to quickly get the main takeaway with a [TLDR](https://www.howtogeek.com/435266/what-does-tldr-mean-and-how-do-you-use-it/]).
-
-The "details" part of a comment should be easy to skim. Use section headers, bolding and underlines. [This guide](https://docs.google.com/document/d/1ossJ1uIa_WfkUmgbpgmeixlK2cgfUSuO/edit) shows how to write skimmable comments. 
 
 ## Troubleshooting bugs
 
@@ -90,24 +87,3 @@ Here are some "rules" we think are helpful for all types of writing: academic pa
 > __Proofreading__: Rule #2: The insights of your paper will first be judged by how you present them. If your paper is written in an unprofessional manner, your empirical work, mathematical proofs, and models will be viewed with initial skepticism.
 
 From [The Ten Most Important Rules of Writing Your Job Market Paper](https://economics.harvard.edu/files/economics/files/tenruleswriting.pdf)
-
-Here are some tips on how to implement rule #4 and rule #2 which we have found helpful. 
-
-__Clarity__
-
-* Sketch your answer at the whiteboard (note: we aren't sure if your new workspace at Booth has a whiteboard... if it doesn't we are glad to work on acquiring one)
-  * Would the ideas be more clear if you re-ordered them?
-  * Are there logical gaps such that additional connecting sentences are needed?
-
-* Identify and communicate to us potential weaknesses in your answer. Examples:
-  * Missing data prevent us from addressing problem x
-  * This is the first time I have implemented methodology y so it's hard for me to check my work
-  * The work assigned doesn't provide a compelling answer to the objective in the ticket because of z
-  * A skeptic would also really want to know about q to find this answer credible
-
-
------
-
-# Deprecated material
-## "Live" summaries
-* Sometimes during a weekly meeting, we will ask you to give an update to the rest of the lab (not just the PI who has been supervising your ticket) of what you are working on and what you have learned. When we do this, we recommend that you practice in advance at least once. Before we give a presentation, we usually practice it five times. When we were starting out in our careers, we practiced even more often than this. 

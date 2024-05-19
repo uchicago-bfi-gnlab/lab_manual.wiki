@@ -1,3 +1,4 @@
+Written by Tim Cejka
 
 ## 1. Goal
 The purpose of this wiki page is to explain 

@@ -3,16 +3,16 @@
 *  Debugging code
    * Simply copy and paste the code into the textbox and write after it: "debug this"
 * Interpreting errors, specifically for coding inside Chase
-   * Since we can't (yet) copy out large chunks of code into GPT, we can hand-type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
-### GGplot 
+   * Since we can't copy out large chunks of code into GPT, we can hand-type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
+
+### `ggplot`
 * Drafting plots
    * Do this by a) describing the data b) describing the plot. It is important here to take the extra time to be precise, such as asking questions as if you were asking another human being on e.g. StackOverflow
 * Explaining how to add features you are unfamiliar with
    * For example, you can ask "how do I place and arrow inside of a ggplot bar plot?" 
    * Alternatively, you can paste code in and write "add an arrow to this plot"
-### Optimizing code for speed (fine) 
-* Pasting in code and prompting GPT to "make this run faster" 
-* Strong at `DataTable` optimization, which will increase speed a lot for slow code
+
+
 ### Issues with Git
 * Explaining and understanding GitHub messaging
   * Prompt: "how do I do xxx in git?" or "what does xxx mean in git?" or "how do I fix xxx error in git?" 
@@ -25,12 +25,16 @@
   * GPT performs better than expected:[example here](https://chat.openai.com/c/75be9ebe-25bb-42ae-bda1-49888f283007)
 ### Answering basic questions
 * Programming questions
-  * For example, `data.table` questions or how to translate log changes into percent changes ([here](https://chat.openai.com/c/862b1b3f-d94a-4754-a77f-50b07dd04882))
+  * How to translate log changes into percent changes ([here](https://chat.openai.com/c/862b1b3f-d94a-4754-a77f-50b07dd04882))
+* Optimizing code for speed (fine) 
+  * Pasting in code and prompting GPT to "make this run faster" 
+  * Strong at `data.table` optimization, which will increase speed a lot for slow code
 * Functional questions
   * Example [here](https://chat.openai.com/c/29a4778d-b77e-4c5a-a0b1-79884d348a57) about understanding dentistry: this was a much more useful/organized response than Google gave
 * Economics questions 
   * This is relevant for a referee report or understanding something we are doing. For example, [here](https://chat.openai.com/c/5e50d57d-eec9-4b98-99e7-9748b8734055) is a prompt about understanding the difference between a notch and a kink in bunching estimators. Be careful here because it might hallucinate, but in this case it does a very nice job.
 * For all other and more complicated questions, you will have more success searching on Google and looking for StackOverflow results.
+
 ### Cross-Referencing Studies
 How to Do:
 1) Break the work into small steps 
@@ -88,4 +92,4 @@ you might do well.
 * GPT struggles to answer longer questions involving larger segments of code, and it's very hit-or-miss whether it produces correct output.
 * If it produces a long block of code on its own, you must **check every single line**. It has a high error rate on long blocks of code.
 ### Data documentation
-* Can't answer questions about IPUMS or other (public) data sources
+* Can't answer questions about IPUMS or other public data sources

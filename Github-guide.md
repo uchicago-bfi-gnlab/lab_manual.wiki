@@ -1,5 +1,5 @@
 # Github Tasks
-Note: Our conventions are based heavily on Gentzkow-Shapiro lab guidelines.
+Note: Our conventions are based heavily on `gslab` guidelines.
 
 A task (or issue) is a concrete piece of work for a project. Each task has a reporter (the person who created it), one or more assignees and a first comment ("task description") detailing the steps to carry out and the deliverable to produce.
 
@@ -32,7 +32,7 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 * Every task should be assigned to a "project". Unfortunately we are not aware of a way to automate this step, so it must be done manually.
 * If PG or PN assigns you to do something by e-mail or in a face-to-face meeting, you are responsible for recording this in a GitHub issue. This should be your first step after the meeting so we don't lose track of tasks.
   * If you create the issue, tag PG or PN to let them know this has been created. Keep the ticket in your column. They will edit the ticket if necessary. 
-* Every task for an RA should have a specific assignee, though sometimes the assignment is implicit rather than explicit. If you create a task for yourself (or a PI creates one for you) and the task enters directly into your column, the "projects" heading in the ticket will reflect the assignment and so the "assignee" heading can be left blank.
+* Every task for an RP should have a specific assignee, though sometimes the assignment is implicit rather than explicit. If you create a task for yourself (or a PI creates one for you) and the task enters directly into your column, the "projects" heading in the ticket will reflect the assignment and so the "assignee" heading can be left blank.
 * If the task is not clear to the assignee, they should always ask for clarification from one of the PIs. This is a good use of daily check-in or of just dropping by the PI office. 
 * The assignee should create a separate git branch for each task that involves code or output stored in the repository. The new branch should be called `issue_###_brief_description`, where ### corresponds with the issue number. Make sure you do not push your changes to `master` before the task is completed.
   * Additional branches can be made off of the main `issue_###_brief_descriptionbranch` (note underscores, not hyphens). These sub-issue branches should be merged into the main `issue_###_brief_description` branch, not into the master branch.
@@ -103,7 +103,7 @@ Every pull request should clarify: (i) whether the goal is replication or correc
 * Verify that the files committed to the repository conform to our organizational and code style rules
   * It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review.
 * Verify that the code runs
-  * By default, you should always run the code. If the code takes a long time to run, you might decide not to run it. If the code could run much more quickly with some edits, suggest those edits and pass back. If are convinced that speed cannot be improved and you don’t run the code, please note this in your review. 
+  * By default, you should always run the code. If the code could run much more quickly with some edits, suggest those edits and pass back. If are convinced that speed cannot be improved and you don’t run the code, please note this in your review. 
 * The peer reviewer should review every plot that has changed. 
   * If png, github will show the diff, so every plot should be reviewed. 
   * If pdf, then reviewer should open and visually compare every plot to the prior version for any figure in the main paper (or main slide deck, if only a slide deck), but not the appendix or backup plots. 
@@ -151,7 +151,7 @@ Assignee should:
 
 ## Other Github notes
 
-### Prioritizing work:
+### Prioritizing work
 
 * By default, peer review takes priority over all open tasks.
 * You will have a column on the project board with your short-term tasks. Work on the top task first and proceed downward. 
@@ -169,7 +169,6 @@ When you are working on an issue and it is now time for someone else to work on 
 * Tag the person you are passing the issue to in the Github comment
 * Assign the issue to that person
 * Move the issue to that person's project board.
-
 
 ### File naming
 

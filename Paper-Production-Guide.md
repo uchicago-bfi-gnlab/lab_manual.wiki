@@ -1,4 +1,4 @@
-Note: this guide is slightly adapted from the gslab guide [here](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production).
+Note: this guide is adapted from the gslab guide [here](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production).
 
 # Overview
 

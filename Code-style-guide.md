@@ -7,22 +7,23 @@
 
 ## Clarity and parsimony
 * Your first priority should be for your code to be clearly written. 
-* Good names are an essential part of clear code. Use `under_scores` and not `camelCase` nor `hyp-hens`. See Chapter 7 of CodeAndData.
+* Good names are an essential part of clear code. Use `under_scores` and not `camelCase` nor `hyp-hens`. See Chapter 7 of `CodeAndData`.
 * Use comments when, after having chosen the best possible names, you have additional explanation to share with a future reader or user of the code. This will happen a lot.
   * The main cost of comments is when they accidentally become out-of-date. Comments are therefore more useful when they explain what a function or code block does or why it is there, rather than discuss results which are likely to change in the future when the underlying data change.
-  * One time when comments are required is when your code has an equation. Above the line where you compute the equation, write out the algebraic counterpart of the equation. if the equation is from a book or a paper or a website, provide a reference so a reviewer can compare the equation you implemented to the equation in prior work. 
+  * Comments are required is when your code has an equation. Above the line where you compute the equation, write out the algebraic counterpart of the equation. if the equation is from a book or a paper or a website, provide a reference so a reviewer can compare the equation you implemented to the equation in prior work. 
 * Conditional on being clear, parsimony is better. If you have copy-pasted twice, it is time to rewrite your code.
   * The [functions](https://r4ds.had.co.nz/functions.html) and [iteration](https://r4ds.had.co.nz/iteration.html) chapters of the R4DS textbook are helpful for learning how to write concise code.
 * When filtering a data frame, use a new line for each filter condition (e.g. `filter(x, \n y)` and not `filter(x, y)`)
 
 ## Unit tests, parameters, clean execution
-* Write unit tests of functions before you start writing code on a problem. See Chapter 8 of CodeAndData.
+* Write unit tests of functions before you start writing code on a problem. See Chapter 8 of `CodeAndData`.
 * Setting parameters
   * It is OK to temporarily hard code a parameter. Ultimately, all parameters should be sourced from a CSV
   * Include a unit test for every crucial output number. By crucial, we mean a parameter that has a big impact on our estimates. You decide what is crucial (it is somewhat subjective).
-* Complete code shouldn’t throw warnings. If code does throw warning, have a comment explaining why.
+* Clean code shouldn’t throw warnings. If code does throw warning, have a comment explaining why.
 * Review output carefully. View the data frame at every stage. 
-* When using `summarise` or `mutate` you will often be tempted to use `na.rm = TRUE` to drop values that are NA. This is allowed but risky. When you do, add a unit test directly above that clarifies which columns have NA values and which do not, ideally with a description of why those columns have NA values.
+  * PG addendum: the bullet above is too brief to be useful. Needs elaboration. 
+* When using `summarise()` or `mutate()` you will often be tempted to use `na.rm = TRUE` to drop values that are `NA`. This is allowed but risky. When you do, add a unit test directly above that clarifies which columns have NA values and which do not, ideally with a description of why those columns have NA values.
 
 ## Organization
 * Separate slow code from fast code. 
@@ -105,11 +106,11 @@ The script `prelim.R` maintained in gnlab's template repo `template_repo` (link 
       out_path <- make_path("analysis/build/structural_model_fortran/")
       ```
    * Throughout your code use the variables storing the path to refer to files
-* Use a config.yml file to manage paths outside of the repo.
+* Use a `config.yml` file to manage paths outside of the repo.
 ([more details](https://github.com/ganong-noel/one_offs/issues/4#issuecomment-452458928).)
 
 #### Positional indexing to copy over a base rate:
-* A clear way to do this is to use the `which` function and use a condition to identify the observation you're looking for.
+* A clear way to do this is to use the `which()` function and use a condition to identify the observation you're looking for.
 * An example using a csv file that is in the uieip repo:
 ```
 state_ui <- read_csv("analysis/input/ar539.csv") %>%
@@ -131,4 +132,4 @@ state_ui %>%
 ### Python 
 Follow the [google](https://github.com/google/styleguide/blob/gh-pages/pyguide.md) style guide. 
 * You might also find this [Hitchhiker's](http://docs.python-guide.org/en/latest/writing/style/) guide helpful.
-* HARK is written for Python 2.7. However, they anticipate migrating to Python 3 in the future and so where possible please try to write your code to be Python 3 compatible. This cheatsheet compares Python 2 and Python 3.
+* HARK is written for Python 2.7. However, they anticipate migrating to Python 3 in the future and so where possible please try to write your code to be Python 3 compatible. 

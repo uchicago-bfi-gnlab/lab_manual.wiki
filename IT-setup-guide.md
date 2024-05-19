@@ -61,6 +61,7 @@
 
 ## Other tech needs
 * Please do not hesitate to ask if there is a piece of software or hardware that you could use, such as an additional monitor, keyboard, mouse, adapter, etc. We will generally have funds to purchase whatever you need to be productive. We will generally ask you to work with Stephen Lamb to complete the purchase.
+
 ## Getting access to Ida Noyes
 * Even after getting your key card/staff card, it can be difficult to immediately get access to Ida Noyes. Usually, RPs end up emailing a Booth staff member to expedite the process. Email Loretta Brown-Singleton at [Loretta.Brown-Singleton@chicagobooth.edu](mailto:Loretta.Brown-Singleton@chicagobooth.edu) asking whether she could help you get access to buzz into Ida and Harper.
 
