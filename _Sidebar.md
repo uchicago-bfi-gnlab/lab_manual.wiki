@@ -4,11 +4,7 @@ Starting at gnlab
 
 * [[Goals, Job Description, Rhythms, and Professional Dev't]]
 * [[IT setup guide]]
-
-Job description
-
-* [[Analyst, not a coder]]
-* [[Common challenges]]
+* [[Analyst, not a coder and common challenges]]
 
 Advice for doing research
 * [[ChatGPT guide]]
