@@ -1,7 +1,7 @@
 Expectations are described [here](https://github.com/ganong-noel/lab_manual/wiki/Goals%2C-Job-Description%2C-Rhythms%2C-and-Professional-Dev%27t)
 
 # Leave Mechanics
-If you would like to take a vacation day or there is a day when you would like to work remotely:
+If you would like to take a vacation day or there is a day when you would like to work remotely outside of Chicago:
 * Please email both of us at least four weeks in advance to ask for permission.
 * Create an event in our team calendar gnlab noting that you are OOO or that you are remote.
 * Update the google sheet tracking your leave
