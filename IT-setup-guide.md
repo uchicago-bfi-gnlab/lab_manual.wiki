@@ -1,5 +1,5 @@
 ## Forms
-1. Fill out your contact information [here](https://docs.google.com/spreadsheets/d/1zKA0T7gz4h91qdSG_kZL3izV0iBqBeWl0gfcowp705Q/edit#gid=0)
+1. Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
 ## Software to Install
 2. R (RStudio)
     *  If R is not yet installed, install the latest version of R (https://cran.rstudio.com/) 
@@ -57,12 +57,10 @@
     * (More instruction on Athens and off-campus access needed)
 
 ## Printing at Keller
-* See [here](https://drive.google.com/open?id=1zwI0FNtLsJVTuobniZmXBqiwKqwyjV2zWRSvbzQb3sQ)
+* Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
 
 ## Other tech needs
 * Please do not hesitate to ask if there is a piece of software or hardware that you could use, such as an additional monitor, keyboard, mouse, adapter, etc. We will generally have funds to purchase whatever you need to be productive. We will generally ask you to work with Stephen Lamb to complete the purchase.
 
 ## Getting access to Ida Noyes
-* Even after getting your key card/staff card, it can be difficult to immediately get access to Ida Noyes. Usually, RPs end up emailing a Booth staff member to expedite the process. Email Loretta Brown-Singleton at [Loretta.Brown-Singleton@chicagobooth.edu](mailto:Loretta.Brown-Singleton@chicagobooth.edu) asking whether she could help you get access to buzz into Ida and Harper.
-
-
+* Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
