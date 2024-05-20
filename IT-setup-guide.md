@@ -59,8 +59,8 @@
 ## Printing at Keller
 * Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
 
-## Other tech needs
-* Please do not hesitate to ask if there is a piece of software or hardware that you could use, such as an additional monitor, keyboard, mouse, adapter, etc. We will generally have funds to purchase whatever you need to be productive. We will generally ask you to work with Stephen Lamb to complete the purchase.
-
 ## Getting access to Ida Noyes
 * Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
+
+## Other tech needs
+* Please do not hesitate to ask if there is a piece of software or hardware that you could use, such as an additional monitor, keyboard, mouse, adapter, etc. We will generally have funds to purchase whatever you need to be productive. We will generally ask you to work with Stephen Lamb to complete the purchase.
