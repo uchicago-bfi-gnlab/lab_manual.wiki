@@ -4,7 +4,6 @@
 1. This [paper](https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.15.3.23) was the most helpful thing I read for getting a sense of the underlying economics.
 1. These [model notes](https://github.com/ganong-noel/rdfo/blob/c056980d9b3ea61358639c941dfe04afc1dd6c00/analysis/model/model.pdf) give a very clear explanation of our Two Asset Model in RDFO. Whether or not you are working on that project, they are a useful read for the intuition. 
 1. These two Kaplan and Violante papers ([2014](https://github.com/ganong-noel/rdfo/blob/c056980d9b3ea61358639c941dfe04afc1dd6c00/analysis/model/Literature/kaplan_violante_weidner_2014.pdf), [2022](https://github.com/ganong-noel/rdfo/blob/c056980d9b3ea61358639c941dfe04afc1dd6c00/analysis/model/Literature/kaplan_violante_2022.pdf)) provide useful background on modern consumption models and are particularly relevant to our work on the RDFO model.
-1. This [paper](http://www.econ2.jhu.edu/people/ccarroll/SolvingMicroDSOPs.pdf) (also linked above) would be really helpful if I needed to understand how to solve the model. Because I didn't, I probably would have been better off reading something else.
 
 ### Resources on dynamic stochastic optimization:
 
