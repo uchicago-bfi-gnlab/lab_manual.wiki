@@ -9,7 +9,6 @@ Starting at gnlab
 
 Job description
 
-* [[Gnlab RP mechanics]]
 * [[Analyst, not a coder]]
 * [[Common challenges]]
 
