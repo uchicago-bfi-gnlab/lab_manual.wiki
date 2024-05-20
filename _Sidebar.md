@@ -3,9 +3,7 @@
 Starting at gnlab
 
 * [[Goals, Job Description, Rhythms, and Professional Dev't]]
-* [[Pre‐Start Reading List]]
 * [[IT setup guide]]
-* [Orientation (June 2023)](https://docs.google.com/document/d/1e0OQiJtsHS1ucpwZLBRLSv3qz-qdJ2FpFn86Jb_bZSQ/edit)
 
 Job description
 
