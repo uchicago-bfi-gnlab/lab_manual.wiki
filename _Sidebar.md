@@ -50,7 +50,6 @@ Professional development and career rhythms
 
 
 Miscellaneous
-* [[Backgrounders guide]]
 * [[Jargon]]
 
 Legacy
