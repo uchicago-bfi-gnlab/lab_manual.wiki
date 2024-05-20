@@ -90,3 +90,5 @@ Another type of exit code is `TIMEOUT, ExitCode 0`. As the name suggests here th
 
 For any exotic exit codes, you can always send a message to [help@rcc.uchicago.edu](mailto:help@rcc.uchicago.edu) or google "exit code X slurm".
 
+### Requesting computing units
+Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/RCC%E2%80%90-Requesting-computing-units)
