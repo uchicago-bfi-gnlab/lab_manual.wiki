@@ -19,7 +19,6 @@ Advice for doing research
 
 Code and computation
 * [[Code style guide]]
-* [[JPMCI guide]]
 * [[RCC guide]]
 * [[IT platform guide]]
 * [[Logging: Best Practices]]
