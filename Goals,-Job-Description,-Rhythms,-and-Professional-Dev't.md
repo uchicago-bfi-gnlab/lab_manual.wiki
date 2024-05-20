@@ -18,7 +18,7 @@ Work in our lab is guided by four goals:
 * If there’s something you don’t understand, please tell us. We’d much rather teach you about the concept than end up with you unsure if you did the right thing and us unsure if your code is right!
 * Measure twice, cut once. We would rather have a small amount of output you are sure is correct rather than a lot of output that you are unsure about.
     * Occasionally, we will send you time-sensitive requests. We will do our best to clarify this in our tickets, but please always feel free to ask about the timeline for a project or a request.
-* We place a high value on clear writing. Provide context such that other readers (us, your future self, another lab member) who knows less about the topic can understand what you did. More [here](https://github.com/ganong-noel/lab_manual/wiki/Analyst%2C-not-a-coder).
+* We place a high value on clear writing. Provide context such that other readers (us, your future self, another lab member) who knows less about the topic can understand what you did. More [here](https://github.com/ganong-noel/lab_manual/wiki/Analyst%2C-not-a-coder-and-common-challenges).
 * Not all of the work you do will make it into the papers that we write. Neither does all of the work that we do. This is not a reflection of the quality of your work. This is a normal part of research.
 * In your second year in the lab, expect to spend time mentoring first years and undergraduates in the lab.
 * If you have an issue with the behavior of a PI or an RP, please bring it to the attention of either a PI or the appropriate person in HR. Details [here](https://docs.google.com/document/d/1wJkKSdUJzZrWjvUj5iD2c9CMZG3BA1jHA5qdywbimFg/edit)
