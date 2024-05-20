@@ -1,4 +1,4 @@
-This document describes how we do two-way feedback and support you in your growth beyond gnlab. It draws heavily on gslab’s PhD Application [document](https://github.com/gslab-econ/ra-manual/wiki/PhD-Application).
+This document describes how we do two-way feedback and support you in your growth beyond gnlab. It draws heavily on gslab’s PhD Application [document](https://github.com/gentzkow/lab-manual/wiki/PhD-Applications).
 
 We are interested in helping your professional growth whether that is a PhD in economics, another advanced degree, or public service. 
 
