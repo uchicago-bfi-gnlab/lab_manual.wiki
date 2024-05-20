@@ -64,7 +64,7 @@ An effective ticket comment usually includes
 
 For longer comments, it should be easy to quickly get the main takeaway with a [TLDR](https://www.howtogeek.com/435266/what-does-tldr-mean-and-how-do-you-use-it/).
 
-The "details" part of a comment should be easy to skim. Use section headers, bolding and underlines. [This guide](https://docs.google.com/document/d/1ossJ1uIa_WfkUmgbpgmeixlK2cgfUSuO/edit) shows how to write skimmable comments. 
+The "details" part of a comment should be easy to skim. Use section headers, bolding and underlines. [This guide](https://github.com/ganong-noel/lab_manual/wiki/Memo-Writing-Guide) shows how to write skimmable comments. 
 
 ### Subsequent comments
 
