@@ -305,7 +305,7 @@ Note: see the confluence page "JPMCI Release Workflow" for details. Eventually w
 - Color plots print well in black and white; 
 - markers are sufficiently distinct
 - Axis labels, row and column headers in tables, etc. should only have the first word capitalized
-- Plots follow the guidelines in [gslab Data Visualization](https://github.com/gslab-econ/ra-manual/wiki/Data-Visualization) - this in turn links to [Schwabish (2014)](https://www.aeaweb.org/articles?id=10.1257/jep.28.1.209)
+- Plots follow the guidelines in [gslab Data Visualization](https://github.com/gentzkow/lab-manual/wiki/Papers-&-Slides#plots) - this in turn links to [Schwabish (2014)](https://www.aeaweb.org/articles?id=10.1257/jep.28.1.209)
 
 **Deliverables**
 - [ ] Produce a list of plots that have issues in B&W, and propose fixes. 
