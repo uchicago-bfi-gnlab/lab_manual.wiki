@@ -4,7 +4,7 @@
 
 # slack
 * We use slack to keep each other posted about things
-* Slack is not a system of record. Because we are using the free version, we do not have full archiving capability. Anything important that we will want to reference in the future should go in github.
+* Slack is not a system of record. Anything important that we will want to reference in the future should go in github.
 
 # lyx
 * We write papers in Lyx
