@@ -10,7 +10,7 @@
 * We write papers and slides in Lyx
 
 # overleaf
-* We also sometimes write papers in overleaf
+* We also sometimes write papers and slides in overleaf
 
 # disclosures from Chase
 * Files go in `analysis/input/disclose/<date>/` in `master` branch
