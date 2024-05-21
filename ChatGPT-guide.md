@@ -2,8 +2,8 @@
 ### Debugging
 *  Debugging code
    * Simply copy and paste the code into the textbox and write after it: "debug this"
-* Interpreting errors, specifically for coding inside Chase
-   * Since we can't copy out large chunks of code into GPT, we can hand-type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
+* Interpreting errors, specifically for coding inside restricted data environments
+   * Since we can't copy out large chunks of code into GPT if working in restricted data environments, we can hand-type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
 
 ### `ggplot`
 * Drafting plots
