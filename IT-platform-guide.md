@@ -7,7 +7,7 @@
 * Slack is not a system of record. Anything important that we will want to reference in the future should go in github.
 
 # lyx
-* We write papers in Lyx
+* We write papers and slides in Lyx
 
 # overleaf
 * We also sometimes write papers in overleaf
