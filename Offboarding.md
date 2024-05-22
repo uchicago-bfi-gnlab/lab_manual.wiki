@@ -18,6 +18,7 @@ Objective
 * Work you are proud of
     * Record the backgrounder you are most proud of in examples
     * Record the issue ticket(s) you are most proud of by sending them to us in Slack 
+* Start thinking about your answers to our exit interview questions [here](https://docs.google.com/document/d/11lqyKwevhwoXUxEd1e9WaXJrtNU6ZPATy4VAVk_DImQ/edit) and make sure this exit interview has been scheduled.
 
 ##  If you have access inside the JPMCI firewall
 * Give read/write permissions on all the files that you have written to the edge nodes in the `gnlab` directory
