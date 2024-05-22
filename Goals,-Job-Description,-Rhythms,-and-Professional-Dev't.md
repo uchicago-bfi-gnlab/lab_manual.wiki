@@ -27,16 +27,8 @@ Work in our lab is guided by four goals:
 * In general, we expect you to be working Monday through Friday for 9 hours per day (including a lunch break). 
 There is some flexibility in work hours. Please let us know in advance if you need to adjust your schedule.
     * Occasionally, we will ask you to work longer than normal hours (evenings and weekends). However, longer hours are the exception rather than the norm in our lab and we will try to communicate clearly ahead of time when extra effort will be useful. We won't expect you to be on-site outside of normal business hours.
-* Standup
+    * You are welcome to attend a seminar once or twice a week or audit a class, and usually can take a class for credit as well.
     * Usually we do a daily stand-up at 8:40AM where everyone discusses what they are working on and asks questions.
-    * Bring a pen and paper (also applies to meetings)
-    * If your parents or other people important to you are in town, feel free to show them around the office and bring them to standup.
-* During the day
-    * We try to have a relatively small number of meetings. This is in part because you are on a [maker’s schedule](http://www.paulgraham.com/makersschedule.html) (we sometimes are too).
-    * You are welcome to attend a seminar once or twice a week or audit a class, and usually can take a class for credit as well. 
-* Every day at end of day
-    * Commit and push your work. If your laptop dies overnight, your work will not be lost.
-    * Post a signout message in slack
 * Dates
     * Everyone working in our lab follows the Booth leave policy, which gives four weeks of vacation/personal leave per year (in addition to the [13 university holidays](https://humanresources.uchicago.edu/benefits/timeoff/vacationholidays/universityholidays.shtml)), regardless of whether you are employed through Booth or BFI. We encourage you to use this leave. You also have two weeks of sick leave.
     * Positions in gnlab usually start on June 15 and end on July 1, so as to allow for handoffs between different cohorts
