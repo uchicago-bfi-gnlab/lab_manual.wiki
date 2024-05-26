@@ -19,6 +19,7 @@ Objective
     * Record the backgrounder you are most proud of in examples
     * Record the issue ticket(s) you are most proud of by sending them to us in Slack 
 * Start thinking about your answers to our exit interview questions [here](https://docs.google.com/document/d/11lqyKwevhwoXUxEd1e9WaXJrtNU6ZPATy4VAVk_DImQ/edit) and make sure this exit interview has been scheduled.
+* Fill out [this](https://docs.google.com/forms/d/1Cb3j-KGDGEKvK1VePjgtmMa2X8YJbVX75n0uXov_L5w/viewform?pli=1&pli=1&edit_requested=true) form with information on classes you took as an RP (if any), which will serve as a resource for future RPs.
 
 ##  If you have access inside the JPMCI firewall
 * Give read/write permissions on all the files that you have written to the edge nodes in the `gnlab` directory
