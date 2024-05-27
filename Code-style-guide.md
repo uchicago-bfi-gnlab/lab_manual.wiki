@@ -18,8 +18,11 @@
 ## Unit tests, parameters, clean execution
 * Write unit tests of functions before you start writing code on a problem. See Chapter 8 of `CodeAndData`.
 * Setting parameters
-  * It is OK to temporarily hard code a parameter. Ultimately, all parameters should be sourced from a CSV
-  * Include a unit test for every crucial output number. By crucial, we mean a parameter that has a big impact on our estimates. You decide what is crucial (it is somewhat subjective).
+  * For code which is merged to `main`, all parameters must be set in a single CSV or script (either is fine).
+  * When developing, it is OK to temporarily hard code a parameter at the top of your script. 
+* Monitoring output
+  * In collaboration with PIs, identify 5-10 crucial estimates.
+  * Write unit tests so that when a crucial estimate changes, we catch it right away
 * Clean code shouldn’t throw warnings. If code does throw warning, have a comment explaining why.
 * Review output carefully. View the data frame at every stage. 
   * PG addendum: the bullet above is too brief to be useful. Needs elaboration. 
