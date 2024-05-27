@@ -3,7 +3,7 @@
 Objective
 > Clarify which work will be handed off to an RA, a PI, or closed
 
-* Begin working on your proposed exit memo (i.e. a handoff proposal for all tickets in your columns/assigned to you and other work in your queue). Save it [here](https://drive.google.com/drive/u/1/folders/1eI1x7ePG5c3hxtuF9dsmkLyOKWVZw-nO). 
+* Create an exit memo named "YYYY last_name Offboarding memo". Save it [here](https://drive.google.com/drive/u/1/folders/1eI1x7ePG5c3hxtuF9dsmkLyOKWVZw-nO). 
 * Review all open tickets 
 * Review slide decks you worked on (since this work is often not memorialized in tickets)
 * Branches
