@@ -9,6 +9,7 @@ Starting at gnlab
 Advice for doing research
 * [[ChatGPT guide]]
 * [[Memo writing guide]]
+* [[Advice on explanatory work]]
 
 Code and computation
 * [[Code style guide]]
