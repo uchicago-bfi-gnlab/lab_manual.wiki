@@ -84,20 +84,15 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 
 **Notes/Standards/Useful Information**
 
+- Follow the [citation guide](https://github.com/ganong-noel/lab_manual/wiki/Citation-guide).
 - Working papers should be cited as:
   - JMP/non-NBER: Authors. (year). Title. _Working Paper_
   - NBER: Authors. (year). Title. Working Paper 12345, National Bureau of Economic Research
-- The preferred way to manage citations is ‘Cite in lyx’ (preferred by PG/easy to use): use the `lyz` plugin in zotero, open the lyx document and navigate to relevant section, and click ‘cite in lyx’ in zotero.
-  - Tip (for Mac and Linux users): Setting up LyZ on Mac or Linux (but not on Windows) involves setting the LyXServer path inside LyX and Zotero to be identical. (This allows Zotero to use LyZ to drop citations directly into your LyX document.) The installation [guide](https://github.com/wshanks/lyz) is a bit brief about this step, but the note ["References in LYX Using Zotero"](http://derekwolfson.weebly.com/uploads/2/1/3/4/21340124/references_in_lyx_using_zotero.pdf) by Derek Wolfson provides step-by-step instructions that may be useful. 
-  - If you can’t get this to work, as a backup you can export the updated bib file from zotero and repoint the lyx document to the new bib file. Use lyx Insert->Citation… to cite. This method is not preferred because it destroys the change history.
-- For institutional authors (e.g. “Bureau of Labor Statistics”), set the ‘name’ field in Zotero to single name, in order to get citations to show up properly. Check that there are no extraneous curly braces around cites. Might have to re-export from Zotero to fix.
-- Do not create a new .bib file. Instead, make updates.
 
 **Suggested Workflow**
 - Go through the reference list, note down which papers have been updated.
-- Make the necessary changes for the corresponding paper in the Zotero library
-- Re-export the Zotero library as a bib file.
-- Now, when compiling the lyx document there might be a bunch of broken references, because the cite key has changed when going from the old to the new bib file.
+- Make the necessary changes for the corresponding paper in the bib file.
+- Now, when compiling the lyx document there might be a bunch of broken references, because the cite key has changed when updating the bib file.
 - For each broken cite in the paper, reference a printout of the draft to see what the correct cite should be. Update accordingly, using the correct key in the new bib file.
 
 **Deliverables**
