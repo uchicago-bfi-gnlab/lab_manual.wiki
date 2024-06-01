@@ -37,7 +37,7 @@ Objective
 * Return keys to Harris storage units
 
 ## PI notes to self
-* Note: This list is based on “cloud accounts” listed [here](https://docs.google.com/document/d/14BW2HJwsC2LyEPcey9EOA9-3A7ynhXif_piSNqmbyFA/edit#heading=h.y7irf1bg8blm)
+* Note: This list is based on “cloud accounts” listed [here](https://github.com/ganong-noel/lab_manual/wiki/IT-setup-guide)
     * Github
     * Gsuite
     * Slack
