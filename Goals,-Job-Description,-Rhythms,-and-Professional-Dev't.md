@@ -35,7 +35,7 @@ There is some flexibility in work hours. Please let us know in advance if you ne
 
 # Professional Development
 * Before you start, we will recommend a few books on writing good code and staying organized as well as a few academic papers related to the topic that you will be working on.
-* We are committed to giving you regular feedback. More [here](https://docs.google.com/document/d/1ximYTPSJ5bzU-rjnz3yTNYMGovGeM6VM0Ajt0EcIaVY/edit#heading=h.afyjv4f6u03).
+* We are committed to giving you regular feedback. More [here](https://github.com/ganong-noel/lab_manual/wiki/Professional-Development-and-PhD-Application-guide).
     * We do scheduled feedback once a month when you first start the job and at least once a quarter during your time with us.
     * By 5pm the night before a feedback session, we ask that you write a brief note describing what you think is going well, how you think you can improve, any questions you have, and any suggestions you have for us. After the session, you will write up some brief notes summarizing the conversation.
 * We are committed to getting feedback from you about how we can improve our lab and how we can improve as managers. In addition to the regularly scheduled sessions, we will ask you ten questions at the one year mark and again at an exit interview to get your feedback.
