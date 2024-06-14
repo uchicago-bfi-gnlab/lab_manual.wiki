@@ -21,6 +21,8 @@
 ## Cloud accounts to set up
 5. Set up your CNetID (https://cnet.uchicago.edu/claimacct/)
 6. Github
+    * Create a new github account attached to your `uchicago.edu` email address 
+        * Do not use a pre-existing github account. 
     * (http://rogerdudler.github.io/git-guide/) gives an awesome introduction.
     * Install Git (https://git-for-windows.github.io/ for Windows; https://git-scm.com/download/mac for Mac)
     * Install Git LFS (https://help.github.com/en/articles/installing-git-large-file-storage)
