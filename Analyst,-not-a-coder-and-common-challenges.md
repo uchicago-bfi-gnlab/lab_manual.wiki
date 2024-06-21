@@ -99,12 +99,12 @@ Here are a few common aspects of what is challenging:
 3. Sometimes you might go too fast. We expect you to go slow and check your work. For example, write unit tests and communicate what those tests were your readout.
 4. Fixed costs. There are fixed costs to learning about the background that motivates the project and to the lab's highly-involved IT setup. You should feel good about time spent paying these fixed costs.
 
-# Bottom Line: what makes a good RP
-1. High Fidelity: we want to know we can trust the output you produce. This means taking the extra time to double check your code, output, and comments; being fluent in and able to defend the methodological choices you have made; and communicating places where numbers are soft and answers are uncertain. 
-2. Working toward the bigger picture: our jobs become easier (and we think yours become more enjoyable) when you are creatively answering research questions rather than completing defined tasks. Concretely, the task objective rather than checkboxes should be your guide.   
-3. Being a team player. Sometimes you will be asked to do work completely orthogonal to the project you are working on. We know that some of the process we have in place slow down
+# Bottom Line: So what makes a good RP
+1. _**High Fidelity:**_ we want to know we can trust the output you produce. This means taking the extra time to double check your code, output, and comments; being fluent in and able to defend the methodological choices you have made; and communicating places where numbers are soft and answers are uncertain. 
+2. _**Working toward the bigger picture:**_ our jobs become easier and we think yours become more enjoyable when you are creatively answering research questions rather than completing tasks we define for you. In practice this means focusing on the ticket objective over it's checkboxes, proposing and implemented next steps without PI input, and communicating the ways your work influences the larger project.  
+3. _**Being a team player:**_ Sometimes you will be asked to work on things completely orthogonal to the project you are working on but benefit the lab as a whole. Lab works best when we see this work as equally important and view ourselves as part of a research team rather than a collection of individual researchers.
 
-We do not expect all these skills to be perfect on day one. That said it important to develop (1) and (3) early on with (2) developed throughout the first year in lab.
+
 
 
 
