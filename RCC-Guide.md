@@ -23,7 +23,7 @@ The easiest way to work on the RCC is through an interactive session. This enabl
 1. In the terminal navigate to the repo directory - for example `cd repo/strategic`. This will be your home directory once the interactive session starts.
 1. Start an interactive job with the command `sinteractive --account=pi-ganong --mem=32g --time=04:00:00`
    1. All our computing units are requested for `pi-ganong` so this is the only option for this argument
-   1. You can request more memory, but if you need more than 64GB you need to additionally specify `--node=bigmem2`. The maximum memory that can be requested is 512GB.
+   1. You can request more memory, but if you need more than 64GB you need to additionally specify `--partition=bigmem2`. The maximum memory that can be requested is 512GB.
    1. The time is specified by hh:mm:ss. The maximum time that can be requested is 32h. There is no cost in requesting more time than needed as the counter stops as soon as you finish the interactive session, but keep in mind that queuing time will increase.
 1. Once the terminal stops loading you are in an interactive session. Now we need to load the programs we will use.
 1. To start RStudio, you need first to enter the command `module load rstudio`, and then start RStudio with `rstudio`. RStudio can now be used like on your personal desktop.
