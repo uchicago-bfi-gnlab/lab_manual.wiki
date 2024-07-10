@@ -49,9 +49,6 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
     ```
 
 ## Make tex tables
-* We don't have a fully specified table style guide. Ideally, in the future, an RP will add some sample code on how to make tables in tex.
-* As an interim, feel free to look to Table 1 of the UI replacement rate paper and Table 2 of the racial disparities paper as a guide. The code for the former is [here](https://github.com/ganong-noel/covid_inc_sprt/blob/413ecd8f4805926104439b68909d58e3b2691c9f/analysis/source/plot_ui.R#L1472) 
-* Be sure to not wrap tables in a float. For example, using the `stargazer` package in R, set `float = FALSE`.
 * Tables should have a double horizontal line at the top and a single horizontal line at the bottom. The lines should be set using the package `booktabs` as follows:
     * Start table with `\toprule \toprule`. End table with `\bottomrule`.
     * Use `\midrule` (and, for shorter lines, `\cmidrule`) inside tables.
@@ -61,6 +58,7 @@ Refer the the plot guide for R above for style. We use the package `plotnine` to
     * By default, we set the font size of the table content to `\small`. However, you may reduce this to `\footnotesize`.
 * Tables are permitted to be narrower than the width of a line of text. While you may increase the width of a table, the rule of thumb is that the font size of text within a table may never exceed the font size outside of a table.
 * Tables should have vertical space before the table note. We default to `\vspace{0.2cm}`.
+* Be sure to not wrap tables in a float. For example, using the `stargazer` package in R, set `float = FALSE`.
 * When reviewing all the tables in a paper, ensure that they are consistent when it comes to:
     * Space between the table and the table note
     * Whether the table note spans is text-aligned or table-aligned
