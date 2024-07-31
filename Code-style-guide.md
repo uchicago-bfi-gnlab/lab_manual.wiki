@@ -39,6 +39,11 @@
 * Use `anti_join()` to see which values will be dropped in each table from the join. Delete this once you are satisfied that you understand why these rows will be dropped.
 * Count the number of unique values of the join key in the joined table using `test_that`
 
+## Plots
+* Writing the data underlying a plot to a `csv` usually increases efficiency because then you can make cosmetic changes without re-running all the code. 
+* By "the data" we mean the dots or bars that are plotted, not the microdata
+* We recommend that you write a `csv` for any plot which is merged to `main`, used in the main stack of a slide deck, or when it takes a long time to re-run the underlying code
+
 ## File names
 File names should be meaningful and end in .R. Avoid using special characters in file names - stick with numbers, letters, -, and _.
 
