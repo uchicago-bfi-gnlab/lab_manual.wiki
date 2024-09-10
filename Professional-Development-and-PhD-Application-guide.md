@@ -10,7 +10,7 @@ This document has a lot of detail on the PhD Application path simply because it 
 
 ## Two-Way Feedback
 
-Once a month during the summer and at the end of each academic quarter, we will have a meeting to discuss:
+Once a month during your first summer and at the end of each academic quarter, we will have a meeting to discuss:
 * RP work.
     * What work are you most proud of or excited about?
     * Where do you see room for you to improve?
