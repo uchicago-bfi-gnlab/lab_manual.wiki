@@ -11,8 +11,8 @@ It is important to clarify where in the memo the PI needs to provide feedback. I
 ## 4. Tips
 1. To make comments that you can fold (using % does not enable this functionality), include `\usepackage{comment}` in the preamble and wrap your comment you want to fold in `begin{comment}` and `end{comment}`. This is a good way to save old comments and conversations without having them take up too much space in your memo.
 2. To create a to-do list that you can track progress on, include 
-```\newcommand{\checkboxUnchecked}{\(\square\)}
-\newcommand{\checkboxChecked}{\(\boxtimes\)}``` 
+`\newcommand{\checkboxUnchecked}{\(\square\)}
+\newcommand{\checkboxChecked}{\(\boxtimes\)}`
 in your preamble and use `\item[\checkboxUnchecked]` to create an unchecked box and `\item[\checkboxChecked]`.
 3. Use `` and " or '' for quotations marks.
 
