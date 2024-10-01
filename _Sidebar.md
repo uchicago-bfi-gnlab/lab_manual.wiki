@@ -35,7 +35,7 @@ Producing papers
 * [[Paper production guide]]
 * [[Citation guide]]
 * [[AEA Submission guide]]
-* [[Redlines from Overleaf guide]]
+* [[Overleaf guide]]
 
 Professional development and career rhythms 
 * [[Professional Development and PhD Application guide]]
