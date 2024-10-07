@@ -15,6 +15,7 @@ It is important to clarify where in the memo the PI needs to provide feedback. I
 \newcommand{\checkboxChecked}{\(\boxtimes\)}`
 in your preamble and use `\item[\checkboxUnchecked]` to create an unchecked box and `\item[\checkboxChecked]`.
 3. Use `` and " or '' for quotations marks.
+4. To get rid of indents for the whole document instead of using ```\noindent```, use ```\setlength\parindent{0pt}``` in your preamble.
 
 # Overleaf redlines
 ## 1. Goal
