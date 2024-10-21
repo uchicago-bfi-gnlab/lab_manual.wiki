@@ -94,4 +94,8 @@ If Peter is writing you a letter, you should use the email address [ganong_recs@
 
 If Pascal is writing you a letter, ask him what email address to use and with whom the spreadsheet should be shared.
 
+If you are applying for NSF-GSRF funding
+* Letters need to be sent to the writing PIs academic email (and not a different address)
+* Remind letter writers that letters are max two pages 
+
 
