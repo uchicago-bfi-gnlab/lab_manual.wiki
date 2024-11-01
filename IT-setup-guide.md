@@ -57,6 +57,9 @@
     * Acropolis -- server farm to run jobs
     * For off campus access, you need VPN using Cisco AnyConnect
     * (More instruction on Athens and off-campus access needed)
+14. Automeris.io plot digitizer
+    * This is used to get numbers from visualizations. This is useful when a publication includes a figure but not a table of values. 
+    *  You can create an account at https://automeris.io/ and with your _@uchicago.edu_ email address. 
 
 ## Printing at Keller
 * Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
