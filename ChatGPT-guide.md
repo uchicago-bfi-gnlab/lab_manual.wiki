@@ -93,3 +93,5 @@ you might do well.
 * If it produces a long block of code on its own, you must **check every single line**. It has a high error rate on long blocks of code.
 ### Data documentation
 * Can't answer questions about IPUMS or other public data sources
+### Plot digitization
+* ChatGPT is not able to look at an image of a plot and give you the numbers that correspond to the data points. 
