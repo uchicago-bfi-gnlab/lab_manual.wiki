@@ -49,7 +49,7 @@
         - In the search bar at the top of the window, type: `subject:(focal "gnlab events")`. This will find google calendar notifications for stand up only. Edit this search to include keywords for other meetings using `OR`. For example, searching `subject:(focal OR payvol "gnlab events")` will find all google calendar notifications for all focal days and payvol meetings.
         - On the right of the search bar there are three lines. Click on these. 
         - At the top of the panel that opens there will be a field called "Search In." Ensure this says "All Mailboxes."
-        - Click the "save search" button in the bottom left and name your folder.
+        - Click the "save search" button in the bottom left of the panel and name your folder.
 11. [Todoist](http://todoist.com/)
 ## Material you might need to set up in the future
 12. Python
