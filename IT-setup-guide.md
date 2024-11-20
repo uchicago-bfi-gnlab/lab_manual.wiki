@@ -44,13 +44,12 @@
         - Once the "gnlab events" calendar has been shared with you, open google calendar in a web browser. 
         - Find "gnab events" in the left sidebar. Hover over the calendar name and click on the three dots once they appear.
         - Click on "Settings" and scroll to "Other Notifications." Select "Email" for "New Events," "Changed Events," and "Cancelled Events."
-    * Required: Create a [saved search folder](https://support.microsoft.com/en-us/office/save-a-search-by-using-a-smart-folder-in-outlook-for-mac-fd86c4dc-8fc3-495e-8a28-5f670ebfa393) for stand up. This process will vary depending on which outlook you use, this explanation is for Outlook on Mac. 
+    * Required: Create a [saved search folder](https://support.microsoft.com/en-us/office/save-a-search-by-using-a-smart-folder-in-outlook-for-mac-fd86c4dc-8fc3-495e-8a28-5f670ebfa393) for stand up and any other meetings you are expected to attend. This process will vary depending on which outlook you use, this explanation is for Outlook on Mac. 
         - Open the outlook application from your laptop. 
-        - In the search bar at the top of the window, type: `subject:(focal gnlab events)`. This will find google calendar notifications for stand up only.
+        - In the search bar at the top of the window, type: `subject:(focal "gnlab events")`. This will find google calendar notifications for stand up only. You can edit this search to include other meetings, foe examplt: `subject:(focal OR payvol "gnlab events")` to include notificaitons for payvol meetings as well. 
         - On the right of the search bar there are three lines. Click on these. 
-        - At the top of the panel that opens there will be a field called "Search In." Ensure this says "All Mailboxes" and "Subject" says "focal gnlab events".
-        - Click the "save search" button in the bottom left. 
-        - Name your folder. It can be found under the "Saved Searches" tab. 
+        - At the top of the panel that opens there will be a field called "Search In." Ensure this says "All Mailboxes."
+        - Click the "save search" button in the bottom left and name your folder.
 11. [Todoist](http://todoist.com/)
 ## Material you might need to set up in the future
 12. Python
