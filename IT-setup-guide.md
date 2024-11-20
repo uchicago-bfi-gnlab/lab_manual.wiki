@@ -40,7 +40,17 @@
     * [Add a profile photo](https://get.slack.help/hc/en-us/articles/115005506003-Upload-a-profile-photo)
 10. Google calendar
     * Included in G Suite access: access via (https://calendar.google.com/calendar/) 
-    * Required: Turn on email [notifications](https://support.google.com/calendar/answer/37242?hl=en&co=GENIE.Platform%3DDesktop) so you will see when we push you an invite
+    * Required: Turn on email [notifications](https://support.google.com/calendar/answer/37242?hl=en&co=GENIE.Platform%3DDesktop) for gnlab schedule updates. 
+        - Once the "gnlab events" calendar has been shared with you, open google calendar in a web browser. 
+        - Find "gnab events" in the left sidebar. Hover over the calendar name and click on the three dots once they appear.
+        - Click on "Settings" and scroll to "Other Notifications." Select "Email" for "New Events," "Changed Events," and "Cancelled Events."
+    * Required: Create a [saved search folder](https://support.microsoft.com/en-us/office/save-a-search-by-using-a-smart-folder-in-outlook-for-mac-fd86c4dc-8fc3-495e-8a28-5f670ebfa393) for stand up. This process will vary depending on which outlook you use, this explanation is for Outlook on Mac. 
+        - Open the outlook application from your laptop. 
+        - In the search bar at the top of the window, type: `subject:(focal gnlab events)`. This will find google calendar notifications for stand up only.
+        - On the right of the search bar there are three lines. Click on these. 
+        - At the top of the panel that opens there will be a field called "Search In." Ensure this says "All Mailboxes" and "Subject" says "focal gnlab events".
+        - Click the "save search" button in the bottom left. 
+        - Name your folder. It can be found under the "Saved Searches" tab. 
 11. [Todoist](http://todoist.com/)
 ## Material you might need to set up in the future
 12. Python
