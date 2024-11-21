@@ -63,9 +63,9 @@
 14. Automeris.io plot digitizer
     * This is used to get numbers from data visualizations. This is useful when a publication includes a figure but not a table of values. 
     *  You can create an account at https://automeris.io/ and with your _@uchicago.edu_ email address. 
-15. Create a [saved search folder](https://support.microsoft.com/en-us/office/save-a-search-by-using-a-smart-folder-in-outlook-for-mac-fd86c4dc-8fc3-495e-8a28-5f670ebfa393) for stand up and any other meetings you are expected to attend. This process will vary depending on which outlook you use, this explanation is for Outlook on Mac. 
+15. Create a [saved search folder in Outlook](https://support.microsoft.com/en-us/office/save-a-search-by-using-a-smart-folder-in-outlook-for-mac-fd86c4dc-8fc3-495e-8a28-5f670ebfa393) for stand up and any other meetings you are expected to attend. This process will vary depending on which outlook you use, this explanation is for Outlook on Mac. 
     * Open the outlook application from your laptop. 
-    * In the search bar at the top of the window, type: `subject:(focal "gnlab events")`. This will find google calendar notifications for stand up only. Edit this search to include keywords for other meetings using `OR`. For example, searching `subject:(focal OR payvol "gnlab events")` will find all google calendar notifications for all focal days and payvol meetings.
+    * In the search bar at the top of the window, type: `subject:(focal OR standup "gnlab events")`. This will find google calendar notifications for stand up only. Edit this search to include keywords for other meetings using `OR`. For example, searching `subject:(focal OR payvol "gnlab events")` will find all google calendar notifications for all focal days and payvol meetings.
     * On the right of the search bar there are three lines. Click on these. 
     * At the top of the panel that opens there will be a field called "Search In." Ensure this says "All Mailboxes."
     * Click the "save search" button in the bottom left of the panel and name your folder.
