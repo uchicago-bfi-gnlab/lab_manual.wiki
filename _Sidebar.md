@@ -3,7 +3,6 @@
 Starting at gnlab
 
 * [[Goals, Job Description, Rhythms, and Professional Dev't]]
-* [[IT setup guide]]
 * [[Analyst, not a coder and common challenges]]
 
 Advice for doing research
@@ -12,6 +11,7 @@ Advice for doing research
 * [[Advice on explanatory work]]
 
 Code and computation
+* [[IT setup guide]]
 * [[Code style guide]]
 * [[RCC guide]]
 * [[IT platform guide]]
