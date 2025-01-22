@@ -79,8 +79,9 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
 
 ### Creating a pull request
 
-* Pull changes from main into your branch.
-  - Navigate to the branch you will submit a pull request for.  
+#### before creation (at the command line)
+* Pull changes from `main` into your branch.
+  - At the command line, checkout branch you will submit a pull request for.  
   - Run `git pull origin main` to merge changes from the remote main branch into your local branch. 
   - If there are merge conflicts, open the repo in VSCode and click on the "source control" tab on the sidebar (looks like a forked branch). Merge conflicts will appear at the top. Click on the merge conflicts to see the changes, and select the version you want to commit.
   - Commit changes.
@@ -88,21 +89,33 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
   - Refactor the code to produce just the desired outputs and no others.
   - Run `styler` on all scripts that will be in the PR. After, rerun everything to make sure `styler` didn't break anything.
   - Commit changes.
-* Submit a pull request to merge the issue-specific branch into the master branch.
-  * (in github) Navigate to `Pull requests` from the top menu, then click new pull request. 
-  * Change "compare with: issue_XXX_" to be the issue you would like to merge, then click `Create pull request`.
-  * Pull requests should be titled as follows: "PR #[ORIGINAL ISSUE NO]: [ORIGINAL ISSUE TITLE]"
-  * Initial pull request comment should 
+
+#### creation (at github.com)
+* Navigate to `Pull requests` from the top menu, then click new pull request. 
+* Change "compare with: issue_XXX_" to be the issue you would like to merge, then click `Create pull request`.
+* Use the default title created by github. If your branch was called `issue_xxx_github_guide` the title will be "issue xxx github guide"
+* Pull request attributes 
     * Choose a reviewer for the pull request
     * Be added to the relevant project and put in the relevant column on the project board (usually the assigned reviewer's column)
-    * Indicate the purpose of the pull request as replication vs correctness (more on this in Peer review metadata)
-    * State a time estimate for the review (more on this in Peer review metadata). 
-    * link to the issue using syntax "Closes #[ORIGINAL ISSUE NO]"
-    * link to the proposed output
-    * List any merge conflicts. 
-    * List the files that are expected to change.  
-      - If possible, avoid pull requests that change many files.
-      - When a pull request that changes many files is unavoidable, explicitly notify your peer reviewer and remind them to check that “important” files (e.g. main figures of a paper) have not changed.
+
+#### Initial comment (at github.com)
+
+**Six-part formula**
+
+> a) Closes #[ORIGINAL ISSUE NO]"
+
+> b) I have reviewed the XXX modified files in the pull request and the changes are as I expected”
+
+> c) Indicate the purpose of the pull request as replication vs correctness (more on this in Peer review metadata)
+
+> d) State a time estimate for the review (more on this in Peer review metadata).
+
+> e) If three or more files are changing, provide an explanation for why several files are changing. Remind the reviewer to check that “important” results (e.g. main figures of a paper) have not meaningfully changed.
+
+> f) If there are merge conflicts, provide an explanation for why you were not able to resolve them before creating the PR
+
+**Optional**
+Anything else you want the pull request reviewer to know
 
 ### Peer review metadata
 
