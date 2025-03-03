@@ -44,6 +44,7 @@ Professional development and career rhythms
 * [Exit interview questions](https://docs.google.com/document/d/11lqyKwevhwoXUxEd1e9WaXJrtNU6ZPATy4VAVk_DImQ/edit?usp=drive_link)
 * [Questions you might get asked at an interview](https://docs.google.com/document/d/1aXmgpUjx-qcUFP8W6APBjvK92aHoqXGg9Si5vgK8_xg/edit?usp=drive_link)
 * [Questions to ask at a PhD admissions visit](https://docs.google.com/document/d/1ghgKQzH3St94WNR7BEzwJ96hZtW5Engq-n-dkBgZWic/edit?usp=drive_link)
+* [[Recommendation letters (non‐PhD)]]
 
 
 Miscellaneous
