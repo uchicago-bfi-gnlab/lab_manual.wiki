@@ -1,4 +1,4 @@
-Applications for predoc jobs, masters degrees, or PhDs generate a large volume of emails to those writing reference letters. Send letter of recommendation requests to [ganong_recs@uchicago.edu](mailto:ganong_recs@uchicago.edu).
+Applications for predoc jobs and masters degrees can generate a large volume of emails to those writing reference letters. Send letter of recommendation requests to [ganong_recs@uchicago.edu](mailto:ganong_recs@uchicago.edu).
 
 Please create a shared google folder titled "Last name, first name YYYY -- Letter of Recommendation". Share it with me and Cynthia Taylor ([c-taylor3@uchicago.edu](mailto:c-taylor3@uchicago.edu)).
 
