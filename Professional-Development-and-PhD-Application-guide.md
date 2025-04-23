@@ -74,6 +74,24 @@ Below is a list of the elements of your application that it will be useful for u
     * Any exam or course grades for courses in which you are enrolled in the fall quarter of the year in which you are applying.
     * Any other new information that you think might be relevant for our letters.
     * Any program decisions (acceptances/rejections) that you receive.
+## Time Allocation
+
+It is often difficult to figure out how much time to spend on each part of the application. This will vary greatly between people. Here are general guidelines: 
+
+_**Most important:**_ Spend as much time as you need to ace these parts of the application
+* Mathematics coursework: the goal is to get an A in analysis.  
+* GRE: the goal is to get a 169 or 170 on the quantitative section. 
+* Writing sample: This will depend on whether you are writing something new or editing something old. It is good to create a plan with PIs in the winter, start work in the Spring, and try to be done by September 1st. Importantly, it is nice to have this done before you start your statement of purpose, as you can then write more persuasively about it. It is also something you can send to your letter writers. 
+* Letters of Recommendation: Keep in touch with your letter writers throughout your pre-doc. Email them in late fall of your first year to let them know how you are doing. Email them again in the summer to ask if they will write for you. This will not take more than 4 hours, but is time well spent.
+
+_**Essays and Personal Statements:**_ Programs vary in how important they view these, though the statement of purpose is generally considered the most important. All of these can be done in parallel.  
+* Statement of Purpose: Draft this in 1-2 days. Edit this over 1-2 weeks and then solicit _**lots**_ of feedback. Possible sources of feedback: PIs, parents, friends (avoid people applying in the same cycle as you), past RAs, and Stephen Lamb. 
+* CV: You should have something to use as a starting point. Spend 1 day adding to this resume and lean on the resumes of past RAs. Spend another day formatting (this matters), edit over 1-2 weeks, and then solicit some feedback. 
+* Diversity Statement:  Spend 1-2 days writing, edit over 1-2 weeks, and then solicit some feedback. Make it good, but focus attention on other areas, as the marginal hour spent perfecting this is likely better spent on other parts of the application. There are exceptions to this general advice. You will likely know if you are the exception. 
+
+_**Other part of the application:**_
+* Actually filling out applications: Budget 1 full day per 4 applications. Many RAs have used PTO for this, as it takes longer than expected. 
+* NSF/other grants: This is a good use of spare time. If you are eligible for the NSF, you absolutely should apply because every application will ask if you have. Like the diversity statement, the marginal hour here is usually better spent elsewhere. The exception to this is that some RAs see the NSF as a useful way to jump start the application process, as the deadline is two months before PhD applications are due.  
 
 ## Applications for Jobs
 When sending a request for a letter of recommendation, please post to our shared Google Drive folder the following information:
