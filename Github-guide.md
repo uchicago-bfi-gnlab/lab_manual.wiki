@@ -89,6 +89,8 @@ A task (or issue) is a concrete piece of work for a project. Each task has a rep
   - Refactor the code to produce just the desired outputs and no others.
   - Run `styler` on all scripts that will be in the PR. After, rerun everything to make sure `styler` didn't break anything.
   - Commit changes.
+* Check for errors using ChatGPT
+  - (At least through June 1 2025) Paste the final version of the code into ChatGPT and ask it to perform a code review. Make any changes you agree with.
 
 #### creation (at github.com)
 * Navigate to `Pull requests` from the top menu, then click new pull request. 
