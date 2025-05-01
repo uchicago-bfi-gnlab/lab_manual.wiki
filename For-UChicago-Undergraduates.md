@@ -1,11 +1,11 @@
 # What we look for when hiring
 
+If we are hiring for a summer position, an ad will be posted on Handshake together with the other BFI summer RA positions. In 2025, this ad went live in mid-March and had a submission deadline of March 24. Data tasks were sent and interviews were done in early April.
+
 Our ad for a summer 2025 RAship received over 100 applications. We screened applications in three steps:
 1. We reviewed transcripts looking for students who had taken hard classes in economics, computer science, physics, math, and statistics and gotten excellent grades in those classes. 
 2. We sent ten applicants a task using data from the Survey of Consumer Finances. The task takes a few hours. 
 3. We invited the applicants with the strongest tasks to an interview where we discuss their research interests, a paper we had written, and some data brainteasers.
-
-If we are hiring for a summer position, an ad will be posted on Handshake together with the other BFI summer RA positions.
 
 We occasionally hire undergraduates for part-time work during the academic year, but this is less common. Feel free to email to see if we are looking for someone at the moment.
 
