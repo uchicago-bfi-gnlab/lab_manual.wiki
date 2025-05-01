@@ -4,7 +4,7 @@ Starting at gnlab
 
 * [[Goals, Job Description, Rhythms, and Professional Dev't]]
 * [[Analyst, not a coder and common challenges]]
-* [[Professionalism and part‐time work (for student employees)]]
+* [[For UChicago Undergraduates]]
 
 Advice for doing research
 * [[ChatGPT guide]]
