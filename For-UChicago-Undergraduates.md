@@ -7,7 +7,7 @@ Our ad for a summer 2025 RAship received over 100 applications. We screened appl
 
 If we are hiring for a summer position, an ad will be posted on Handshake together with the other BFI summer RA positions.
 
-We occasionally hire applicants for part-time work during the academic year, but this is less common. 
+We occasionally hire undergraduates for part-time work during the academic year, but this is less common. Feel free to email to see if we are looking for someone at the moment.
 
 # Advice on professionalism
 (Thanks to Avik Garg and Josephine Dodge for writing the first draft of this guide)
