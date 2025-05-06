@@ -1,3 +1,7 @@
+## Once your end date is set
+
+Put a note in the lab calendar
+
 ## Six weeks before leaving
 
 Objective
