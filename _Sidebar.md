@@ -9,7 +9,7 @@ Starting at gnlab
 Advice for doing research
 * [[ChatGPT guide]]
 * [[Memo writing guide]]
-* [[Advice on explanatory work]]
+* [[Advice on exploratory work]]
 
 Code and computation
 * [[IT setup guide]]
