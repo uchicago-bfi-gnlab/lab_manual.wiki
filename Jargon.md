@@ -3,7 +3,7 @@
 * Ooo is an issue that needs work but is optional
 * Sss statistic
 * DDD live discussion
-* CCC is a citation
+* ccc is a citation
 * NNN means the author wants Pascal __Noel__ to read this. 
   * After Pascal reads it, he will change to PN  
 * GGG for Peter G
