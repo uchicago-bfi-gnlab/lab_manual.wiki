@@ -2,8 +2,12 @@
 ### Debugging
 *  Debugging code
    * Simply copy and paste the code into the textbox and write after it: "debug this"
+   * gpt works better with more context so if you copy paste the theory section of the manuscript before asking coding questions, it’ll often be more accurate. You can copy paste the latex of the theory section; you don’t have to try to copy paste from pdf.
+* Verifying code logic
+    * it does better the verification task just by doing the copy paste of the latex code and giving it the original prompt you would have otherwise (and then turn on a reasoning model). And to do even better, I find adding to the prompt instructions such as “refer to the math in the paper in your answer” quite useful.
 * Interpreting errors, specifically for coding inside restricted data environments
    * Since we can't copy out large chunks of code into GPT if working in restricted data environments, we can hand-type error messages. This has been helpful for pyspark errors in builds. [Here](https://chat.openai.com/c/26bac9fc-c52d-43e3-9bd3-1237cadadfd3) is one example.
+
 
 ### `ggplot`
 * Drafting plots
