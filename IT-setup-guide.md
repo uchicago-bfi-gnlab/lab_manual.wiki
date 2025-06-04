@@ -9,7 +9,6 @@
     * Rstudio -> Options -> General
         * UNCHECK “Restore .Rdata into workspace at startup”
         * “Save workspace to .RData on exit” SET to “Never”
-    * We encourage R Markdown for documenting and explaining your output: this requires TeX on your computer (refer to Lyx instruction).
 3. Visual Studio Code
     * Download VS Code (https://code.visualstudio.com/)
     * We only ask you to download a specific text editor for one reason. During paper production, if you get a merge conflict in Lyx that you have to solve in a text editor, it’s important that you use this one. Others might delete trailing white space which can screw up the spacing of the whole paper. 
@@ -28,7 +27,7 @@
     * Install Git LFS (https://help.github.com/en/articles/installing-git-large-file-storage)
     * Activate two factor for Github
     * [Add a profile picture](https://help.github.com/en/articles/personalizing-your-profile)
-7. G Suite using your UChicago CNetID
+7. Google Workspace using your UChicago CNetID
     * You should now have automatic access to all the G Suite packages!
     * Activate two factor
     * We use Google Docs for meeting notes and high-level project planning
