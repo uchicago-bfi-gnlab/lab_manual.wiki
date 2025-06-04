@@ -1,13 +1,15 @@
 ## Lyx or Google Docs
-* Xxx is a must fix issue
-* Ooo is an issue that needs work but is optional
-* Sss statistic
-* DDD live discussion
+* xxx is a must fix issue
+* ooo is an issue that needs work but is optional
+* sss statistic
+* ddd live discussion
 * ccc is a citation
 * NNN means the author wants Pascal __Noel__ to read this. 
   * After Pascal reads it, he will change to PN  
 * GGG for Peter G
 * You will get your own "handle" when you join lab
+
+# Peter proposes to delete the material below
 
 ## Todo lifecycle
 1. Candidate_TODO means the author wants the other PI to read this
