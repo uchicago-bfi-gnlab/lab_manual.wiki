@@ -3,3 +3,12 @@ Welcome to the gnlab wiki!
 There are a small number of documents which are not publicly shared. If you are a gnlab member, you can access those on the [internal wiki](https://github.com/ganong-noel/lab_manual_private/wiki).
 
 We also highly recommend the fantastic manual by Matt Gentzkow and Jesse Shapiro [here](https://github.com/gentzkow/lab-manual/wiki). Many of the items in our guide build off that manual.
+
+## Required Readings for New RAs:
+
+* [Jargon](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Jargon)
+* [Github guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Github-guide)
+* [Code style guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Code-style-guide)
+* [Exhibit guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Exhibit-guide)
+* [ChatGPT guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/ChatGPT-guide)
+* [Backgrounders guide (private)](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wiki/Backgrounders-guide)
