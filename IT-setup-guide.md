@@ -22,12 +22,12 @@ Private, see [here](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wik
 4. Overleaf
     * Log in with your UChicago credentials [here](https://www.overleaf.com/edu/uchicago) to activate your free Overleaf Professional account
 ## Local set-up
-4. ~/repo/
+5. ~/repo/
     * Clone git repositories to a directory called “repo”. This makes sharing code bases between lab members easier.
     * “~/” is the home directory of the user. 
 ## Cloud accounts to set up
-5. Set up your CNetID (https://cnet.uchicago.edu/claimacct/)
-6. Github
+6. Set up your CNetID (https://cnet.uchicago.edu/claimacct/)
+7. Github
     * Create a new github account attached to your `uchicago.edu` email address 
         * Do not use a pre-existing github account. 
     * (http://rogerdudler.github.io/git-guide/) gives an awesome introduction.
@@ -35,42 +35,42 @@ Private, see [here](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wik
     * Install Git LFS (https://help.github.com/en/articles/installing-git-large-file-storage)
     * Activate two factor for Github
     * [Add a profile picture](https://help.github.com/en/articles/personalizing-your-profile)
-7. Google Workspace using your UChicago CNetID
+8. Google Workspace using your UChicago CNetID
     * You should now have automatic access to all the G Suite packages!
     * Activate two factor
     * We use Google Docs for meeting notes and high-level project planning
-8. Peter and Pascal will create a shared google folder with your name. Inside it, you should save two g suite items
+9. Peter and Pascal will create a shared google folder with your name. Inside it, you should save two g suite items
     * Google doc named “<first name> <last name> PD check-ins shared”
     * Google sheet named “<first name> <last name> Leave”
-9. [Slack](https://slack.com/downloads/)
+10. [Slack](https://slack.com/downloads/)
     * Slack is for quick communication during the work day. 
     * [Add a profile photo](https://get.slack.help/hc/en-us/articles/115005506003-Upload-a-profile-photo)
-10. Google calendar
+11. Google calendar
     * Included in G Suite access: access via (https://calendar.google.com/calendar/) 
     * Required: Turn on email [notifications](https://support.google.com/calendar/answer/37242?hl=en&co=GENIE.Platform%3DDesktop) for gnlab schedule updates. 
         - Once the "gnlab events" calendar has been shared with you, open google calendar in a web browser. 
         - Find "gnab events" in the left sidebar. Hover over the calendar name and click on the three dots once they appear.
         - Click on "Settings" and scroll to "Other Notifications." Select "Email" for "New Events," "Changed Events," and "Cancelled Events."
-11. [Todoist](http://todoist.com/)
+12. [Todoist](http://todoist.com/)
 ## Material you might need to set up in the future
-12. Python
+13. Python
     * Version 3.12.3 is currently used as of April 2024
         * Note: Other RPs and PIs might have lower versions but they should upgrade 
     * Install the anaconda distribution (https://www.anaconda.com/download/) 
     * For the built-in Spyder IDE, refer to  (https://github.com/spyder-ide/spyder) 
     * Jupyter (https://jupyter.org/install) 
     * We are open to suggestions on other IDEs to use now that Spyder development has slowed down significantly.
-13. UChicago Research Computing Cluster
+14. UChicago Research Computing Cluster
     * Research Computing Center (https://rcc.uchicago.edu/) 
     * Social Science Computing Services (https://sscs.uchicago.edu/; https://sscs.uchicago.edu/faq/)
     * Athens -- encrypted social sciences data archive
     * Acropolis -- server farm to run jobs
     * For off campus access, you need VPN using Cisco AnyConnect
     * (More instruction on Athens and off-campus access needed)
-14. Automeris.io plot digitizer
+15. Automeris.io plot digitizer
     * This is used to get numbers from data visualizations. This is useful when a publication includes a figure but not a table of values. 
     *  You can create an account at https://automeris.io/ and with your _@uchicago.edu_ email address. 
-15. Create a [saved search folder in Outlook](https://support.microsoft.com/en-us/office/save-a-search-by-using-a-smart-folder-in-outlook-for-mac-fd86c4dc-8fc3-495e-8a28-5f670ebfa393) for stand up and any other meetings you are expected to attend. This process will vary depending on which outlook you use, this explanation is for Outlook on Mac. 
+16. Create a [saved search folder in Outlook](https://support.microsoft.com/en-us/office/save-a-search-by-using-a-smart-folder-in-outlook-for-mac-fd86c4dc-8fc3-495e-8a28-5f670ebfa393) for stand up and any other meetings you are expected to attend. This process will vary depending on which outlook you use, this explanation is for Outlook on Mac. 
     * Open the outlook application from your laptop. 
     * In the search bar at the top of the window, type: `subject:(focal OR standup "gnlab events")`. This will find google calendar notifications for stand up only. Edit this search to include keywords for other meetings using `OR`. For example, searching `subject:(focal OR payvol "gnlab events")` will find all google calendar notifications for all focal days and payvol meetings.
     * On the right of the search bar there are three lines. Click on these. 
