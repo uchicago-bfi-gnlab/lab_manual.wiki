@@ -1,3 +1,9 @@
+# Physical Setup
+
+Private, see [here](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wiki/IT-Setup-guide-continued-%28private%29/_edit)
+
+# Electronic Setup
+
 ## Forms
 1. Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
 ## Software to Install
@@ -68,12 +74,3 @@
     * On the right of the search bar there are three lines. Click on these. 
     * At the top of the panel that opens there will be a field called "Search In." Ensure this says "All Mailboxes."
     * Click the "save search" button in the bottom left of the panel and name your folder.
-
-## Printing at Keller
-* Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
-
-## Getting access to Ida Noyes
-* Private, see [here](https://github.com/ganong-noel/lab_manual_private/wiki/IT-Setup-guide-continued-(private))
-
-## Other tech needs
-* Please do not hesitate to ask if there is a piece of software or hardware that you could use, such as an additional monitor, keyboard, mouse, adapter, etc. We will generally have funds to purchase whatever you need to be productive. We will generally ask you to work with Stephen Lamb to complete the purchase.
