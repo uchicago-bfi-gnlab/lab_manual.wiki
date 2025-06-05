@@ -19,6 +19,8 @@ Private, see [here](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wik
     * Download VS Code (https://code.visualstudio.com/)
     * We only ask you to download a specific text editor for one reason. During paper production, if you get a merge conflict in Lyx that you have to solve in a text editor, it’s important that you use this one. Others might delete trailing white space which can screw up the spacing of the whole paper. 
     * If you’d like to set VS Code as your default text editor in git (suggested), follow the instructions [here](https://docs.github.com/en/get-started/getting-started-with-git/associating-text-editors-with-git).
+4. Overleaf
+    * Log in with your UChicago credentials [here](https://www.overleaf.com/edu/uchicago) to activate your free Overleaf Professional account
 ## Local set-up
 4. ~/repo/
     * Clone git repositories to a directory called “repo”. This makes sharing code bases between lab members easier.
