@@ -58,7 +58,7 @@ There are a few recurring types of tasks you will encounter while working in lab
   * Exhibits ready for production will go through several rounds of cosmetic edits
   * PR code reviews also fall within this category, and a peer/PI can often spot debt you might have missed on a first pass
 * Cross walking results
-  * As specifications, data and objectives change, sometimes the same or similar tasks will produce different results. Many long tickets go through this at one point or another
+  * As specifications, data and objectives change, sometimes the same or similar tasks will produce different results. Many long tickets go through this at one point or another. The situation is similar for replicating other papers' results/methodology from scratch
   * The goal for this type of work is to track down which decisions cause the discrepancy between the current and prior results
   * This often requires coordinating with other RAs, or reading past RAs code/output. This is another reason why it's important to comment your code and write clearly (see below)
 
