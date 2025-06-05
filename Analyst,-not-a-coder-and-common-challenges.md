@@ -44,6 +44,24 @@ __Tips on Proofreading__
 ## Going in depth on hard problems
 At times, we will give you hard problems to work on. The more you work independently and propose creative solutions the better. "Going deep" is obviously useful because it improves the research, but it also has professional development benefits. First, you will learn more by independently solving a problem. Second, if you are applying to grad school, our letter of recommendation will be more effective because we will have better and more concrete examples to point to.
 
+
+## Common Types of Tasks
+
+There are a few recurring types of tasks you will encounter while working in lab. In most cases, tasks will incorporate many of these aspects throughout their lifecycle, but usually one will comprise the majority of the work for that task.
+
+* Diagnostic or exploratory work
+  * Many tasks will start out like this, particularly the more open-ended ones
+  * It's alright to go into tech debt for diagnostic tasks, especially if only a small part of the diagnostic code will be used later on
+* Cleaning up code and prepping for production
+  * This is the polar opposite of exploratory work, and many tasks will turn to cleanup towards the end. This is where you repay your tech debt
+  * Often involves making code easy to read, run efficiently, and apply to a larger/better sample (expecting that the output won’t change although sometimes it does)
+  * Exhibits ready for production will go through several rounds of cosmetic edits
+  * PR code reviews also fall within this category, and a peer/PI can often spot debt you might have missed on a first pass
+* Cross walking results
+  * As specifications, data and objectives change, sometimes the same or similar tasks will produce different results. Many long tickets go through this at one point or another
+  * The goal for this type of work is to track down which decisions cause the discrepancy between the current and prior results
+  * This often requires coordinating with other RAs, or reading past RAs code/output. This is another reason why it's important to comment your code and write clearly (see below)
+
 -----
 
 ## Written output 
