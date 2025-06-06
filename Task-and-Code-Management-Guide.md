@@ -62,8 +62,7 @@ Comments may also be used to memorialize output and interpretation as notes, but
 * When an assignee thinks a task is complete, they should:
   * Ensure that the deliverable meets our standards as outlined above.
   * If there are checkboxes that are deferred, cut-and-paste those checkboxes from the top comment into the comment that closes the issue.
-  * If applicable, create a pull request (see this [guide](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wiki/Pull-Requests-and-Code-Reviews-%28Draft%29)). XXX UPDATE GUIDE LINK ONCE FINALIZED XXX
-
+  * If applicable, create a pull request (see this [guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Pull-Requests-and-Code-Reviews)).
 # 2. Code Management Guidelines
 
 These guidelines apply across platforms both inside and outside any firewalls.
