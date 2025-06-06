@@ -45,7 +45,10 @@
 * We recommend that you write a `csv` for any plot which is merged to `main`, used in the main stack of a slide deck, or when it takes a long time to re-run the underlying code
 
 ## File names
-File names should be meaningful and end in .R. Avoid using special characters in file names - stick with numbers, letters, -, and _.
+* File names should be meaningful and end in .R. Avoid using special characters in file names - stick with numbers, letters, -, and _.
+* In most cases, we don't add dates to file names
+  * Git/Github capture the revision history quite nicely so it’s fine to overwrite your old output when you update a document.
+  * Data builds are an exception, as we usually want a quick and easy way to go back to previous iterations. See the Confluence guides in Chase for more details
 
 ```
 # Good
@@ -57,7 +60,7 @@ foo.r
 stuff.r
 ```
 
-If files should be run in a particular order, prefix them with numbers. If it seems likely you’ll have more than 10 files, left pad with zero:
+* If files should be run in a particular order, prefix them with numbers. If it seems likely you’ll have more than 10 files, left pad with zero:
 ```
 00_download.R
 01_explore.R
@@ -67,7 +70,8 @@ If files should be run in a particular order, prefix them with numbers. If it se
 If you later realise that you’ve missed some steps, it’s tempting to use 02a, 02b, etc. However, I think it’s generally better to bite the bullet and rename all files.
 ```
 
-Pay attention to capitalization, since you, or some of your collaborators, might be using an operating system with a case-insensitive file system (e.g., Microsoft Windows or OS X) which can lead to problems with (case-sensitive) revision control systems. Prefer file names that are all lower case, and never have names that differ only in their capitalization.
+* Pay attention to capitalization, since you, or some of your collaborators, might be using an operating system with a case-insensitive file system (e.g., Microsoft Windows or OS X) which can lead to problems with (case-sensitive) revision control systems
+* Prefer file names that are all lower case, and never have names that differ only in their capitalization.
 
 [source](https://style.tidyverse.org/files.html)
 
