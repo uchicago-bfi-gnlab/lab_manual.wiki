@@ -22,7 +22,7 @@ Code and computation
 * [[Bootstrap]]
 
 Github and git
-* [[Github guide]]
+* [[Task and Code Management Guide]]
 * [[git hooks guide]]
 * [[Shortcuts for git (and other) commands]]
 
