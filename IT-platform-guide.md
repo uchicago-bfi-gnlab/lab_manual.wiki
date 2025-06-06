@@ -11,6 +11,7 @@
 
 # overleaf
 * We also sometimes write papers and slides in overleaf
+* Comment threads for work inside firewalls also will sometimes live in Overleaf
 
 # disclosures from Chase
 * Files go in `analysis/input/disclose/<date>/` in `master` branch
