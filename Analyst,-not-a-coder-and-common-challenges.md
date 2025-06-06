@@ -33,7 +33,7 @@ When possible, we prefer path (2) because this allows you to surface parts of yo
 ## Level of polish
 A constant tradeoff in writing code and prose is that having good style is time consuming. How much time to invest in style and polish?
 * For github comments and memos: more time for longer work products, more time where the subject matter is complex. Always proofread memos and material written for appendices of papers.
-* For code: writing sloppy code is called going into ["technical debt"](https://en.wikipedia.org/wiki/Technical_debt). Code that is merged to `main` must follow the [style](https://github.com/ganong-noel/lab_manual/wiki/Code-style-guide) guide (and therefore not be sloppy). Debt has pros and cons. Be thoughtful about whether to go into debt and communicate when you are going into debt. 
+* For code: writing sloppy code is called going into ["tech debt"](https://en.wikipedia.org/wiki/Technical_debt). Code that is merged to `main` must follow the [style](https://github.com/ganong-noel/lab_manual/wiki/Code-style-guide) guide (and therefore not be sloppy). Debt has pros and cons. Be thoughtful about whether to go into debt and communicate when you are going into debt. 
 
 __Tips on Proofreading__
 
