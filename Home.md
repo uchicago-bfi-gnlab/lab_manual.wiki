@@ -11,4 +11,5 @@ We also highly recommend the fantastic manual by Matt Gentzkow and Jesse Shapiro
 * [Code style guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Code-style-guide)
 * [Exhibit guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Exhibit-guide)
 * [ChatGPT guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/ChatGPT-guide)
+* IT Platform guide XXX
 * [Backgrounders guide (private)](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wiki/Backgrounders-guide)
