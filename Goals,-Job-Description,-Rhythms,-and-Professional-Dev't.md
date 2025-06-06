@@ -15,7 +15,7 @@ Work in our lab is guided by five goals:
     * We are trying to uncover patterns about the world that appear across lots of contexts and datasets
     * Uncovering such patterns requires hard work, a willingness to hear criticism, and an openness to being wrong.
 5. _Your professional development_
-    * We are committed to your professional development, regardless of whether you want to do a PhD in economics, work in the public sector or work in the private sector. Alumni of our lab end up in all three places. 
+    * We are committed to your professional development, regardless of whether you want to do a PhD in economics or other graduate school, work in the public sector, or work in the private sector. Alumni of our lab end up in all of these places. 
 
 # Job Description
 * If there’s something you don’t understand, please tell us. We’d much rather teach you about the concept than end up with you unsure if you did the right thing and us unsure if your code is right!
