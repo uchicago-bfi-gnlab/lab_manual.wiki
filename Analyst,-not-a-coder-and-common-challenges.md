@@ -3,14 +3,14 @@
 
 Your job in gnlab is to analyze and answer questions about the world. Writing code is one small piece of answering questions. This might be a change from expectations in places where you have been a research assistant in the past or coursework you might have done. This page provides advice on the non-code aspects of being a successful analyst. 
 
-## Understanding motivation
+## Understanding the objective
 * One of the hardest parts of being an RP is that it is often difficult to understand the bigger picture: Why am I doing this task? How does it fit into the broader project? It is essential that you know the answers to these questions before you start working on the task.
 * We try to communicate context four ways
   * Objective at the top of github ticket
   * Live discussion at standup
   * Weekly meeting
   * Practice runthroughs
-* If we haven't succeeded in explaining the motivation, please ask! A pet peeve of Peter’s from when he was an RP was being assigned work and not understanding how it fit in to the broader picture.
+* If we haven't succeeded in explaining the objective, please ask! A pet peeve of Peter’s from when he was an RP was being assigned work and not understanding how it fit in to the broader picture.
 
 ## Titling exhibits
 
@@ -62,10 +62,7 @@ There are a few recurring types of tasks you will encounter while working in lab
   * The goal for this type of work is to track down which decisions cause the discrepancy between the current and prior results
   * This often requires coordinating with other RAs, or reading past RAs code/output. This is another reason why it's important to comment your code and write clearly (see below)
 
------
-
 ## Written output 
-_We will not discuss this material at the retreat, but use this as a yardstick for your Github comments_
 
 ### Your first comment
 
