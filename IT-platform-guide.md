@@ -28,3 +28,27 @@
   * Correspondence
   * Anything not explicitly allocated to github
 
+# Releases
+
+Rule of thumb: Material being actively being edited lives on github. Read-only material lives in archive folder on Overleaf.
+
+Incoming correspondence like editor and referee letters go in google drive folder for the project. The same is true for meeting notes and to-do list trackers.
+
+## Paper
+
+* Every release goes through the “paper production” process
+* The pull request that merges the `paper_production` branch into master should be tagged with the label `paper_release` 
+
+## Slides
+
+* Every presentation gets a ticket 
+  * whose issue title is the date of the presentation and the location (e.g. 2018-11-02 uillinois)
+  * a "slides" label
+* After presentation, create a pull request
+  * if "main" deck, create a pull request and merge to master
+  * If “one-off” deck, [delete](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository) branch
+* If you want to update a “one-off” deck
+  * go to list of branches (linked above) and restore that branch
+  * make a new branch off the restored branch
+  * merge in changes from master
+
