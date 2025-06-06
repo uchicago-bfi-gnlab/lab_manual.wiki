@@ -23,6 +23,7 @@ Code and computation
 
 Github and git
 * [[Task and Code Management Guide]]
+* [[Pull Requests and Code Reviews]]
 * [[git hooks guide]]
 * [[Shortcuts for git (and other) commands]]
 
