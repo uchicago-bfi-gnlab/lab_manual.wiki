@@ -41,7 +41,8 @@
 * Economics questions 
   * This is relevant for a referee report or understanding something we are doing. For example, [here](https://chat.openai.com/c/5e50d57d-eec9-4b98-99e7-9748b8734055) is a prompt about understanding the difference between a notch and a kink in bunching estimators. Be careful here because it might hallucinate, but in this case it does a very nice job.
 * For all other and more complicated questions, you will have more success searching on Google and looking for StackOverflow results.
-
+### Cross Referencing Studies
+* see [here](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Cross%E2%80%90Referencing-Studies)
 ## Works poorly
 ### Explaining econometrics 
 * GPT can explain a basic difference-in-difference model, but will struggle with anything more complex, often making mistakes. 
