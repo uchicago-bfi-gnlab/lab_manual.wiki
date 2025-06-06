@@ -115,7 +115,7 @@ Here are a few common aspects of what is challenging:
 4. Fixed costs. There are fixed costs to learning about the background that motivates the project and to the lab's highly-involved IT setup. You should feel good about time spent paying these fixed costs.
 
 # Bottom Line: So what makes a good RP
-_written by lab alum Theo Grayer_
+_written by lab alum Theo Grayer as part of 2024 orientation_
 1. _**High Fidelity:**_ we want to know we can trust the output you produce. This means taking the extra time to double check your code, output, and comments; being fluent in and able to defend the methodological choices you have made; and communicating places where numbers are soft and answers are uncertain. 
 2. _**Working toward the bigger picture:**_ our jobs become easier and we think yours become more enjoyable when you are creatively answering research questions rather than completing tasks we define for you. In practice this means focusing on the ticket objective over its checkboxes, proposing and implemented next steps without PI input, and communicating the ways your work influences the larger project. 
 3. _**Being a team player:**_ Sometimes you will be asked to work on things completely orthogonal to the project you are focused on but benefit the lab as a whole. Lab works best when we see this work as equally important and view ourselves as part of a research team rather than a collection of individual researchers.
