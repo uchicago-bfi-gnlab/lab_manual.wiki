@@ -6,7 +6,7 @@ We also highly recommend the fantastic manual by Matt Gentzkow and Jesse Shapiro
 
 ## Required Readings for New RAs:
 * [Goals, Job Description, Rhythms, and Professional Development](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Goals%2C-Job-Description%2C-Rhythms%2C-and-Professional-Dev%27t)
-[Analyst, not a coder and common challenges](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Analyst%2C-not-a-coder-and-common-challenges)
+* [Analyst, not a coder and common challenges](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Analyst%2C-not-a-coder-and-common-challenges)
 * [Jargon](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Jargon)
 * [Github guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Github-guide)
 * [Code style guide](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Code-style-guide)
