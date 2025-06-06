@@ -1,17 +1,20 @@
 # Lab Goals
 
-Work in our lab is guided by four goals:
+Work in our lab is guided by five goals:
 
 1. _Asking policy-relevant research questions_
-    * We ask research questions with clear policy implications for helping people in financial distress.
+    * We ask research questions with clear policy implications.
 2. _A shared understanding of questions_
     * Economics is a lot more fun when you spend time talking through ideas at the whiteboard rather than working on them alone. We spend a lot of time talking with each other and we will endeavor to also spend a lot of time discussing economics with you.
     * At the start of every task we include an objective which explains how the task fits into the larger research project. We believe that doing the best possible job on the task requires understanding how it fits into the larger research project.
-3. _Getting the right answer_
+3. _Collaboration in service of getting the right answer_
     * "Never be the senior person with a secret" This is a saying from the US Navy which we learned from a coworker who is in the naval reserves. Everyone makes mistakes in their code. When you find a mistake in yours or a colleague's (or ours), please let us know.
     * "Where the bodies are buried" Even if there were no coding mistakes, a big challenge for empirical economics is that sometimes statistical results are fragile. We encourage you to think of robustness checks that we have not thought of, implement them, and tell us what you find.
     * "Obligation to dissent" Even if there were no coding mistakes and no statistically fragile results, every research project still has conceptual problems. If you disagree with an analytical choice we have made or a conclusion we have reached, we want to know!
-4. _Your professional development_
+4. _A commitment to excellence_
+    * We are trying to uncover patterns about the world that appear across lots of contexts and datasets
+    * Uncovering such patterns requires hard work, a willingness to hear criticism, and an openness to being wrong.
+5. _Your professional development_
     * We are committed to your professional development, regardless of whether you want to do a PhD in economics, work in the public sector or work in the private sector. Alumni of our lab end up in all three places. 
 
 # Job Description
