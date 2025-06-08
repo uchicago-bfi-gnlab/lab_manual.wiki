@@ -35,6 +35,7 @@ There is some flexibility in work hours. Please let us know in advance if you ne
 * Dates
     * Everyone working in our lab follows the Booth leave policy, which gives four weeks of vacation/personal leave per year (in addition to the [13 university holidays](https://humanresources.uchicago.edu/benefits/timeoff/vacationholidays/universityholidays.shtml)), regardless of whether you are employed through Booth or BFI. We encourage you to use this leave. You also have two weeks of sick leave.
     * Positions in gnlab usually start on June 15 and end on July 1, so as to allow for handoffs between different cohorts
+* [Additional info (private)](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wiki/Gnlab-mechanics#rhythms)
 
 # Professional Development
 * Before you start, we will recommend a few books on writing good code and staying organized as well as a few academic papers related to the topic that you will be working on.
