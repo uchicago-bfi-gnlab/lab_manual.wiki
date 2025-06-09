@@ -54,12 +54,11 @@ Private, see [here](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wik
 12. [Todoist](http://todoist.com/)
 ## Material you might need to set up in the future
 13. Python
-    * Version 3.12.3 is currently used as of April 2024
-        * Note: Other RPs and PIs might have lower versions but they should upgrade 
-    * Install the anaconda distribution (https://www.anaconda.com/download/) 
-    * For the built-in Spyder IDE, refer to  (https://github.com/spyder-ide/spyder) 
-    * Jupyter (https://jupyter.org/install) 
-    * We are open to suggestions on other IDEs to use now that Spyder development has slowed down significantly.
+    * You should install either the Anaconda distribution or create a custom virtual environment
+       * Install the anaconda distribution [here](https://www.anaconda.com/download/). This is the simplest way to set up Python, and recommended unless you want to do something very specific
+       * If you have specific package management needs, you can create your own virtual environment. For more on virtual environments, see [here](https://docs.python.org/3/library/venv.html#module-venv). If you go this route, you first have to install Python. For the latest version, as well as past versions, visit this [link](https://www.python.org/downloads/)
+    * VS Code is the recommended Python IDE. For more details on managing environments in VS Code see [here](https://code.visualstudio.com/docs/python/environments)
+    * Jupyter comes installed with the anaconda distribution, but if you have a virtual environment you have to install it manually. To install it see [here](https://jupyter.org/install)
 14. UChicago Research Computing Cluster
     * Research Computing Center (https://rcc.uchicago.edu/) 
     * Social Science Computing Services (https://sscs.uchicago.edu/; https://sscs.uchicago.edu/faq/)
