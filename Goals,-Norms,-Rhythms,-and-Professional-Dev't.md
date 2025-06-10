@@ -1,4 +1,4 @@
-# Lab Goals
+# Goals
 
 Work in our lab is guided by five goals:
 
@@ -17,7 +17,7 @@ Work in our lab is guided by five goals:
 5. _Your professional development_
     * We are committed to your professional development, regardless of whether you want to do a PhD in economics or other graduate school, work in the public sector, or work in the private sector. Alumni of our lab end up in all of these places. 
 
-# Job Description
+# Norms
 * If there’s something you don’t understand, please tell us. We’d much rather teach you about the concept than end up with you unsure if you did the right thing and us unsure if your code is right!
 * Measure twice, cut once. We would rather have a small amount of output you are sure is correct rather than a lot of output that you are unsure about.
     * Occasionally, we will send you time-sensitive requests. We will do our best to clarify this in our tickets, but please always feel free to ask about the timeline for a project or a request.
