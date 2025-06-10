@@ -2,7 +2,7 @@
 
 Starting at gnlab
 
-* [[Goals, Job Description, Rhythms, and Professional Dev't]]
+* [[Goals, Norms, Rhythms, and Professional Dev't]]
 * [[Analyst, not a coder and common challenges]]
 * [[For UChicago Undergraduates]]
 
