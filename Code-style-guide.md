@@ -44,6 +44,10 @@
 * By "the data" we mean the dots or bars that are plotted, not the microdata
 * We recommend that you write a `csv` for any plot which is merged to `main`, used in the main stack of a slide deck, or when it takes a long time to re-run the underlying code
 
+## Stable paths
+* Code should be easily movable between computers as well as scripts.
+* Use one directory/folder to store all gnlab repos. This folder should be called `repo`, and should be in your Home directory if you're on Mac and in your Documents directory if you're on PC. Then, for example, if you're working in the `rdfo` repo and use the file path `"~/repo/rdfo/"`, it will reference the correct folder on everyone's machine. 
+
 ## File names
 * File names should be meaningful and end in .R. Avoid using special characters in file names - stick with numbers, letters, -, and _.
 * In most cases, we don't add dates to file names
@@ -97,29 +101,6 @@ The script `prelim.R` maintained in gnlab's template repo `template_repo` (link 
 * `test_equal_stat`
 * `winsor`
 * `save_animation`
-
-#### Stable paths in R
-* Code should be easily movable between computers as well as Rmd and R scripts.
-* Use one directory/folder to store all gnlab repos. Peter usually calls this folder `repo`. 
-* JS: I think the bullet below is out-of-date and faulty. An easier, equally stable solution is to  create the `repo` folder in your Home directory if you're on Mac and in your Documents directory if you're on PC. Then, for example, if you're working in the `rdfo` repo and use the file path `"~/repo/rdfo/"`, it will reference the correct folder on everyone's machine. 
-* Use `rprojroot` to determine where the base directory of your repo is.
-   * Your R working directory needs to be "inside" the repo to find the proper root file. In a script that means you
-   will have a code block such as:
-      ```{r}
-      if (Sys.getenv()[["USER"]] == "peterganong") {
-        setwd("~/repo/strategic/")
-      } else {
-        setwd("~/gnlab/strategic/")
-      }
-      ```
-   * relative paths can be built off the repo using a helper function such as:
-      ```{r}
-      make_path <- rprojroot::is_git_root$make_fix_file()
-      out_path <- make_path("analysis/build/structural_model_fortran/")
-      ```
-   * Throughout your code use the variables storing the path to refer to files
-* Use a `config.yml` file to manage paths outside of the repo.
-([more details](https://github.com/ganong-noel/one_offs/issues/4#issuecomment-452458928).)
 
 #### Positional indexing to copy over a base rate:
 * A clear way to do this is to use the `which()` function and use a condition to identify the observation you're looking for.
