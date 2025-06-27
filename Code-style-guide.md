@@ -46,7 +46,8 @@
 
 ## Stable paths
 * Code should be easily movable between computers as well as scripts.
-* Use one directory/folder to store all gnlab repos. This folder should be called `repo`, and should be in your Home directory if you're on Mac and in your Documents directory if you're on PC. Then, for example, if you're working in the `rdfo` repo and use the file path `"~/repo/rdfo/"`, it will reference the correct folder on everyone's machine. 
+* Use one directory/folder to store all gnlab repos. This folder should be called `repo`, and should be in your Home directory if you're on Mac and in your Documents directory if you're on PC. Then, for example, if you're working in the `rdfo` repo and use the file path `"~/repo/rdfo/"`, it will reference the correct folder on everyone's machine.
+* Paths to input and output folders should be hardcoded at the start of relevant scripts. This makes them easy to change e.g. during a PR when paths no longer point to issue folders.
 
 ## File names
 * File names should be meaningful and end in .R. Avoid using special characters in file names - stick with numbers, letters, -, and _.
