@@ -23,6 +23,7 @@
 * We write papers and slides in overleaf
 * Comment threads for work inside firewalls also will sometimes live in Overleaf
   * All such threads live inside an appropriate issue folder named `gh_issue_XXX_brief_description` for GitHub tickets, and `jira_issue_XXX-brief_description` for JIRA ones. No lone `.tex` files.
+* Note about dynamic referencing: exhibits or equations should be referenced as. e.g., `tab:brief_description`
 * Overleaf has a hard limit of 2000 files. If this is gating, go back to old output and see if you can delete anything. Before doing so, ensure that any `.tex` memo using exhibits that you are deleting is saved as a PDF and put in an `archive` subfolder inside the issue folder.
 
 # Lyx
