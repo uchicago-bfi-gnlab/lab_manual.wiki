@@ -1,4 +1,4 @@
-Welcome to the gnlab wiki!
+Welcome to the GNlab wiki! (G = Ganong, N = Noel)
 
 There are a small number of documents which are not publicly shared. If you are a gnlab member, you can access those on the [internal wiki](https://github.com/ganong-noel/lab_manual_private/wiki).
 
