@@ -50,3 +50,4 @@ Not hard and fast rules, but excessive violations should be flagged
 * No acronyms
 * Author names: write out <= 2 names. For > 2, use et al.
 * Have a button at the end of each section to allow you to jump to the conclusion slide
+* See Jesse Shapiro guide [here](https://shapiro.scholars.harvard.edu/sites/g/files/omnuum7731/files/shapiro/files/applied_micro_slides.pdf) for other guidelines
