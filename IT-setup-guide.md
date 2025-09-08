@@ -35,6 +35,7 @@ Private, see [here](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wik
     * Install Git LFS (https://help.github.com/en/articles/installing-git-large-file-storage)
     * Activate two factor for Github
     * [Add a profile picture](https://help.github.com/en/articles/personalizing-your-profile)
+    * [Request access for Github Copilot] (https://github.com/settings/copilot/features)
 8. Google Workspace using your UChicago CNetID
     * You should now have automatic access to all the G Suite packages!
     * Activate two factor
