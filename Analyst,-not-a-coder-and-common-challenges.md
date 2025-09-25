@@ -111,7 +111,7 @@ Becoming an RP is a new and different challenge from what you have done before.
 Here are a few common aspects of what is challenging:
 1. There is no syllabus for research. When you are assigned a task in a class, the professor (hopefully) has a clear idea of what the answer is. In research, by definition we don't know the answer. Often we don't even know what the right question is! As such, we often will ask the wrong question or suggest next steps that turn out to be impractical. 
 2. Ask more questions. We expect you to ask lots of questions as do your peer RAs; it is hard to do good work (at least in the collaborative approach that our lab takes) without asking questions.
-3. Your time is a scarce resource. If a suggested task is taking excessive effort, we would not want you to push through at all costs. Instead, ask clarifying questions and propose alternative ways to achieve the objective. 
+3. Do not finish an assigned task at all costs; your time is a scarce resource. If a suggested task is taking excessive effort, we would not want you to push through at all costs. Instead, ask clarifying questions and propose alternative ways to achieve the objective. 
 4. Sometimes you might go too fast. We expect you to go slow and check your work. For example, write unit tests and communicate what those tests were your readout.
 5. Fixed costs. There are fixed costs to learning about the background that motivates the project and to the lab's highly-involved IT setup. You should feel good about time spent paying these fixed costs.
 
