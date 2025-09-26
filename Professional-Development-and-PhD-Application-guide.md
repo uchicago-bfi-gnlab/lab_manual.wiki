@@ -1,6 +1,6 @@
 This document describes how we do two-way feedback and support you in your growth beyond gnlab. It draws heavily on gslab’s PhD Application [document](https://github.com/gentzkow/lab-manual/wiki/PhD-Applications).
 
-We are interested in helping your professional growth whether that is a PhD in economics, another advanced degree, or public service. 
+We are interested in helping your professional growth whether that is a PhD in economics, another advanced degree, work in the private sector, or public service. 
 
 Even if your primary goal is to do a PhD, we will ask you to spend some time thinking about what you will do if you do not enroll in a PhD program.
 
