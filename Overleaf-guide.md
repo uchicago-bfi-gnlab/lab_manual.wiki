@@ -1,5 +1,12 @@
 # Overleaf memos
 
+Some work that would usually be done in JIRA (for projects behind a firewall where we do not have access to GitHub) is instead done in overleaf. This is especially true for work that:
+
+* Involves a PI other than Peter or Pascal
+* Requires a large amount of math
+
+The purpose of this guide is to outline practices that allow us to best replicate the flow of GitHub/JIRA within Overleaf.
+
 ## 1. Set-up
 
 Each project will have an overleaf project with a `main.tex` file including `\usepackage[subpreambles=true]{standalone}` and an input folder for inputs that need to be sent to Chase for disclosure. Create a folder within the project named issue_XXX_short_name (same name as issue branch). Within your issue folder, create an input folder and `.tex` file for your memo. Include `\documentclass[class=article, crop=false]{standalone}` at the top of the memo. You can input your figures and tables from the input folder using the `input{}` function in LaTeX.
