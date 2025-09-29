@@ -6,7 +6,7 @@ Each project will have an overleaf project with a main.tex file including `\usep
 Although you can look through version history in Overleaf, it isn't explicitly linked to version control, like posting a comment in Git. Thus, it is important to track and push the coding changes you're making to your memo to the associated branch and make a brief comment at least once a week in the Git ticket posting any figures/tables and linking to the commits with changes.
 
 ## 3. Getting Feedback
-It is important to clarify where in the memo the PI needs to provide feedback. In your EOD message, make sure to include a longer description clarifying what is ready for review within the memo. You can also use %__ to NNN or GGG within the memo and note in your message that sections needing feedback are tagged in this way.
+Try to mirror the comment structure of GitHub within your Overleaf ticket. Each day's comment should be a separate section labeled with the date and yourself to PI (e.g. 2025-09-29 GR to GGG). The PI should respond in a separate section. It is important to clarify where in the memo the PI needs to provide feedback. In your EOD message, make sure to include a longer description clarifying what is ready for review within the memo. You can also use %__ to NNN or GGG within the memo and note in your message that sections needing feedback are tagged in this way.
 
 ## 4. Tips
 1. To make comments that you can fold (using % does not enable this functionality), include `\usepackage{comment}` in the preamble and wrap your comment you want to fold in `begin{comment}` and `end{comment}`. This is a good way to save old comments and conversations without having them take up too much space in your memo.
