@@ -1,3 +1,7 @@
+# Next hiring cycle
+
+We are planning to hire undergraduates to work part-time for the winter quarter on a project quantifying the value of pre-registration in non-experimental empirical analyses. This ad will be posted to handshake by mid-December.
+
 # What we look for when hiring
 
 If we are hiring for a summer position, an ad will be posted on Handshake together with the other BFI summer RA positions. In 2025, this ad went live in mid-March and had a submission deadline of March 24. Data tasks were sent and interviews were done in early April.
