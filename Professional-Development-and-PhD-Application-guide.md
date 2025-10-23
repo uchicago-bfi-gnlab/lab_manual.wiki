@@ -93,7 +93,7 @@ PhD applications generate a large volume of emails to those writing reference le
 
 Please create a google sheet in your application folder where each row is a school, one column is school name, one column is application deadline, and one column is whether the letter has been uploaded (to be updated by our assistant). 
 
-If Peter is writing you a letter, you should use the email address [ganong_recs@uchicago.edu](mailto:ganong_recs@uchicago.edu) and you should share the spreadsheet with Cynthia Taylor (c-taylor3@uchicago.edu). Be sure to provide edit privileges to Cynthia.
+If Peter is writing you a letter, you should use the email address [ganong_recs@uchicago.edu](mailto:ganong_recs@uchicago.edu) and you should share the spreadsheet with Crystall Dooley ([dooleyc@uchicago.edu](mailto:dooleyc@uchicago.edu)). Be sure to provide edit privileges to Crystall.
 
 If Pascal is writing you a letter, ask him what email address to use and with whom the spreadsheet should be shared.
 
