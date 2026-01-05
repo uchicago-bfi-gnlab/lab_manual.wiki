@@ -117,12 +117,12 @@ Comments to a GitHub ticket may frequently include tables as a useful summary of
 
 ### Useful resources
 
-* Intro to Git: [here](https://philchodrow.github.io/cos_2017/1_terminal_and_git/Introduction%20to%20git.pdf).
-* Using Git from the command line: [here](https://www.codecademy.com/articles/git-setup) and [here](https://www.codecademy.com/articles/command-line-setup).
-* [How to](https://medium.com/@kcmueller/delete-local-git-branches-that-were-deleted-on-remote-repository-b596b71b530c) delete branches on local which have been deleted from remote.
-* Hand-holding Git basics tutorials: [here](https://classes.cs.uchicago.edu/archive/2017/fall/12100-1/labs/lab1_git/) and [here](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/).
-* [Visualizations](http://marklodato.github.io/visual-git-guide/index-en.html) of more advanced Git commands.
-* To search for something across all branches, use: `git log --all -- '**/file_name'`.
+* [Learn Git Branching](http://learngitbranching.js.org) is Peter's preferred way to teach git. 
+* Specific git commands
+    * `intro4` at the link above has the best explanation of rebasing Peter has seen
+    * [How to](https://medium.com/@kcmueller/delete-local-git-branches-that-were-deleted-on-remote-repository-b596b71b530c) delete branches on local which have been deleted from remote.
+    * [Visualizations](http://marklodato.github.io/visual-git-guide/index-en.html) of more advanced Git commands.
+    * To search for something across all branches, use: `git log --all -- '**/file_name'`.
 
 ### gnlab's template repo
 * Our lab's template repo `template_repo` can be found [here](https://github.com/ganong-noel/template_repo).
