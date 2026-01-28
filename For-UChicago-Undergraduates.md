@@ -1,6 +1,6 @@
 # Next hiring cycle
 
-We are planning to hire undergraduates to work part-time for the winter quarter 2026 on a project quantifying the value of pre-registration in non-experimental empirical analyses. Please do not email us about this position; it will be posted to handshake before Thanksgiving.
+We are planning to hire undergraduates to work in summer 2026. The ad should be posted to handshake some time in February.
 
 # What we look for when hiring
 
