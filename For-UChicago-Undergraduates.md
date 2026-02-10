@@ -25,6 +25,8 @@ We occasionally hire undergraduates for part-time work during the academic year,
 ### Deadlines, schedule changes, time estimates
 * In doing research, it's important to communicate around deadlines
   * Making sure PIs know what your priority is and have an estimate, even if wrong, of time until completion is the goal
+  * If you have done the work, you should record that somehow (github is preferable)
+  * If you have not done the work, communicate that you didn't do it and why you didn't do it; this avoid PIs or other RAs searching to see if work was done.
 * Timely communication and checking for timing switches is important
   * Meetings will often move around and making note of new timings and communicating promptly around meeting times and any slack messages during the day is important
 * Time estimates on work will likely be quite wrong, but they are still valuable
