@@ -70,6 +70,7 @@ These guidelines apply across platforms both inside and outside any firewalls.
 ## Branch and Directory Structure
 
 * We try to follow the directory structure used by `gslab`. They published a template [here](https://github.com/gslab-econ/template).
+* Issue branches are numbered using three digits including zeros, so issue 1 is `issue_001_issue_description`
 * When you create a new issue branch, create a folder with the same name as the branch, i.e. `issue_XXX_issue_description/` with `input`, `source`, and `release` subfolders. All new inputs, scripts, and output should be housed in these subfolders. If/when it's time to merge to the `main` branch, migrate the subset of material needed to producing paper output of the ticket to the equivalent `analysis` subfolders and check that paths don't break.
 * Commit messages begin with the associated issue number (`#XXX` in GitHub, `[PROJECTNAME-XXX]` in JIRA).
 
