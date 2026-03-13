@@ -1,5 +1,7 @@
 Welcome to the GNlab wiki! (G = Ganong, N = Noel)
 
+Our tools for agentic coding can be found in our [template_repo](https://github.com/uchicago-bfi-gnlab/template_repo)
+
 There are a small number of documents which are not publicly shared. If you are a gnlab member, you can access those on the [internal wiki](https://github.com/ganong-noel/lab_manual_private/wiki).
 
 We also highly recommend the fantastic manual by Matt Gentzkow and Jesse Shapiro [here](https://github.com/gentzkow/lab-manual/wiki). Many of the items in our guide build off that manual.
