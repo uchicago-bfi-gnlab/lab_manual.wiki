@@ -1,4 +1,4 @@
-Welcome to the GNlab wiki! (G = Ganong, N = Noel)
+Welcome to the GNlab wiki! (G = [Ganong](https://voices.uchicago.edu/ganong/research/), N = [Noel](https://voices.uchicago.edu/noel/research/))
 
 Our tools for agentic coding can be found in our [template_repo](https://github.com/uchicago-bfi-gnlab/template_repo)
 
