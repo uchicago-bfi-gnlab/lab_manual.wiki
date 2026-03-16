@@ -1,12 +1,14 @@
 # Next hiring cycle
 
-We are planning to hire undergraduates to work in summer 2026. The ad should be posted to handshake some time in February.
+Applications are closed for summer 2026.
+
+We will likely hire undergraduates in fall 2026 for a part-time role in winter quarter 2027. The ad will be posted to handshake.
+
+We will likely hire an undergraduate for summer 2027. If we are hiring, an ad will be posted on Handshake together with the other BFI summer RA positions. In 2026, we posted an ad in February and had a submission deadline of March 11. Data tasks were sent and interviews were done in late March.
 
 # What we look for when hiring
 
-If we are hiring for a summer position, an ad will be posted on Handshake together with the other BFI summer RA positions. In 2025, this ad went live in mid-March and had a submission deadline of March 24. Data tasks were sent and interviews were done in early April.
-
-Our ad for a summer 2025 RAship received over 100 applications. We screened applications in three steps:
+Our ad for a summer 2026 RAship received over 40 applications. We screened applications in three steps:
 1. We reviewed transcripts looking for students who had taken hard classes in economics, computer science, physics, math, and statistics and gotten excellent grades in those classes. 
 2. We sent ten applicants a task using data from the Survey of Consumer Finances. The task takes a few hours. 
 3. We invited the applicants with the strongest tasks to an interview where we discuss their research interests, a paper we had written, and some data brainteasers.
