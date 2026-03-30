@@ -7,7 +7,7 @@ Starting at gnlab
 * [[For UChicago Undergraduates]]
 
 Advice for doing research
-* [[ChatGPT guide]]
+* [[ChatGPT guide (LEGACY)]]
 * [[Memo writing guide]]
 * [[Advice on exploratory work]]
 
