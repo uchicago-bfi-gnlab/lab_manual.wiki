@@ -12,6 +12,8 @@
   - Commit changes.
 * Check for errors using ChatGPT
   - (At least through June 1 2025) Paste the final version of the code into ChatGPT and ask it to perform a code review. Make any changes you agree with.
+* Add assert statements.
+  - During exploration and initial work on a branch, it often makes sense to use unit tests like print statements that don't have strict assert statements that will stop the code if something changes. However, once we are merging in code, we want to have a "screenshot" of where the code was at that time, especially for builds. When creating a PR for code, it is essential to replace print statements with assert statements that will stop the code running if something changes like row counts. 
 
 ## Creation (at github.com)
 * Navigate to `Pull requests` from the top menu, then click new pull request. 
