@@ -1,10 +1,8 @@
 # Next hiring cycle
 
-Applications are closed for summer 2026.
-
 We will likely hire undergraduates in fall 2026 for a part-time role in winter quarter 2027. The ad will be posted to handshake.
 
-We will likely hire an undergraduate for summer 2027. If we are hiring, an ad will be posted on Handshake together with the other BFI summer RA positions. In 2026, we posted an ad in February and had a submission deadline of March 11. Data tasks were sent and interviews were done in late March.
+We will likely hire an undergraduate for summer 2027. If we are hiring, an ad will be posted on Handshake together with the other BFI summer RA positions. We would likely have an application submission deadline of mid-February.
 
 # What we look for when hiring
 
