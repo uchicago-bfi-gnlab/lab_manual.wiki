@@ -8,7 +8,7 @@
   - Commit changes.
 * Clean code.
   - Refactor the code to produce just the desired outputs and no others.
-  - Run `styler` on all scripts that will be in the PR. After, rerun everything to make sure `styler` didn't break anything.
+  - Code should follow the relevant R or Python style guide. 
   - Commit changes.
 * Check for errors using ChatGPT
   - (At least through June 1 2025) Paste the final version of the code into ChatGPT and ask it to perform a code review. Make any changes you agree with.
@@ -47,7 +47,7 @@ Anything else you want the pull request reviewer to know
 Every pull request should clarify: (i) whether the goal is replication or correctness and (ii) time estimate.
 
 ## For replication
-* Verify that the submitter ran `styler` on every script in the PR. If not, ask them to run it and commit the styled code. 
+* Verify that code style is followed. 
 * Verify that the deliverable is clear, complete, and conforms to the standards above
 * Verify that the files committed to the repository conform to our organizational and code style rules
   * It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review.
