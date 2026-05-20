@@ -28,10 +28,11 @@ Work in our lab is guided by five goals:
 
 # Rhythms
 * In general, we expect you to be working Monday through Friday for 9 hours per day (including a lunch break). 
-There is some flexibility in work hours. Please let us know in advance if you need to adjust your schedule.
+    * Usually we do a daily stand-up at 8:40AM where everyone discusses what they are working on and asks questions.
+    * We typically have three in-person days per week for which you should arrive by standup and stay until the end of the day.
+    * There is some flexibility in work hours. Please let us know in advance if you need to adjust your schedule.
     * Occasionally, we will ask you to work longer than normal hours (evenings and weekends). However, longer hours are the exception rather than the norm in our lab and we will try to communicate clearly ahead of time when extra effort will be useful. We won't expect you to be on-site outside of normal business hours.
     * You are welcome to attend a seminar once or twice a week or audit a class, and usually can take a class for credit as well.
-    * Usually we do a daily stand-up at 8:40AM where everyone discusses what they are working on and asks questions.
 * Dates
     * Everyone working in our lab follows the Booth leave policy, which gives four weeks of vacation/personal leave per year (in addition to the [13 university holidays](https://humanresources.uchicago.edu/benefits/timeoff/vacationholidays/universityholidays.shtml)), regardless of whether you are employed through Booth or BFI. We encourage you to use this leave. You also have two weeks of sick leave.
     * Positions in gnlab usually start on June 15 and end on July 1, so as to allow for handoffs between different cohorts
