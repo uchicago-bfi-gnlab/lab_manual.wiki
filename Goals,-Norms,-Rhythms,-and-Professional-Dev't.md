@@ -29,7 +29,7 @@ Work in our lab is guided by five goals:
 # Rhythms
 * In general, we expect you to be working Monday through Friday for 9 hours per day (including a lunch break). 
     * Usually we do a daily stand-up at 8:40AM where everyone discusses what they are working on and asks questions.
-    * We typically have three in-person days per week for which you should arrive by standup and stay until the end of the day.
+    * We typically have three in-person days per week for which you should arrive by standup and stay until 4PM.
     * There is some flexibility in work hours based on your needs or work needs (e.g. nursing a build). Please let us know in advance if you need to adjust your schedule.
     * Occasionally, we will ask you to work longer than normal hours (evenings and weekends). However, longer hours are the exception rather than the norm in our lab and we will try to communicate clearly ahead of time when extra effort will be useful. We won't expect you to be on-site outside of normal business hours.
     * You are welcome to attend a seminar once or twice a week or audit a class, and usually can take a class for credit as well.
