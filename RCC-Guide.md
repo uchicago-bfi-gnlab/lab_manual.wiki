@@ -7,7 +7,7 @@ Your main reference for RCC documentation is the [RCC user guide](https://docs.r
    - Although `git-lfs` is installed by default on the repo, you may need to `git lfs pull` in repos that use `git-lfs`
    - Note that you cannot permanently log into your github account in the RCC. Every time you clone, pull, or push something in the RCC, you will be prompted for your github username and password. In the password field, provide your secure access token.
 4. You are now in a login node in the RCC. This node is _not_ where you will run jobs. You can set up your Python and R environments and packages form here.
-   - To start Python, type `module load python` in your login node, and then create your environment form there. For an example environment, you can copy the RDFO environment from `rdfo_env.yml`.
+   - To start Python, type `module load python` in your login node, and then create your environment from there. For an example environment, you can copy the RDFO environment from `rdfo_env.yml`.
    - Midway has a number of R packages pre-installed. Note that you are not able to update packages from within an interactive session. Instead, launch an R session from a login node, and install packages there as needed. e.g. to update dplyr
 ``` 
 module load R
