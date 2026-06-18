@@ -3,7 +3,7 @@ Your main reference for RCC documentation is the [RCC user guide](https://docs.r
 ## Getting started
 1. Request an account [here](https://rcc.uchicago.edu/accounts-allocations/request-account). Your account should be associated with `pi-ganong`.
 2. Connect to the RCC (`midway2` will be your default if you are using Peter's allocation) using SSH as described [here](https://docs.rcc.uchicago.edu/connection/ssh/main/?h=ssh)
-3. Clone the repo in your SSH session ([GiHub guide](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)).
+3. Clone the repo in your SSH session ([SSH guide](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)).
    - Although `git-lfs` is installed by default on the repo, you may need to `git lfs pull` in repos that use `git-lfs`
    - Note that you cannot permanently log into your github account in the RCC. Every time you clone, pull, or push something in the RCC, you will be prompted for your github username and password. In the password field, provide your secure access token.
 4. You are now in a login node in the RCC. This node is _not_ where you will run jobs. You can set up your Python and R environments and packages form here.
