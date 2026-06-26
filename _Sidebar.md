@@ -19,6 +19,7 @@ Code and computation
 * [[Consumption model guide]]
 * [[Simulation techniques]]
 * [[Bootstrap]]
+* [[Box]]
 
 Github and git
 * [[Task and Code Management Guide]]
