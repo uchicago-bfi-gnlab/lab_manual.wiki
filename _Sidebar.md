@@ -19,7 +19,7 @@ Code and computation
 * [[Consumption model guide]]
 * [[Simulation techniques]]
 * [[Bootstrap]]
-* [[Box]]
+* [[Using Box for Large File Storage]]
 
 Github and git
 * [[Task and Code Management Guide]]
