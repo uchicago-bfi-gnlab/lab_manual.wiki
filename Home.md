@@ -2,7 +2,7 @@
 
 GNlab consists of two full-time PIs (G = [Ganong](https://voices.uchicago.edu/ganong/research/), N = [Noel](https://voices.uchicago.edu/noel/research/)) and four full-time predocs. We often also hire UChicago undergrads and PhD students for the summer or part-time. 
 
-Our lab is built around a high degree of in-person collaboration. We typically are together in-person three days a week and also have near-daily standup.
+Our lab is built around a high degree of in-person collaboration. We typically are together in-person three days a week and also have near-daily standup. [More on lab goals](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Goals%2C-Norms%2C-Rhythms%2C-and-Professional-Dev%27t)
 
 ## Alumni
 
