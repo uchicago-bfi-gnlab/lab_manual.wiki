@@ -17,7 +17,7 @@ Here are three examples of papers written by our alumni:
 
 Every fall we host a conference for alumni to come back and present on their academic research as well as their policy work (last year we had a talk about using data to improve CTA bus operations). 
 
-  ![original-E3C6786C-397C-4979-9B97-46C3E8184578 (1)](https://github.com/user-a
+![original-E3C6786C-397C-4979-9B97-46C3E8184578 (1)](https://github.com/user-a
   ttachments/assets/3b525678-75f4-4596-abba-10e8038addfb)
 
 ^photo from our 2024 conference + [more](https://www.icloud.com/sharedalbum/#B1oGqkRUiJPqSLM) photos. We also had a conference in 2025 but we didn't take a good photo.
