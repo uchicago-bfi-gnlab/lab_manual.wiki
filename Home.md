@@ -9,9 +9,9 @@ Our lab is built around a high degree of in-person collaboration. We typically a
 Many of our alumni go on to PhDs in economics, although some work in the private sector or the public sector.
 
 Here are three examples of papers written by our alumni:
-* [Credit When You Need It](https://www.nber.org/papers/w32845) (Xian Ng)
-* [Build What and for Whom? The Distributional Effects of Housing Supply](https://www.dropbox.com/scl/fi/2psxx9fksb4r6gz4xl5ph/JMP_housing_supply_Lei_Ma.pdf?rlkey=ussnk5si1wifc1hkaf85v7b3o&dl=0) (Lei Ma)
-* [Retention or Regressivity? The Empirical Effects of 401(k) Vesting Schedules](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4876231) (Guillermo Carranza) 
+* [Credit When You Need It](https://www.nber.org/papers/w32845) (Xian Ng, revise and resubmit at the American Economic Review)
+* [Build What and for Whom? The Distributional Effects of Housing Supply](https://www.dropbox.com/scl/fi/2psxx9fksb4r6gz4xl5ph/JMP_housing_supply_Lei_Ma.pdf?rlkey=ussnk5si1wifc1hkaf85v7b3o&dl=0) (Lei Ma, revise and resubmit at the American Economic Review)
+* [Retention or Regressivity? The Empirical Effects of 401(k) Vesting Schedules](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4876231) (Guillermo Carranza, revise and resubmit at the Journal of Finance) 
 
 ### Conference
 
