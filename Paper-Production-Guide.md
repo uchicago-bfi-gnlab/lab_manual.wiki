@@ -360,7 +360,7 @@ _This task done by an RA with Chase data access_
 - [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
 
 
-# Paper_production README [AI amenable]
+# Paper_production README [Mixed]
 
 _This task is often done more than once because some code lives in various restricted environments_
 
