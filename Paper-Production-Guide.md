@@ -6,34 +6,44 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 
 ## Notes for production supervisor
 
-- One or more RPs will be assigned to supervise production. The supervisor is in charge of implementing the process, which includes the following tasks:
-  - Create a main `paper_production` branch. 
-  - Create github issues for each task and add to the project board. Note that a task should be a unit of work *and* a person. For example, when we split FACT to be done across two RAs, we should split the issue ticket in two.
-  - Keep track of each task and its completion status. It may be useful to have a "main" paper production issue with a table that tracks each task, issue number, task name, task lead and assignees, status, and priority.
-- Each production tasks should branch off the `paper_production` branch using standard gnlab procedure. Naming follows `issueXXX_taskname` convention
-- After a task is completed, the issue should be moved for PI review, and then the task branch `issueXXX_taskname` should be merged back into `paper_production` branch. PG/PN might do this merge themselves during review.
-  - If you get a merge conflict and choose to resolve it in a text editor, it's _really_ important to be careful with what text editor you use. Some editors delete trailing white spaces which will wreak havoc on the formatting in lyx. We suggest using Visual Studio Code.
-    - If you accidentally do delete trailing white spaces, it's helpful but not sufficient to use the diff in Github to see where errors might have been introduced. You should also look at the spacing around citation/exhibit references, sticky notes, quotation marks, italicized words, and math.
+One RP will be assigned to supervise production. They should
+- Create github issues for each task and add to the project board. Note that a task should be a unit of work *and* a person. For example, when we split FACT to be done across two RAs, we should split the issue ticket in two.
+- Keep track of each task and its completion status. It may be useful to have a "main" paper production issue with a table that tracks each task, issue number, task name, task lead and assignees, status, and priority.
 - DAILY TASK: Supervisor should send a daily update on Slack about the current status of paper production, and dependencies across tickets
+
+_If the paper is tracked via git_
+
+- Create a main `paper_production` branch 
+- Each production task should branch off the `paper_production` branch using standard gnlab procedure. Naming follows `issueXXX_taskname` convention
+- After a task is completed, the issue should be moved for PI review on the project board, and after it is reviewed then the task branch `issueXXX_taskname` should be merged back into `paper_production` branch.
+- If you get a merge conflict and choose to resolve it in a text editor, it's _really_ important to be careful with what text editor you use. Some editors delete trailing white spaces which will wreak havoc on the formatting in lyx. We suggest using Visual Studio Code.
+- If you accidentally do delete trailing white spaces, it's helpful but not sufficient to use the diff in Github to see where errors might have been introduced. You should also look at the spacing around citation/exhibit references, sticky notes, quotation marks, italicized words, and math.
 
 ## Additional notes (for everyone working on paper production)
 
-- Most of the tasks are written around identifying problems. However, when you do identify a problem, please also propose a solution if possible. 
-- References below to “the paper” apply also to the online appendix and any other document that we are planning to circulate externally, unless otherwise noted.
-- Attach deliverables (comments or PDFs) to the relevant GitHub task and notify PG/PN with an @ reference. If working on a tight deadline, please notify through slack or e-mail. Changes that PN/PG do not need to review should be linked to via a GitHub commit link.
-- When deliverables may require PN/PG to make edits, please indicate in the GitHub issue comment the name of the branch in which these edits should be made.
-- For any task with multiple RAs and a single PDF deliverable, create a separate github issue for each RA. The task lead is responsible for pulling together comments from different RAs into a single document and can exercise discretion combining / editing comments/eliminating duplicates in the process.
-- When working on a task, if you discover issues relevant to a different task, raise and log it in the github issue for that task,
-- For any task where there are clear typos/ errors to be made that you are 100% confident we would want to correct, coordinate and implement these comments without PI review
-- RAs should only spend time making the final deliverable that PN/PG will review clear and concise. Documents circulated only among RAs should not be made "pretty."
+- **Be a problem solver**
+    - Most of the tasks are written around identifying problems. However, when you do identify a problem, please also propose a solution if possible. 
+    - When working on a task, if you discover issues relevant to a different task, raise and log it in the github issue for that task.
+- **Allocate your and our attention thoughtfully**
+    - For any task where there are clear typos/ errors to be made that you are 100% confident we would want to correct, coordinate and implement these comments without PI review
+    - RAs should only spend time making the final deliverable that PN/PG will review clear and concise. Documents circulated only among RAs should not be made "pretty."
+     - Attach deliverables (comments or PDFs) to the relevant GitHub task and notify PG/PN with an @ reference. If working on a tight deadline, please notify through slack or e-mail.
+- **Scope** References below to “the paper” apply also to the online appendix and any other document that we are planning to circulate externally, unless otherwise noted.
 - An entire round of production should take no more than one week of work for 3-4 RAs.
+
+# AI vs Human
+- Tasks below are categorized as "AI Amenable", "Human centric", or "Mixed". 
+    - For "AI Amenable" tasks, our default position is that the AI can reliably do this task, but you should still spot check output
+    - For "Human centric" tasks, as of June 2026, we found that heavy reliance on AI was more effort that having a human be the primary person doing the work.
+- It is useful to give AI the .tex document, rather than the pdf because then it has access to the underlying table and figure labels, which makes referring to exhibits much easier. 
 
 # Tasks 
 
 ## Paper_production STABLE - Check code stability
 
 **Work Allocation**
-- 2 hours (1 RA)
+
+TBD
 
 **Tasks**
 - [ ] Turn on package management software (`checkpoint` for R, TBD for Python) and ensure that results are unchanged.
@@ -42,7 +52,8 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 ## Paper_production PRELIM - Double-check code & Analysis
 
 **Work Allocation**
-- 4 hours (1 RA)
+
+TBD
 
 **Tasks**
 - [ ] Make sure STABLE task is done
@@ -56,7 +67,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 
 **Work Allocation**
 
-- 8 hours (1 RA)
+RA to propose based on code base
 
 **Goal**
 - [ ] codebase: confirm that results reported in paper would be unchanged if all externals calls to Google Drive, Dropbox, etc. are pointed to the most recent version 
@@ -68,11 +79,14 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 - [ ] A list of any source/targets specified incorrectly and any directories that need to be re-run.
 - [ ] A revised paper.lyx where the figure and table paths are updated
 
-## Paper_production REF - Check/Update References
+## Paper_production REF - Check/Update References [AI Amenable]
 
 **Work Allocation**
 
-- 8 hours (1 RA)
+Expected Hours | 50% Confidence Interval | # of RAs
+-- | -- | --
+2 | (1 - 4) | 1
+
 
 **Goals**
 
@@ -99,7 +113,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the following t
 - [ ] An updated paper.lyx file with corrected in-text citations and references. Use **track changes** in lyx
 - [ ] A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require PI review.
 
-## Paper_production PROOF for ARS - Proofread spelling, grammar, references, clarity
+## Paper_production PROOF for ARS - Proofread spelling, grammar, references, clarity [Human Centric]
 
 **Work Allocation**
 - Up to 16 hours (1 Academic and Research Specialist)
@@ -130,7 +144,7 @@ _remarks_
 * If you make the same edit in several places (e.g. U.S., semicolons, etc), it is fine to just have a sticky explaining this the first time. This should helpfully save you time.
 * First review the PDF, then review the Lyx. However, please enter edits/comments preferentially in the Lyx document since it is a bit easier for us to address issues efficiently from the Lyx doc
 
-## Paper_production PROOF for RA - Proofread table references, math, spacing
+## Paper_production PROOF for RA - Proofread table references, math, spacing [Mixed]
 
 **Work Allocation**
 - Up to 16 hours (1 RA)
@@ -159,7 +173,7 @@ Note: Use **track changes** in lyx
 - [ ] A single lyx document with tracked changes. Any notes should be in yellow stickies, with your initials to GGG/NNN at the beginning, i.e. “[your initials] to GGG/NNN: I recommend a different word choice here for xx and yy reason”
 - [ ] A single pdf document with any changes/comments that can’t be inputted in lyx clearly marked using Adobe Acrobat’s commenting tools.
 
-## Paper_production FACT - Check all factual claims made in paper
+## Paper_production FACT - Check all factual claims made in paper [Mixed]
 
 **Work Allocation**
 
@@ -202,7 +216,7 @@ NOTE: For ALL changes to lyx text, use **track changes**
 
 - [ ] _factcheck_ Produce a version of `paper.lyx` where every claim is either supported, marked unsupported, or maybe wrong 
 
-## Paper_production DEF - Check sample definitions, variable definitions, empirical specification, model specification
+## Paper_production DEF - Check sample definitions, variable definitions, empirical specification, model specification [Human centric]
 
 **Work Allocation**
 - 8 hours (1 RA)
@@ -214,7 +228,7 @@ NOTE: For ALL changes to lyx text, use **track changes**
 **Deliverables**
 - [ ] A list of any inconsistencies between text and code
 
-## Paper_production AGGREGATION_AND_CR_IN_FIREWALL - Check aggregation standards and code review for Chase
+## Paper_production AGGREGATION_AND_CR_IN_FIREWALL - Check aggregation standards and code review for Chase [AI amenable]
 
 **Work Allocation**
 - 8 hours (1 RA, inside Chase)
@@ -229,10 +243,11 @@ Note: see the confluence page "JPMCI Release Workflow" for details. Eventually w
 - [ ] Any required code review documents
 
 
-## Paper_production SOCIAL - Make annotated plots for social media
+## Paper_production SOCIAL - Make annotated plots for social media [AI amenable]
 
 **Work Allocation**
-- 4 hours (1 RA)
+
+XXX
 
 **Goals**
 * formatting for social media of the paper's key plots following guidelines [here](https://github.com/ganong-noel/ra_manual/wiki/Exhibit-guide)
@@ -242,22 +257,7 @@ Note: see the confluence page "JPMCI Release Workflow" for details. Eventually w
 - [ ] `png` files
 
 
-## Paper_production SOURCE - Check Data Citations and Clearance to Use
-
-**Work Allocation**
-- 4 hours (1 RA)
-
-**Goals**
-- [ ] All data sources are cited following AEA (guidelines)[https://www.aeaweb.org/journals/policies/sample-references]
-- [ ] Any JPMCI data sources (should be in `analysis/input`, might be used in say a model) are also included in an appendix table
-
-**Deliverables**
-
-- [ ] Add missing dataset citations using Zotero
-- [ ] A version of `paper.lyx` where these data sources are included in the bibliography. The citations do not need to be added to the text.
-- [ ] A github comment listing the JPMCI data sources which are missing from appendix table
-
-## Paper_production THANK- Check acknowledgement of comments and funding
+## Paper_production THANK- Check acknowledgement of comments and funding [AI amenable]
 
 **Work Allocation**
 - 4 hours (1 RA)
@@ -273,7 +273,7 @@ Note: see the confluence page "JPMCI Release Workflow" for details. Eventually w
 **Deliverables**
 - [ ] A list of unacknowledged sources of funding and comments.
 
-## Paper_production ORDER - Check float (figs/tables) placements
+## Paper_production ORDER - Check float (figs/tables) placements [AI amenable]
 
 **Work Allocation**
 - 2 hours (1 RA)
@@ -291,7 +291,7 @@ Note: see the confluence page "JPMCI Release Workflow" for details. Eventually w
  - [ ] Produce a list of plots that are not referenced
  - [ ] Produce a list of plots that are referenced in the wrong order, and a suggestion of where they should be
 
-## Paper_production PLOT - Check plots look OK (even in Black & White)
+## Paper_production PLOT - Check plots look OK (even in Black & White) [Human centric]
 
 **Work Allocation**
 - 8 hours (1 RA)
@@ -307,7 +307,7 @@ Note: see the confluence page "JPMCI Release Workflow" for details. Eventually w
 - [ ] Produce a list of plots that you think have legibility issues, fail to follow good guidelines, or are otherwise not acceptable 
 - [ ] Note: If it is easy to modify the plots, the ideal format for suggestions is graphics files attached to the relevant issue illustrating the proposed alternative coloring
 
-## Paper_production MATH- Check theoretical claims in paper
+## Paper_production MATH- Check theoretical claims in paper [TBD]
 
 **Work Allocation**
 - 8 hours each (2 RAs)
@@ -345,7 +345,7 @@ _task for a PI_
 - [ ] A revised slide deck with figures and tables as they appear in the paper
 - [ ] A list of places where the interpretation of a figure or table appears to have changed (e.g. such that the sentence we would say in the voiceover is different)
 
-## Paper_production CLEANUP_IN_FIREWALL
+## Paper_production CLEANUP_IN_FIREWALL 
 
 _This task done by an RA with Chase data access_
 
@@ -360,7 +360,7 @@ _This task done by an RA with Chase data access_
 - [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
 
 
-# Paper_production README
+# Paper_production README [AI amenable]
 
 _This task is often done more than once because some code lives in various restricted environments_
 
@@ -370,6 +370,23 @@ _This task is often done more than once because some code lives in various restr
 - [ ] "tag" the final commit (github instructions [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/managing-commits/managing-tags))
 
 # Only during publication process
+
+
+## Paper_production SOURCE - Check Data Citations and Clearance to Use 
+
+This task is only done for AEA journals
+
+**Work Allocation**
+- 4 hours (1 RA)
+
+**Goals**
+- [ ] All data sources are cited following AEA (guidelines)[https://www.aeaweb.org/journals/policies/sample-references]
+
+**Deliverables**
+
+- [ ] Add missing dataset citations using Zotero
+- [ ] A version of `paper.lyx` where these data sources are included in the bibliography. The citations do not need to be added to the text.
+- [ ] A github comment listing the JPMCI data sources which are missing from appendix table
 
 
 ## Paper_production REPLY - Check claims in response to editor/referees (R&R only)
