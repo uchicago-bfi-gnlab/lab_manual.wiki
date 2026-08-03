@@ -389,7 +389,7 @@ This task is only done for AEA journals
 - [ ] A github comment listing the JPMCI data sources which are missing from appendix table
 
 
-## Paper_production REPLY - Check claims in response to editor/referees (R&R only)
+## Paper_production REPLY - Check claims in response to editor/referees (Mixed)
 
 **Work Allocation**
 - 8 hours each (2 RAs)
@@ -407,7 +407,7 @@ This task is only done for AEA journals
 - [ ] A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions clearly marked using Adobe Acrobat’s commenting tools.
 - [ ] A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
 
-## Paper_production QUOTES- Update quotes in editor and referee letters match the most recent version of the paper
+## Paper_production QUOTES- Update quotes in editor and referee letters match the most recent version of the paper (AI Amenable)
 
 **Work Allocation**
 - 4 hours (1 RA)
@@ -418,13 +418,6 @@ This task is only done for AEA journals
 **Deliverables**
 - [ ] A tracked changes version of editor, R1, R2, R3, and R4 letters (if they exist)
 
-## Paper_production PLAGIARISM -- Check for inadvertent plagiarism
-
-**Work Allocation**
-- Unsure
-
-**Goals**
-- All language in the paper and appendixes has been checked for similarity to other text. We haven't figured out the technology for how this will work yet, ideally there's an online platform where you can submit free text (or even better, a PDF) and check it for plagiarism. Given that Turnitin.com has existed for a long time, it seems likely that there's a good way to do this but not sure of the tech details yet.
 
 ## Paper_production GALLEY - Check galley proofs
 
