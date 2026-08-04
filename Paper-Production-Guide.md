@@ -112,7 +112,7 @@ Expected Hours | 50% Confidence Interval | # of RAs
 - Make sure to use an AI equipped with the necessary tools for web access (e.g. Claude Opus 5). 
 - With track changes enabled in Overleaf, correct small errors, such as an outdated working paper, missing page numbers, incorrect capitalization, etc. Note the errors and corrections in your message to the PIs. 
 - Flag larger mistakes that have no clear solution to the PIs—for example, a citation for a paper that doesn't exist. 
-- Make sure to recompile the pdf after making these changes to ensure edits didn't introduce broken in-text citations. Share a pdf version of the updated paper with the AI to confirm. 
+- Make sure to recompile the pdf after making these changes to ensure the edits didn't introduce broken in-text citations. Share a pdf version of the updated paper with the AI to confirm. 
 
 **Deliverables**
 - [ ] An updated paper.lyx file with corrected in-text citations and references. Use **track changes** in lyx
