@@ -85,7 +85,7 @@ RA to propose based on code base
 
 Expected Hours | 50% Confidence Interval | # of RAs
 -- | -- | --
-2 | (1 - 4) | 1
+1 | (0.5 - 2) | 1
 
 
 **Goals**
@@ -104,10 +104,14 @@ Expected Hours | 50% Confidence Interval | # of RAs
   - NBER: Authors. (year). Title. Working Paper 12345, National Bureau of Economic Research
 
 **Suggested Workflow**
-- Go through the reference list, note down which papers have been updated.
-- Make the necessary changes for the corresponding paper in the bib file.
-- Now, when compiling the lyx document there might be a bunch of broken references, because the cite key has changed when updating the bib file.
-- For each broken cite in the paper, reference a printout of the draft to see what the correct cite should be. Update accordingly, using the correct key in the new bib file.
+- Give AI the pdf *and* the .tex file and instruct it to:
+  1. Verify that there are no broken in-text citations
+  2. Confirm all cited papers exist 
+  3. Ensure citations are consistently and correctly formatted 
+  4. Verify all citations are up to date with the current version of the paper.
+- Make sure to use an AI equipped with the necessary tools for web access (e.g. Claude Opus 5). 
+- With track changes enabled in Overleaf, correct small errors, such as an outdated working paper, missing page numbers, incorrect capitalization, etc. Note the errors and corrections in your message to the PIs. Flag larger mistakes that have no clear solution to the PIs—for example, a citation for a paper that doesn't exist. 
+- Make sure to recompile the pdf after making these changes to ensure edits didn't introduce broken in-text citations. Share a pdf version of the updated paper with the AI to confirm. 
 
 **Deliverables**
 - [ ] An updated paper.lyx file with corrected in-text citations and references. Use **track changes** in lyx
