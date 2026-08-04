@@ -108,9 +108,10 @@ Expected Hours | 50% Confidence Interval | # of RAs
   1. Verify that there are no broken in-text citations
   2. Confirm all cited papers exist 
   3. Ensure citations are consistently and correctly formatted 
-  4. Verify all citations are up to date with the current version of the paper.
+  4. Verify all citations are up to date with the current version of the paper
 - Make sure to use an AI equipped with the necessary tools for web access (e.g. Claude Opus 5). 
-- With track changes enabled in Overleaf, correct small errors, such as an outdated working paper, missing page numbers, incorrect capitalization, etc. Note the errors and corrections in your message to the PIs. Flag larger mistakes that have no clear solution to the PIs—for example, a citation for a paper that doesn't exist. 
+- With track changes enabled in Overleaf, correct small errors, such as an outdated working paper, missing page numbers, incorrect capitalization, etc. Note the errors and corrections in your message to the PIs. 
+- Flag larger mistakes that have no clear solution to the PIs—for example, a citation for a paper that doesn't exist. 
 - Make sure to recompile the pdf after making these changes to ensure edits didn't introduce broken in-text citations. Share a pdf version of the updated paper with the AI to confirm. 
 
 **Deliverables**
