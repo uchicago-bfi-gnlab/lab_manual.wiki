@@ -171,7 +171,7 @@ Note: Use **track changes** in lyx
 - [ ] Suggest any other improvements to the writing you might have
 
 **Tasks (unique to RA)**
-- [ ] Use lyx spellcheck
+- [ ] Use AI to spellcheck (overleaf spellcheck isn't reliable)
 - [ ] Within text, check that vertical white space looks reasonable. If you see a problem adjacent to a section header right-click on each header and change the spacing to 1.5 until the issue is resolved. If you see a problem elsewhere, use custom vertical space (insert -> formatting -> vertical space -> custom) to adjust. 
 
 **Deliverables**
