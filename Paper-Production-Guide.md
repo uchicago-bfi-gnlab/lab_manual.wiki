@@ -182,7 +182,7 @@ Note: Use **track changes** in lyx
 
 **Work Allocation**
 
-- 4 hours each for initial pass (2 RAs) 
+- 6 hours each for initial pass (2 RAs) 
 - 2 hours to address PI feedback after first pass
 - Note: There should be separate (duplicate) tickets for each RA working on this
 
@@ -209,9 +209,9 @@ Examples of qualitative statements that do not need to be checked
    - Process note for facts documented with "test_that" statements in code: The comment/sticky should refer to the name of the code file and include a snippet of the test_that statement so PIs and RAs can easily check the latest version of the file to confirm that the statement is correct. Example: "SOURCE test_that statement in representativeness_v2.R reading "xxx xxx""
 
 **Suggested Workflow**
-1. Give AI the a pdf version of the paper and have it compile in a markdown file all of the facts in the paper. Give it the definition of a fact that is described above. Make sure that it includes facts even if it is unsure whether they meet the definition. 
-2. With this markdown file, go down through each fact in the paper and confirm that they are correct and supported with a source. If it is not correct, change it to be correct. If it is not supported, find the source and include this in a comment. Leave any facts where you can't find a source with a comment that says "UNSUPPORTED".
-3. Once this is finished, give AI the .tex file and have it compile a list of all facts which do not have a source in the comments. If it finds any, add a source.   
+1. Give AI a pdf version of the paper and have it create a markdown file that lists all the paper's facts, noting what section the fact occurs in and the sentence that it comes from. In the prompt, provide it with the definition of a fact that is described above. Make sure you tell it to include facts even if it is unsure about whether they meet the definition. 
+2. With this markdown file, go through each fact in the paper and confirm that it is correct and supported with a source. If it is not correct, change it to be correct. If it is not supported with a source, find the source and include the source as a comment. For any facts that you can't find a source for, leave a comment that says "UNSUPPORTED".
+3. Once this is finished, give AI the .tex file and have it compile a list of all facts which do not have a source in the comments. If it finds any such facts, add a source if you can.   
 
 **Notes**
 
