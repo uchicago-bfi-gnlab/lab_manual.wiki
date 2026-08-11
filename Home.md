@@ -4,6 +4,10 @@ GNlab consists of two full-time PIs (G = [Ganong](https://voices.uchicago.edu/ga
 
 Our lab is built around a high degree of in-person collaboration. We typically are together in-person three days a week and also have near-daily standup. [More on lab goals](https://github.com/uchicago-bfi-gnlab/lab_manual/wiki/Goals%2C-Norms%2C-Rhythms%2C-and-Professional-Dev%27t)
 
+## Hiring
+
+We review applications for predoctoral research assistants in August and September. When our ad is live it will be listed on [Workday](https://uchicago.wd5.myworkdayjobs.com/External)
+
 ## Alumni
 
 Many of our alumni go on to PhDs in economics, although some work in the private sector or the public sector.
