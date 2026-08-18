@@ -402,7 +402,7 @@ This task is only done for AEA journals
 ## Paper_production REPLY - Check claims in response to editor/referees (Mixed)
 
 **Work Allocation**
-- 8 hours each (2 RAs)
+- 6 hours each (2 RAs)
 - Note: There should be separate (duplicate) tickets for each RA working on this
 
 **Goals**
@@ -410,9 +410,15 @@ This task is only done for AEA journals
 - [ ] Every statement made in a cover letter to the editor or a reply to a referee is correct. If the statement refers to a change to the paper, the paper has changed as indicated since the previous submission. If the statement is a table or figure referenced but not shown in the paper, the table or figure presented to the editor/referee matches a supporting document.
 - [ ] If a table or figure is included in the referee report and uses Chase data, it is also included in the paper. Even if it is not referenced in the paper, it should be included at the end of the online appendix. 
 - [ ] Conduct [PROOF](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production#task-proof-proofread-spelling-grammar-table-references-math-etc) on the cover letter and replies, with a focus on clear errors or issues that would cause confusion. Consistency in style is not that key in replies since they will not be published and are intrinsically transient.
-- [ ] Fill in correct exhibit numbers in paper when listed as xxx
-- [ ] Check all figure and table numbers in referee reports to make sure they are correct
+- [ ] Fill in correct exhibit numbers in paper when listed as xxx. 
+- [ ] Check all figure and table numbers in referee reports to make sure they are correct.
+- [ ] Ensure that the response letter faithfully reproduces the editor and referee letters (e.g. there should be no missing paragraphs, that aren't addressed). 
 
+**Suggested Workflow**
+- [ ] Conduct PROOF on the letter. While doing this, in addition to proposing edits to the writing for clarity, also note whether the editors' and referees' comments have been fully addressed. Suggest edits or new material if you believe they have not been.
+- [ ] Give AI the the .tex file and pdf of the response letter. Have it create a list of all the typos, grammatical errors, unclear sentences, inconsistencies, and factual errors in the letter. Make sure that these files already have the changes you proposed as part of the first step so that nothing is double counted. 
+- [ ] Along with the response letter, give AI the editor and referee letters and have to confirm that the response letter faithfully reproduces these letters (i.e. no misquotes or missing paragraphs that aren't responded to).
+- [ ] Give AI the tex file of the paper itself. Have it confirm that all references to exhibits in the response letter are correct and that the response letter accurately represents the paper.  
 **Deliverables**
 - [ ] A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions clearly marked using Adobe Acrobat’s commenting tools.
 - [ ] A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
