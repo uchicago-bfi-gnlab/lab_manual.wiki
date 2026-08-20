@@ -418,8 +418,7 @@ This task is only done for AEA journals
 - [ ] Along with the response letter, give AI the editor and referee letters and have to confirm that the response letter faithfully reproduces these letters (i.e. no misquotes or missing paragraphs that aren't responded to).
 - [ ] Give AI the tex file of the paper itself. Have it confirm that all references to exhibits in the response letter are correct and that the response letter accurately represents the paper.  
 **Deliverables**
-- [ ] A single pdf document combining the editor’s letter and all referee reports, with all unaddressed comments/questions clearly marked using Adobe Acrobat’s commenting tools.
-- [ ] A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
+- [ ] An updated response letter tex file in overleaf with in-line comments and proposed edits in track changes. 
 
 ## Paper_production QUOTES- Update quotes in editor and referee letters match the most recent version of the paper (AI Amenable)
 
