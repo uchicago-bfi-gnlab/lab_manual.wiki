@@ -161,13 +161,19 @@ _remarks_
 
 **Tasks (identical to ARS)**
 
-Note: Use **track changes** in lyx
-- [ ] Check text (including table/figure notes, footnotes, axis labels, appendices, etc.) for typos, spelling/grammar errors, unclear wording, etc.
-- [ ] Check that when a statistic in the text reports a number from a table it matches what is actually in the table
-- [ ] Check that table/figure references refer to the correct table/figure, and that the table/figure presents the promised information 
+Note: For substantive or meaning changes, use **track changes** in Oveleaf, for small typo fixes, directly edit. 
+Use AI to do the following:
+- [ ] Check text (including table/figure notes, footnotes, axis labels, appendices, etc.) for typos, spelling/grammar errors, etc.
+- [ ] Check that when a statistic in the text reports a number from a table it matches what is actually in the table.
 - [ ] Check that figures and tables are referenced in order
+
+Use AI to aid the following:
+- [ ] Check that table/figure references refer to the correct table/figure, and that the table/figure presents the promised information (Note: Review to make sure each table reference is actually refering to the correct table, use AI as a second set of eyes)
+- [ ] Variable names, notation, and other concepts are used consistently. The same mathematical notation is never used to refer to two different things. (Note: Review AI output and assess whether the same symbol in different sections refers to the same object or different objects) 
+
+Manually do the following (These tasks will take the majority of the time):
+- [ ] Check text for unclear wording. The subject and verb of each sentence should be clear.
 - [ ] Titles of sections, tables, figures, etc. are clear, descriptive
-- [ ] Variable names, notation, and other concepts are used consistently; the same notation is never used to refer to two different things 
 - [ ] Suggest any other improvements to the writing you might have
 
 **Tasks (unique to RA)**
@@ -175,8 +181,8 @@ Note: Use **track changes** in lyx
 - [ ] Within text, check that vertical white space looks reasonable. If you see a problem adjacent to a section header right-click on each header and change the spacing to 1.5 until the issue is resolved. If you see a problem elsewhere, use custom vertical space (insert -> formatting -> vertical space -> custom) to adjust. 
 
 **Deliverables**
-- [ ] A single lyx document with tracked changes. Any notes should be in yellow stickies, with your initials to GGG/NNN at the beginning, i.e. “[your initials] to GGG/NNN: I recommend a different word choice here for xx and yy reason”
-- [ ] A single pdf document with any changes/comments that can’t be inputted in lyx clearly marked using Adobe Acrobat’s commenting tools.
+- [ ] Tracked changes on Overleaf. 
+- [ ] Comments in Overleaf document. Any notes should be in yellow stickies, with your initials to GGG/NNN at the beginning, i.e. “%[your initials] to GGG/NNN: I recommend a different word choice here for xx and yy reason”
 
 ## Paper_production FACT - Check all factual claims made in paper [Mixed]
 
