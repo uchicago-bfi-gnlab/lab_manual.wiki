@@ -314,18 +314,19 @@ XXX
 ## Paper_production PLOT - Check plots look OK (even in Black & White) [Human centric]
 
 **Work Allocation**
-- 8 hours (1 RA)
+- 16 hours (1 RA)
 
 **Goals**
 - Color plots print well in black and white; 
 - markers are sufficiently distinct
 - Axis labels, row and column headers in tables, etc. should only have the first word capitalized
+- Axis labels, subtitles, facet labels, and legends accurately describe plot contents.
 - Plots follow the guidelines in [gslab Data Visualization](https://github.com/gentzkow/lab-manual/wiki/Papers-&-Slides#plots) - this in turn links to [Schwabish (2014)](https://www.aeaweb.org/articles?id=10.1257/jep.28.1.209)
 
 **Deliverables**
 - [ ] Produce a list of plots that have issues in B&W, and propose fixes. 
 - [ ] Produce a list of plots that you think have legibility issues, fail to follow good guidelines, or are otherwise not acceptable 
-- [ ] Note: If it is easy to modify the plots, the ideal format for suggestions is graphics files attached to the relevant issue illustrating the proposed alternative coloring
+- [ ] Modified plots which incorporate suggestions. These can either be put directly into the paper after a short loop about the suggestions, or added to a comment in the issue thread for unreviewed suggestions.
 
 ## Paper_production MATH- Check theoretical claims in paper [TBD]
 
