@@ -224,14 +224,15 @@ Examples of qualitative statements that do not need to be checked
 - [ ] An updated version of the paper in overleaf where all facts have a source, are marked UNSUPPORTED, or marked MAYBE WRONG. 
 - [ ] A list of all UNSUPPORTED or MAYBE WRONG facts. 
 
-## Paper_production DEF - Check sample definitions, variable definitions, empirical specification, model specification [Human centric]
+## Paper_production DEF - Check sample definitions, variable definitions, empirical specification, model specification [Mixed]
 
 **Work Allocation**
-- 8 hours (1 RA)
+- 4-8 hours (1 RA)
 
 **Goals**
 - [ ] Main statements made in paper are consistent with code. This applies to sample definitions, variable definitions, empirical specification, and model specification (depending on which section of the paper you are working on).
 - [ ] Checking every variable and sample definition can for some projects take a large amount of time. By default, this task should be limited to a single person-day of work. Unless specifically directed otherwise, you should focus on checking the definition of the main sample(s) in the paper and variables in the core specification(s), and either ignore or just spot-check robustness analyses, supplemental analyses in appendices, etc.
+- [ ] Do the task a second time independently with AI.
 
 **Deliverables**
 - [ ] A list of any inconsistencies between text and code
