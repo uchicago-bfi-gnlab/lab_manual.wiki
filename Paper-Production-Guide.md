@@ -242,6 +242,11 @@ Examples of qualitative statements that do not need to be checked
 **Work Allocation**
 - 8 hours (1 RA, inside Chase)
 
+**AI use**
+- AI is great using the paper `.tex`-file to create a list of exhibits, exhibit names, and underlying source files as well as connecting it to the relevant code files and sections.
+- If CSVs include sample counts (minimum cell sizes) then AI can include them in the CSV as well but these should be checked.
+- Methods as well as minimum cell sizes for certain operations (especially pseudo-medians) need to be throughly checked by a human. When minimum cell sizes come from stats_for_text code, it should be checked whether the samples actually align with the code that created the exhibits.
+
 **Goals**
 - [ ] Aggregation standards document filled out. Details inside Chase. Must be turned in with pdf of paper for any PUBLIC disclosure review
 - [ ] Any required code review documents also filled out. This document usually has one row for each pull request that has been approved
