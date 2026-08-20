@@ -365,13 +365,12 @@ _This task done by an RA with Chase data access_
 
 **Goals**
 * Clarify what code corresponds to the released document
-* Clean up and allocate ownership correctly in `teams/gnlab/project_name`
+* Clean up and allocate ownership correctly for data tables
 
 **Deliverables**
 - [ ] "tag" the final commit (bitbucket instructions [here](https://support.atlassian.com/bitbucket-cloud/docs/repository-tags/))
-- [ ] verify that the `md` file listing all the builds is a complete record of what is saved to the drive and update `md` if needed. then, propose a subset of builds to keep
-- [ ] after PI signs off, delete all the builds that are not explicitly kept.
-- [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
+- [ ] Verify that the `README.md` file includes all (current and historical) builds we definitely want to preserve. This will help us if data tables are getting deleted periodically (which is not the case at the moment).
+- [ ] Transfer ownership to Peter or Pascal and verify by checking their SID
 
 
 # Paper_production README [AI Amenable]
