@@ -237,7 +237,7 @@ Examples of qualitative statements that do not need to be checked
 **Deliverables**
 - [ ] A list of any inconsistencies between text and code
 
-## Paper_production AGGREGATION_AND_CR_IN_FIREWALL - Check aggregation standards and code review for Chase [AI amenable]
+## Paper_production AGGREGATION_AND_CR_IN_FIREWALL - Check aggregation standards and code review for Chase [Mixed]
 
 **Work Allocation**
 - 8 hours (1 RA, inside Chase)
