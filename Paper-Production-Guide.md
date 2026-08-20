@@ -189,7 +189,7 @@ Note: Use **track changes** in lyx
 **Goals**
 
 - [ ] Every quantitative/factual claim is supported be one of (i) Table entry (ii) Figure or (iii) Citation
-- Note: For external citations, please save a copy of the referenced paper as a pdf in `paper_slides/facts/` directory. Use `(authors)_(yyyymmdd)_(Journal abbrev. Or WP)_(paper_title)` format. The sourcing statement/stick/comment in lyx should reference the specific table/figure in the saved document that contains the fact.
+- Note: For external citations, please save a copy of the referenced paper as a pdf in `paper_slides/facts/` directory. Use `(authors)_(yyyymmdd)_(Journal abbrev. Or WP)_(paper_title)` format. The sourcing statement/comment should reference the specific table/figure in the saved document that contains the fact.
 
 **Definition of a fact**
 
@@ -204,9 +204,10 @@ Examples of qualitative statements that do not need to be checked
 
 **Tasks**
 - [ ] Check that all facts are supported
-   - Most facts should already have a comment/sticky in the lyx document with a pointer to a source (i.e., table/figure either internal or external). RA should check that the sourced content actually contains fact. If they cannot add the source, find UNSUPPORTED. If the source conflicts, add MAYBE WRONG to the sticky, followed by an explanation of the problem.
-   - If a fact lacks a comment/sticky, add UNSUPPORTED 
-   - Process note for facts documented with "test_that" statements in code: The comment/sticky should refer to the name of the code file and include a snippet of the test_that statement so PIs and RAs can easily check the latest version of the file to confirm that the statement is correct. Example: "SOURCE test_that statement in representativeness_v2.R reading "xxx xxx""
+   - Most facts should already have a comment in the .tex document with a pointer to a source (i.e., table/figure either internal or external). RA should check that the sourced content actually contains fact. 
+   - If they cannot find a source, mark the fact as UNSUPPORTED in a comment. 
+   - If the source conflicts, add MAYBE WRONG to the comment, followed by an explanation of the problem.
+   - Process note for facts documented with "test_that" statements in code: The comment should refer to the name of the code file and include a snippet of the test_that statement so PIs and RAs can easily check the latest version of the file to confirm that the statement is correct. Example: "SOURCE test_that statement in representativeness_v2.R reading "xxx xxx""
 
 **Suggested Workflow**
 1. Give AI a pdf version of the paper and have it create a markdown file that lists all the paper's facts, noting what section the fact occurs in and the sentence that it comes from. In the prompt, provide it with the definition of a fact that is described above. Make sure you tell it to include facts even if it is unsure about whether they meet the definition. 
@@ -215,16 +216,13 @@ Examples of qualitative statements that do not need to be checked
 
 **Notes**
 
-- For ALL changes to lyx text, use **track changes**
-- Please do all work (comments, new stickies, updates to existing stickies) within paper.lyx. This permits easy back-and-forth until all facts are correctly sourced. 
+- Ensure that adding the in-line comments does not introduce errors to the paper's spacing
 - The above note does not preclude making additional comments/raising notifications in the github issue
 - After you submit the deliverable, expect to iterate on the _factcheck_ portion until all the unsupported or maybe wrong claims have been addressed and all track changes have been accepted or rejected
 
 **Deliverables**
-
-NOTE: For ALL changes to lyx text, use **track changes**
-
-- [ ] _factcheck_ Produce a version of `paper.lyx` where every claim is either supported, marked unsupported, or maybe wrong 
+- [ ] An updated version of the paper in overleaf where all facts have a source, are marked UNSUPPORTED, or marked MAYBE WRONG. 
+- [ ] A list of all UNSUPPORTED or MAYBE WRONG facts. 
 
 ## Paper_production DEF - Check sample definitions, variable definitions, empirical specification, model specification [Human centric]
 
