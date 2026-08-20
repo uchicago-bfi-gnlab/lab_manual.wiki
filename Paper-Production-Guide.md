@@ -368,9 +368,9 @@ _This task done by an RA with Chase data access_
 - [ ] review all files and folders inside to verify that ownership status based on SID is Peter or Pascal (use `ls -l` at shell). transfer ownership of all files.
 
 
-# Paper_production README [Mixed]
+# Paper_production README [AI Amenable]
 
-_This task is often done more than once because some code lives in various restricted environments_
+_This task is often done more than once because some code lives in various restricted environments. AI can usually do this well, if it has a good starting point._
 
 **Deliverables**
 - [ ] Update `README.md` following guidelines [here](https://github.com/ganong-noel/lab_manual/wiki/Replication-kit-guide#readmemd)
