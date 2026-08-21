@@ -380,7 +380,7 @@ _This task done by an RA with Chase data access_
 - [ ] Transfer ownership to Peter or Pascal and verify by checking their SID
 
 
-# Paper_production README [AI Amenable]
+## Paper_production README [AI Amenable]
 
 _This task is often done more than once because some code lives in various restricted environments. AI can usually do this well, if it has a good starting point._
 
