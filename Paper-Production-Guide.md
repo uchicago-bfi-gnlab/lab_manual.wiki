@@ -236,9 +236,13 @@ Examples of qualitative statements that do not need to be checked
 - 4-8 hours (1 RA)
 
 **Goals**
-- [ ] Main statements made in paper are consistent with code. This applies to sample definitions, variable definitions, empirical specification, and model specification (depending on which section of the paper you are working on).
+- [ ] Main statements made in paper are consistent with code. This applies to sample definitions, variable definitions, empirical specification, and model specification (depending on which section of the paper you are working on). It can be helpful to read through an updated version of the paper before starting as it can be hard to track all changes since you last read a draft.
 - [ ] Checking every variable and sample definition can for some projects take a large amount of time. By default, this task should be limited to a single person-day of work. Unless specifically directed otherwise, you should focus on checking the definition of the main sample(s) in the paper and variables in the core specification(s), and either ignore or just spot-check robustness analyses, supplemental analyses in appendices, etc.
 - [ ] Do the task a second time independently with AI.
+
+**AI-Use**
+- [ ] Working with an agent is much more helpful for this task than using a chatbot as the task directly requires comparing the code and the paper
+- [ ] Agents are fairly strong with this task, but they are inconsistent (may point to an error in one sentence but not a similar error in a subsequent sentence) and don't find everything. Additionally, they might flag points that aren't a concern. Use AI for one pass, but do not fully rely on it.  
 
 **Deliverables**
 - [ ] A list of any inconsistencies between text and code
