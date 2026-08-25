@@ -6,7 +6,7 @@ Our lab is built around a high degree of in-person collaboration. We typically a
 
 ## Hiring
 
-We review applications for predoctoral research assistants in August and September. When our ad is live it will be listed on [Workday](https://uchicago.wd5.myworkdayjobs.com/External)
+We are currently reviewing applications for predoctoral research assistants starting in summer 2027. The position posting is [here](https://www.chicagobooth.edu/-/media/faculty/research-professional-program/job-ads/2026-27/ganongnoelad2026v20260724docx.pdf)
 
 ## Alumni
 
