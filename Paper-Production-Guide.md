@@ -152,7 +152,11 @@ _remarks_
 ## Paper_production PROOF for RA - Proofread table references, math, spacing [Mixed]
 
 **Work Allocation**
-- Up to 16 hours (1 RA)
+
+Expected Hours | 50% Confidence Interval | # of RAs
+-- | -- | --
+16 | (8-24) | 1
+
 
 **Goals**
 - [ ] Correct spelling, grammar, figure/table refs, etc. Follow the [draft style guide](https://github.com/ganong-noel/lab_manual/wiki/Writing-style-guide)
@@ -188,9 +192,10 @@ Manually do the following (These tasks will take the majority of the time):
 
 **Work Allocation**
 
-- 6 hours each for initial pass (2 RAs) 
-- 2 hours to address PI feedback after first pass
-- Note: There should be separate (duplicate) tickets for each RA working on this
+Expected Hours | 50% Confidence Interval | # of RAs
+-- | -- | --
+8 | (4-12) | 1
+
 
 **Goals**
 
@@ -301,7 +306,12 @@ XXX
 ## Paper_production ORDER - Check float (figs/tables) placements [AI amenable]
 
 **Work Allocation**
-- 2 hours (1 RA)
+
+
+Expected Hours | 50% Confidence Interval | # of RAs
+-- | -- | --
+0.5 | (0.25-1) | 1
+
 
 **Goals**
 - Floats (figures and tables) are in the correct order
@@ -402,7 +412,11 @@ _This task is often done more than once because some code lives in various restr
 This task is only done for AEA journals
 
 **Work Allocation**
-- 4 hours (1 RA)
+
+Expected Hours | 50% Confidence Interval | # of RAs
+-- | -- | --
+0.5 | (0.25-1) | 1
+
 
 **Goals**
 - [ ] All data sources are cited following AEA (guidelines)[https://www.aeaweb.org/journals/policies/sample-references]
@@ -417,8 +431,10 @@ This task is only done for AEA journals
 ## Paper_production REPLY - Check claims in response to editor/referees (Mixed)
 
 **Work Allocation**
-- 6 hours each (2 RAs)
-- Note: There should be separate (duplicate) tickets for each RA working on this
+
+Expected Hours | 50% Confidence Interval | # of RAs
+-- | -- | --
+8 | (4-12) | 1
 
 **Goals**
 - [ ] Every question or comment by an editor or referee is addressed directly in the corresponding response letter.
@@ -427,7 +443,8 @@ This task is only done for AEA journals
 - [ ] Conduct [PROOF](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production#task-proof-proofread-spelling-grammar-table-references-math-etc) on the cover letter and replies, with a focus on clear errors or issues that would cause confusion. Consistency in style is not that key in replies since they will not be published and are intrinsically transient.
 - [ ] Fill in correct exhibit numbers in paper when listed as xxx. 
 - [ ] Check all figure and table numbers in referee reports to make sure they are correct.
-- [ ] Ensure that the response letter faithfully reproduces the editor and referee letters (e.g. there should be no missing paragraphs, that aren't addressed). 
+- [ ] Ensure that the response letter faithfully reproduces the text of the editor and referee letters (sometimes a paragraph from the editor and referee letters gets lost along the way). 
+- [ ] All quotes from the paper text in editor and referee letters reflect the most recent version of the paper as it appears _after_ all proofreading has been completed
 
 **Suggested Workflow**
 - [ ] Conduct PROOF on the letter. While doing this, in addition to proposing edits to the writing for clarity, also note whether the editors' and referees' comments have been fully addressed. Suggest edits or new material if you believe they have not been.
@@ -437,22 +454,14 @@ This task is only done for AEA journals
 **Deliverables**
 - [ ] An updated response letter tex file in overleaf with in-line comments and proposed edits in track changes. 
 
-## Paper_production QUOTES- Update quotes in editor and referee letters match the most recent version of the paper (AI Amenable)
-
-**Work Allocation**
-- 4 hours (1 RA)
-
-**Goals**
-- All quotes from the paper text in editor and referee letters reflect the most recent version of the paper as it appears _after_ all proofreading has been completed
-
-**Deliverables**
-- [ ] A tracked changes version of editor, R1, R2, R3, and R4 letters (if they exist)
-
-
 ## Paper_production GALLEY - Check galley proofs
 
 **Work Allocation**
-- Consult PG/PN
+
+Expected Hours | 50% Confidence Interval | # of RAs
+-- | -- | --
+4 | (2-8) | 1
+
 
 **Goals**
 - We have flagged all errors in translating our submitted manuscript into the journal’s typeset format.
