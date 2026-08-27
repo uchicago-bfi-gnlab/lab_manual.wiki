@@ -160,7 +160,7 @@ Expected Hours | 50% Confidence Interval | # of RAs
 
 **Goals**
 - [ ] Correct spelling, grammar, figure/table refs, etc. Follow the [draft style guide](https://github.com/ganong-noel/lab_manual/wiki/Writing-style-guide)
-- Note: If there is a recurring issue, inform PIs immediately via comment and @ tag below, and provide examples. PI will decide how to handle. Possible solutions: (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. PN/PG will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
+- Note: Keep a running list of recurring issues as you go. When you are about 1/4 of the way through reading the paper (excluding the appendix), post this list of recurring issues via comment and @ tag below, and provide examples. PI will decide how to handle. Possible solutions: (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. PN/PG will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
 - This task does not extend to (if extant) the cover letter and referee replies.
 
 **Tasks (identical to ARS)**
@@ -200,7 +200,6 @@ Expected Hours | 50% Confidence Interval | # of RAs
 **Goals**
 
 - [ ] Every quantitative/factual claim is supported be one of (i) Table entry (ii) Figure or (iii) Citation
-- Note: For external citations, please save a copy of the referenced paper as a pdf in `paper_slides/facts/` directory. Use `(authors)_(yyyymmdd)_(Journal abbrev. Or WP)_(paper_title)` format. The sourcing statement/comment should reference the specific table/figure in the saved document that contains the fact.
 
 **Definition of a fact**
 
