@@ -3,6 +3,7 @@ For style questions not explicitly addressed here, we will follow whatever the A
 ## Our internal conventions
 
 * Capitalize “Section”
+* Do not capitalize "row" or "column" unless at the beginning of a sentence
 * “U.S.” has two periods
 * Refer to Appendix sections as “Appendix <letter.number>”.
 * A paper is singular (e.g. “Ganong and Noel finds”). Strive to describe a paper, its data and its research design, rather than the author(s).
