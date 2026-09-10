@@ -19,6 +19,7 @@ Objective
 * Send a handoff proposal to PIs which enumerates which work will be closed, handed off to RA, or handed off to PI
     * PI reviews and approves or suggests revisions
 * Code handed off to another RA, this code must be re-run by the receiving RA
+* [Admin tasks](https://github.com/uchicago-bfi-gnlab/lab_manual_private/wiki/Lab-Admin-Tasks) handed off to another RA
 * Work you are proud of
     * Record the backgrounder you are most proud of in examples
     * Record the issue ticket(s) you are most proud of by sending them to us in Slack 
