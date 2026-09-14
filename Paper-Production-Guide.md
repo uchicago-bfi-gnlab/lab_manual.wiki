@@ -471,3 +471,7 @@ Expected Hours | 50% Confidence Interval | # of RAs
   * Pay special attention to the formatting of tables, figures, and equations, as these are where most discrepancies tend to arise. 
   * "meaningful" is tricky to define. Exclude recurring stylistic edits to make the writing consistent with the journal's style guide (e.g. removal of hyphens, changes in capitalization, change from "panel (a)" to "left panel)). Sometimes, this is a judgment call. If you aren't sure if the change is meaningful, do tell us about it.
 - [ ] In the same pdf document, also comment on anything else that looks like a typo or error that you happen to come across. Note that you should be looking only for discrepancies with respect to the last submission, not doing any other form of proofreading. But if you do notice a probable error along the way it is best to flag it as it may still be possible to correct it.
+
+## Paper_production PANGRAM
+
+Run the paper through pangram. See if anything looks suspicious. AI-generated writing isn't always bad, but often is. The most important issue is whether the writing reflects a lack of thinking.
