@@ -27,6 +27,15 @@ Objective
 * Fill out [this](https://docs.google.com/forms/d/1Cb3j-KGDGEKvK1VePjgtmMa2X8YJbVX75n0uXov_L5w/viewform?pli=1&pli=1&edit_requested=true) form with information on classes you took as an RP (if any), which will serve as a resource for future RPs.
 * Add to [staff ids](https://docs.google.com/spreadsheets/d/1zKA0T7gz4h91qdSG_kZL3izV0iBqBeWl0gfcowp705Q/edit?gid=1851494083#gid=1851494083) a good email address to reach out at after you leave. Put this in the "past" tab.
 
+## Google drive permissions
+* We need to collect more information about how the google drive permissions/ownership works with deleted accounts before making a decision about next steps, but below are some possibilities (and their downsides) for how to address account deletion
+    * Transfer every relevant google doc (and folder) of which you are the owner to Peter and Pascal
+        * Downside: takes time
+    * Peter/Pascal do annual download of gnlab drive 
+        * Downside: cannot have continually editable documents, just pdfs
+    * Switch ownership of drive from Peter's personal account to uchicago account
+        * Downside: unsure if this will resolve problem
+
 ##  If you have access inside the JPMCI firewall
 * Give read/write permissions on all the files that you have written to the edge nodes in the `gnlab` directory
 * Delete your personal scratch directory
