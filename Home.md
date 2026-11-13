@@ -6,7 +6,8 @@ Our lab is built around a high degree of in-person collaboration. We typically a
 
 ## Hiring
 
-We are currently reviewing applications for predoctoral research assistants starting in summer 2027. The position posting is [here](https://www.chicagobooth.edu/-/media/faculty/research-professional-program/job-ads/2026-27/ganongnoelad2026v20260724docx.pdf)
+* We will hire full-time predoctoral research assistants to start in summer 2028. The application form for these positions will be posted in August 2027. 
+* We will likely hire UChicago undergraduates to work part time at some point in AY 2026-2027, details TBD.
 
 ## Alumni
 
