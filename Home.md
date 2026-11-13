@@ -20,7 +20,7 @@ Here are four examples of papers written by our alumni:
 
 ### Conference
 
-Every fall we host a conference for alumni to come back and present on their academic research as well as their policy work. Here's the 2026 conference.
+Every fall we host a conference for alumni to come back and present on their academic research as well as their policy work. Here's the 2026 conference. We had presentations about urban economics, economics of education, economics of the household, public economics, environmental economics, and experimental economics.
 
 <img width="1200" height="900" alt="IMG_2013" src="https://github.com/user-attachments/assets/def4a880-f484-441b-b9ed-b86ab29d305c" />
 
