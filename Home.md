@@ -20,11 +20,9 @@ Here are four examples of papers written by our alumni:
 
 ### Conference
 
-Every fall we host a conference for alumni to come back and present on their academic research as well as their policy work (last year we had a talk about using data to improve CTA bus operations). 
+Every fall we host a conference for alumni to come back and present on their academic research as well as their policy work. Here's the 2026 conference.
 
-![original-E3C6786C-397C-4979-9B97-46C3E8184578 (1)](https://github.com/user-attachments/assets/3b525678-75f4-4596-abba-10e8038addfb)
-
-^photo from our 2024 conference + [more](https://www.icloud.com/sharedalbum/#B1oGqkRUiJPqSLM) photos. We also had a conference in 2025 but we didn't take a good photo.
+<img width="5712" height="4284" alt="IMG_2013" src="https://github.com/user-attachments/assets/def4a880-f484-441b-b9ed-b86ab29d305c" />
 
 ## Public Goods
 Our tools for agentic coding can be found in our [template_repo](https://github.com/uchicago-bfi-gnlab/template_repo)
