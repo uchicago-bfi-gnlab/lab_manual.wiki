@@ -8,6 +8,7 @@ Our lab is built around a high degree of in-person collaboration. We typically a
 
 * We will hire full-time predoctoral research assistants to start in summer 2028. The application form for these positions will be posted in August 2027. 
 * We will likely hire UChicago undergraduates to work part time at some point in AY 2026-2027, details TBD.
+* We regret that we are unable to respond to applications which do not fit in either of the bins listed above.
 
 ## Alumni
 
