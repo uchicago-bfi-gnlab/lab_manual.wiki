@@ -475,3 +475,7 @@ Expected Hours | 50% Confidence Interval | # of RAs
 ## Paper_production PANGRAM
 
 Run the paper through pangram. See if anything looks suspicious. AI-generated writing isn't always bad, but often is. The most important issue is whether the writing reflects a lack of thinking.
+
+## Paper_production CHASE_CODE_DISCLOSURE
+
+Prepare the code using Chase data for public code disclosure. Detailed instructions are inside the Chase environment.
