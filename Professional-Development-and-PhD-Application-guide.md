@@ -8,6 +8,8 @@ Both of us worked as RPs before starting our PhDs in economics. Pascal was a res
 
 This document has a lot of detail on the PhD Application path simply because it is fairly routinized. We are committed to spending time helping you map out next steps and introduce you to relevant contacts in whatever your chosen area of interest is.
 
+For any professional development-related requests, please write to both Peter and Pascal (even if you know already who will respond to your specific request). This helps us keep each other in the loop about your progress.
+
 ## Two-Way Feedback
 
 Once a month during your first summer and at the end of each academic quarter, we will have a meeting to discuss:
